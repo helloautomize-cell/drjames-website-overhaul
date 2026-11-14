@@ -61,7 +61,8 @@ export default async function ContactPage({
             <a href={whatsappLink()} target="_blank" rel="noopener noreferrer">
               WhatsApp
             </a>{" "}
-            or call <a href={site.phoneTel}>{site.phoneDisplay}</a>.
+            or call <a href={site.phoneTel}>{site.phoneDisplay}</a>. Not sure what to book? See
+            the <a href={site.conditionsUrl}>areas of expertise</a>.
           </>
         }
       />
