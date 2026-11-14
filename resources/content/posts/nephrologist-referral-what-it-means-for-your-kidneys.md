@@ -55,7 +55,7 @@ For the wider picture, see our guide on [Kidney Health 101: Warning Signs You Sh
 
 Being told that you need to see a nephrologist can naturally feel worrying. But a referral does not automatically mean that you have severe or permanent kidney disease.
 
-A nephrologist is a doctor who specialised in kidney health and kidney-related disorders. Your primary care doctor may recommend a consultation when blood or urine tests show an abnormality, when blood pressure is difficult to control, or when there is a concern that requires more specialised evaluation.
+A nephrologist is a doctor who specialised in kidney health and kidney-related disorders. Your GP may recommend a consultation when blood or urine tests show an abnormality, when blood pressure is difficult to control, or when there is a concern that requires more specialised evaluation.
 
 In many cases, the purpose of a referral is simply to understand the problem early and decide what should happen next.
 
@@ -129,7 +129,7 @@ Do not delay the appointment. Seek urgent care if you have very little urine, ma
 
 :::
 
-You may also find these guides helpful: [Primary Care Doctor or Nephrologist? Who Should Manage Your Kidney Health?](/health-library/primary-care-doctor-or-nephrologist-kidney-health/), [Early Signs of Kidney Disease: Why Foamy Urine and Fatigue Matter](/health-library/early-signs-of-kidney-disease-foamy-urine-fatigue/), [Ibuprofen, Naproxen, or Acetaminophen: Which Painkillers Are Actually Safe for Your Kidneys?](/health-library/ibuprofen-naproxen-acetaminophen-kidney-safety/).
+You may also find these guides helpful: [GP, Internist or Nephrologist? Who Should Manage Your Kidney Health?](/health-library/primary-care-doctor-or-nephrologist-kidney-health/), [Early Signs of Kidney Disease: Why Foamy Urine and Fatigue Matter](/health-library/early-signs-of-kidney-disease-foamy-urine-fatigue/), [Ibuprofen, Naproxen, or Acetaminophen: Which Painkillers Are Actually Safe for Your Kidneys?](/health-library/ibuprofen-naproxen-acetaminophen-kidney-safety/).
 
 ## A referral is a next step, not a verdict
 

@@ -35,7 +35,7 @@ faqs:
   - q: "What tests might an asthma specialist perform?"
     a: "Depending on your symptoms, evaluation may include a medical history, physical examination, oxygen measurement, and lung function testing such as spirometry. Other tests may be considered when clinically appropriate."
   - q: "Should I see a chest specialist or an internal medicine doctor first?"
-    a: "Many asthma problems can be assessed first by an internal medicine or primary care doctor, who can refer you if more specialised care is needed."
+    a: "Many asthma problems can be assessed first by an internal medicine doctor or GP, who can refer you if more specialised care is needed."
   - q: "What should I bring to my first asthma appointment?"
     a: "Bring your inhalers, a list of medicines, any earlier test reports and notes about when your symptoms occur and what seems to trigger them."
 sources:

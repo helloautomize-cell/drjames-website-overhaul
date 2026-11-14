@@ -130,7 +130,7 @@ Talk to your doctor before starting or stopping any sleep apnea treatment. Seek 
 
 :::
 
-You may also find these guides helpful: [Think You Might Have Sleep Apnea? A Step-by-Step Guide to Getting Evaluated](/health-library/think-you-have-sleep-apnea-evaluation-guide/), [Sleep Apnea or Insomnia? Why the Symptoms Overlap and How to Tell Them Apart](/health-library/sleep-apnea-vs-insomnia-symptoms/), [Primary Care Doctor or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/).
+You may also find these guides helpful: [Think You Might Have Sleep Apnea? A Step-by-Step Guide to Getting Evaluated](/health-library/think-you-have-sleep-apnea-evaluation-guide/), [Sleep Apnea or Insomnia? Why the Symptoms Overlap and How to Tell Them Apart](/health-library/sleep-apnea-vs-insomnia-symptoms/), [GP, Internist or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/).
 
 ## What this means for treatment
 

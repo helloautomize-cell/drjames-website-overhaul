@@ -315,7 +315,7 @@ If you're in Muscat and aren't sure whether your tiredness is a sleep disorder, 
 
 - [New Medication Options for Sleep Apnea: What Patients Should Know](/health-library/new-medication-options-for-sleep-apnea/)
 
-- [Primary Care Doctor or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/)
+- [GP, Internist or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/)
 
 ## Getting your sleep looked at
 

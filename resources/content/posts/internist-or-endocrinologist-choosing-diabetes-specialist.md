@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "Internist or Endocrinologist? Choosing a Diabetes Specialist"
-description: "Unsure whether to see an internist or an endocrinologist for diabetes? Learn who manages what, when a referral makes sense, and how to prepare for your."
+description: "Unsure whether to see an internist or an endocrinologist for diabetes? Learn who manages what, when a referral makes sense, and how to prepare."
 heading: "Internist or Endocrinologist? Choosing a Diabetes Specialist"
 standfirst: "Unsure whether to see an internist or an endocrinologist for diabetes? Learn who manages what, when a referral makes sense, and how to prepare for your visit."
 topic: diabetes-metabolism
@@ -35,7 +35,7 @@ faqs:
   - q: "Who looks after children with diabetes?"
     a: "Children are usually cared for by a paediatric endocrinologist, supported by a diabetes educator and the family's pediatrician. Type 1 diabetes often appears in childhood and requires specialised insulin management and hands-on family training. Parents should seek prompt medical advice if a child has unusual thirst, frequent urination, unexplained weight loss or marked tiredness."
   - q: "Do I need a referral before seeing an endocrinologist?"
-    a: "It depends on your insurance, the healthcare system you use and the clinic's own rules. Some centers accept direct bookings, while others expect a referral from a primary care doctor or internist. Call the clinic or your insurer before you book. A referral that includes your recent test results often helps the specialist get up to speed quickly."
+    a: "It depends on your insurance, the healthcare system you use and the clinic's own rules. Some centers accept direct bookings, while others expect a referral from a GP or internist. Call the clinic or your insurer before you book. A referral that includes your recent test results often helps the specialist get up to speed quickly."
   - q: "What should I take to my first diabetes specialist visit?"
     a: "Bring your recent HbA1c and blood sugar records, a complete list of medicines and supplements, and any kidney, eye or foot results you have. If you use a meter or app, bring that data as well. Jotting down your symptoms and questions in advance tends to make the appointment more productive and the plan easier to follow."
 sources:

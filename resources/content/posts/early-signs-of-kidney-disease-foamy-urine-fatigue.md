@@ -115,7 +115,7 @@ See a healthcare professional if foamy urine is persistent, you notice blood in 
 
 Early evaluation can help identify whether the kidneys are involved and whether further testing or treatment is needed.
 
-You may also find these guides helpful: [Primary Care Doctor or Nephrologist? Who Should Manage Your Kidney Health?](/health-library/primary-care-doctor-or-nephrologist-kidney-health/), [Is a Nephrologist Referral Bad News? What It Actually Means for Your Kidneys](/health-library/nephrologist-referral-what-it-means-for-your-kidneys/), [Do Kidney Cleanses Actually Work? What the Evidence Really Shows](/health-library/do-kidney-cleanses-work/).
+You may also find these guides helpful: [GP, Internist or Nephrologist? Who Should Manage Your Kidney Health?](/health-library/primary-care-doctor-or-nephrologist-kidney-health/), [Is a Nephrologist Referral Bad News? What It Actually Means for Your Kidneys](/health-library/nephrologist-referral-what-it-means-for-your-kidneys/), [Do Kidney Cleanses Actually Work? What the Evidence Really Shows](/health-library/do-kidney-cleanses-work/).
 
 ## If the symptoms keep coming back
 

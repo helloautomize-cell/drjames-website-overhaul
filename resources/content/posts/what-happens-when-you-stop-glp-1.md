@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "What Happens When You Stop a GLP-1 Medicine?"
-description: "Stopping a GLP-1 medicine often leads to appetite returning and weight regain. Learn what to expect, how to reduce regain and how to stop safely with your."
+description: "Stopping a GLP-1 medicine often leads to appetite returning and weight regain. What to expect, how to reduce regain and how to stop safely."
 heading: "What Happens When You Stop a GLP-1 Medicine?"
 standfirst: "Stopping a GLP-1 medicine often leads to appetite returning and weight regain. Learn what to expect, how to reduce regain and how to stop safely with your doctor."
 topic: diabetes-metabolism

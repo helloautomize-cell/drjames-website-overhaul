@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "Fatty Liver Disease: Causes, Symptoms & How to Reverse It"
-description: "Fatty liver disease means that excess fat has built up inside the liver. Many people have no obvious symptoms when it first develops, which is why it is."
+description: "Fatty liver disease means excess fat has built up in the liver. Learn the causes, why symptoms come late, and how weight loss can improve it."
 heading: "Fatty Liver Disease: Causes, Symptoms & How to Reverse It"
 standfirst: "Fatty liver disease means that excess fat has built up inside the liver. Many people have no obvious symptoms when it first develops, which is why it is often discovered during a routine blood test or an abdominal ultrasound."
 topic: kidney-liver-gut
@@ -644,7 +644,7 @@ Fact: Commercial "detox" products are not a proven treatment for MASLD. Some sup
 
 - [New Medication Options for Advanced Fatty Liver Disease: What Patients Should Know](/health-library/new-medication-options-advanced-fatty-liver-disease/)
 
-- [Primary Care Doctor or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/)
+- [GP, Internist or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/)
 
 Being told that you have fatty liver can be unsettling, particularly when the finding appears unexpectedly on an ultrasound report.
 

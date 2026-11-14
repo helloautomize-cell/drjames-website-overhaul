@@ -121,7 +121,7 @@ Talk to your doctor if a routine test shows high ALT or AST, especially if the r
 
 :::
 
-You may also find these guides helpful: [NAFLD, MASLD, MASH: Why Fatty Liver Disease Has So Many Names Now](/health-library/nafld-masld-mash-fatty-liver-disease-names/), [Primary Care Doctor or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/).
+You may also find these guides helpful: [NAFLD, MASLD, MASH: Why Fatty Liver Disease Has So Many Names Now](/health-library/nafld-masld-mash-fatty-liver-disease-names/), [GP, Internist or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/).
 
 ## What to do with a raised result
 

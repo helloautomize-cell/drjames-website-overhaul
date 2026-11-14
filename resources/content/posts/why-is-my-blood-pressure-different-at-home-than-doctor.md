@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "Why Is My Blood Pressure Different at Home?"
-description: "Home and clinic blood pressure readings often disagree. Learn why white-coat and masked hypertension happen, how to measure at home, and when to see a."
+description: "Home and clinic blood pressure readings often disagree. Why white-coat and masked hypertension happen, how to measure at home, and when to get checked."
 heading: "Why Is My Blood Pressure Different at Home Than at the Doctor's Office?"
 standfirst: "Home and clinic blood pressure readings often disagree. Learn why white-coat and masked hypertension happen, how to measure at home, and when to see a doctor."
 topic: heart-blood-pressure

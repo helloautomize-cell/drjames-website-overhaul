@@ -129,7 +129,7 @@ Ask your doctor about your liver scarring stage if you have fatty liver with dia
 
 :::
 
-You may also find these guides helpful: [NAFLD, MASLD, MASH: Why Fatty Liver Disease Has So Many Names Now](/health-library/nafld-masld-mash-fatty-liver-disease-names/), [Primary Care Doctor or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/).
+You may also find these guides helpful: [NAFLD, MASLD, MASH: Why Fatty Liver Disease Has So Many Names Now](/health-library/nafld-masld-mash-fatty-liver-disease-names/), [GP, Internist or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/).
 
 ## Where the new medicines fit
 

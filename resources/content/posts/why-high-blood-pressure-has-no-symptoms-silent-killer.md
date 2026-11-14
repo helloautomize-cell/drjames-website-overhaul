@@ -112,7 +112,7 @@ If your doctor prescribes medicine, keep taking it as directed. Many people stop
 
 If you have not had a recent blood pressure measurement, ask a healthcare professional when to check it. Repeated elevated readings should be assessed. Very high readings or symptoms such as chest pain, severe breathlessness or new neurological symptoms need urgent medical assessment rather than a routine booking.
 
-You may also find these guides helpful: [Primary Care Doctor or Cardiologist for Blood Pressure?](/health-library/primary-care-doctor-or-cardiologist-blood-pressure/), [Why Is My Blood Pressure Different at Home Than at the Doctor's Office?](/health-library/why-is-my-blood-pressure-different-at-home-than-doctor/), [How to Lower Blood Pressure Naturally: A Step-by-Step Guide](/health-library/how-to-lower-blood-pressure-naturally-step-by-step/).
+You may also find these guides helpful: [GP, Internist or Cardiologist for Blood Pressure?](/health-library/primary-care-doctor-or-cardiologist-blood-pressure/), [Why Is My Blood Pressure Different at Home Than at the Doctor's Office?](/health-library/why-is-my-blood-pressure-different-at-home-than-doctor/), [How to Lower Blood Pressure Naturally: A Step-by-Step Guide](/health-library/how-to-lower-blood-pressure-naturally-step-by-step/).
 
 ## The check that takes minutes
 

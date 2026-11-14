@@ -121,7 +121,7 @@ Talk to your doctor if you use melatonin nightly for months, if you have heart d
 
 :::
 
-You may also find these guides helpful: [Sleep Apnea or Insomnia? Why the Symptoms Overlap and How to Tell Them Apart](/health-library/sleep-apnea-vs-insomnia-symptoms/), [Think You Might Have Sleep Apnea? A Step-by-Step Guide to Getting Evaluated](/health-library/think-you-have-sleep-apnea-evaluation-guide/), [Primary Care Doctor or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/).
+You may also find these guides helpful: [Sleep Apnea or Insomnia? Why the Symptoms Overlap and How to Tell Them Apart](/health-library/sleep-apnea-vs-insomnia-symptoms/), [Think You Might Have Sleep Apnea? A Step-by-Step Guide to Getting Evaluated](/health-library/think-you-have-sleep-apnea-evaluation-guide/), [GP, Internist or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/).
 
 ## Using melatonin sensibly
 

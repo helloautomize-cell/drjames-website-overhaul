@@ -17,9 +17,9 @@ imageAlt: "Doctor discussing autoimmune thyroid conditions with a patient"
 imageCaption: null
 imageCredit: null
 imageFocus: "50% 40%"
-quickAnswer: "Uncomplicated hypothyroidism and stable thyroid conditions are often diagnosed, treated and monitored by a primary care or internal medicine doctor. An endocrinologist may be helpful when the diagnosis is unclear, hyperthyroidism needs specialist treatment, thyroid nodules need evaluation, levels are hard to control, pregnancy is involved, or other hormone problems are suspected."
+quickAnswer: "Uncomplicated hypothyroidism and stable thyroid conditions are often diagnosed, treated and monitored by a GP or internal medicine doctor. An endocrinologist may be helpful when the diagnosis is unclear, hyperthyroidism needs specialist treatment, thyroid nodules need evaluation, levels are hard to control, pregnancy is involved, or other hormone problems are suspected."
 keyTakeaways:
-  - "Many thyroid conditions are managed in primary care."
+  - "Many thyroid conditions are managed by a GP or internist."
   - "Endocrinologists handle complex or unusual cases."
   - "Referral is common for hyperthyroidism and nodules."
   - "Both doctors can work together."
@@ -27,7 +27,7 @@ keyTakeaways:
 questionsToAsk: []
 faqs:
   - q: "Can a general physician treat hypothyroidism?"
-    a: "Yes. Most cases of uncomplicated hypothyroidism are diagnosed, treated and monitored effectively by primary care or internal medicine doctors. An endocrinologist usually steps in when results are unusual, treatment is not working, or nodules or pregnancy are involved."
+    a: "Yes. Most cases of uncomplicated hypothyroidism are diagnosed, treated and monitored effectively by GPs or internal medicine doctors. An endocrinologist usually steps in when results are unusual, treatment is not working, or nodules or pregnancy are involved."
   - q: "When should I see an endocrinologist for thyroid?"
     a: "Consider an endocrinologist for hyperthyroidism needing specialist treatment, thyroid nodules, levels that are hard to control, unusual test results, thyroid eye disease or complex pregnancy-related thyroid issues."
   - q: "Is an endocrinologist better than an internist for thyroid?"
@@ -35,7 +35,7 @@ faqs:
   - q: "Do thyroid nodules need a specialist?"
     a: "Many nodules are harmless, but evaluation with ultrasound and sometimes a biopsy may be needed. Your doctor will decide whether specialist assessment is appropriate."
   - q: "Can my doctor adjust my thyroid dose?"
-    a: "Yes. Primary care doctors commonly adjust thyroid medication based on symptoms and blood tests. Do not change the dose on your own."
+    a: "Yes. GPs commonly adjust thyroid medication based on symptoms and blood tests. Do not change the dose on your own."
 sources:
   - name: "NHS: Underactive thyroid (hypothyroidism)"
     url: "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/"
@@ -48,11 +48,11 @@ role: "support"
 clusterOrder: 5
 ---
 
-When you are diagnosed with a thyroid problem, you may wonder whether you need a specialist. Primary care and internal medicine doctors manage many thyroid conditions well, while endocrinologists, who specialise in hormones, help with complex or difficult cases.
+When you are diagnosed with a thyroid problem, you may wonder whether you need a specialist. GPs and internal medicine doctors manage many thyroid conditions well, while endocrinologists, who specialise in hormones, help with complex or difficult cases.
 
 For the wider picture, see our guide on [Thyroid Disorders Explained: Hypothyroidism vs. Hyperthyroidism](/health-library/hypothyroidism-vs-hyperthyroidism-symptoms/).
 
-## What Can a Primary Care or Internal Medicine Doctor Do?
+## What Can a GP or Internal Medicine Doctor Do?
 
 - Assess symptoms and order thyroid tests
 
@@ -92,7 +92,7 @@ A referral does not mean the condition is serious. It means specialist input may
 
 ## Can Both Doctors Work Together?
 
-Yes. Often an endocrinologist advises on a plan, and the primary care doctor continues long-term monitoring and manages other conditions.
+Yes. Often an endocrinologist advises on a plan, and the GP continues long-term monitoring and manages other conditions.
 
 ## How Should You Take Thyroid Medication?
 
@@ -100,7 +100,7 @@ Take levothyroxine as directed, usually on an empty stomach with water, and keep
 
 ## How Do You Choose?
 
-For straightforward, stable thyroid conditions, a primary care or internal medicine doctor is usually suitable. For complex or difficult cases, an endocrinologist adds expertise. What matters most is consistent follow-up and a doctor who knows your full health picture.
+For straightforward, stable thyroid conditions, a GP or internal medicine doctor is usually suitable. For complex or difficult cases, an endocrinologist adds expertise. What matters most is consistent follow-up and a doctor who knows your full health picture.
 
 You may also find these guides helpful: [Normal Thyroid Test but Still Feeling Unwell? What Now](/health-library/normal-thyroid-test-still-feel-unwell/), [Is Your Anxiety Actually Your Thyroid? When to Test](/health-library/anxiety-or-thyroid-when-to-test/).
 

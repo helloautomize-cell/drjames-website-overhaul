@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "GLP-1 Side Effects and How to Manage Them"
-description: "Nausea, constipation and reduced appetite are common GLP-1 side effects. Learn practical tips to manage them, rare serious risks and when to call your."
+description: "Nausea, constipation and reduced appetite are common GLP-1 side effects. Practical ways to manage them, rare serious risks and when to call your doctor."
 heading: "GLP-1 Side Effects and How to Manage Them"
 standfirst: "Nausea, constipation and reduced appetite are common GLP-1 side effects. Learn practical tips to manage them, rare serious risks and when to call your doctor."
 topic: diabetes-metabolism

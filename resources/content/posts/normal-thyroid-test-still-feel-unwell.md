@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "Normal Thyroid Test but Still Feeling Unwell? What Now"
-description: "A normal thyroid test does not mean your symptoms are imagined. Learn what normal results mean, other common causes of tiredness and weight change, and."
+description: "A normal thyroid test does not mean your symptoms are imagined. What normal results mean and other common causes of tiredness and weight change."
 heading: "Normal Thyroid Test but Still Feeling Unwell? What Now"
 standfirst: "A normal thyroid test does not mean your symptoms are imagined. Learn what normal results mean, other common causes of tiredness and weight change, and next steps."
 topic: diabetes-metabolism

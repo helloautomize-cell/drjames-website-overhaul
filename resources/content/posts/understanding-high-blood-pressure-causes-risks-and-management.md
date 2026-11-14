@@ -618,7 +618,7 @@ Because heart and circulation symptoms can overlap, our guide on [heart disease 
 
 - [Why Is My Blood Pressure Different at Home Than at the Doctor's Office?](/health-library/why-is-my-blood-pressure-different-at-home-than-doctor/)
 
-- [Primary Care Doctor or Cardiologist for Blood Pressure?](/health-library/primary-care-doctor-or-cardiologist-blood-pressure/)
+- [GP, Internist or Cardiologist for Blood Pressure?](/health-library/primary-care-doctor-or-cardiologist-blood-pressure/)
 
 High blood pressure is an unusual condition in one important respect: you can have it for years without feeling ill.
 

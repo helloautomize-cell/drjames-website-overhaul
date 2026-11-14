@@ -17,18 +17,18 @@ imageAlt: "Patient meeting a liver specialist for ongoing follow up care"
 imageCaption: null
 imageCredit: null
 imageFocus: "50% 40%"
-quickAnswer: "Many people with fatty liver can start with a primary care or internal medicine doctor, who can review liver tests, metabolic risks, medicines and alcohol use. A liver specialist (hepatologist or gastroenterologist) becomes important when there are signs of liver scarring, unclear results or more advanced disease. The two doctors often share care."
+quickAnswer: "Many people with fatty liver can start with a GP or internal medicine doctor, who can review liver tests, metabolic risks, medicines and alcohol use. A liver specialist (hepatologist or gastroenterologist) becomes important when there are signs of liver scarring, unclear results or more advanced disease. The two doctors often share care."
 keyTakeaways:
-  - "Many people with fatty liver can begin care with a primary care or internal medicine doctor."
+  - "Many people with fatty liver can begin care with a GP or internal medicine doctor."
   - "Management often includes addressing metabolic risk factors such as diabetes, weight, cholesterol, and blood pressure."
   - "A hepatologist or gastroenterologist may be needed when there are concerns about liver fibrosis, advanced disease, or an uncertain diagnosis."
   - "Normal liver enzymes do not always rule out significant liver disease."
   - "Assessing liver fibrosis is an important part of understanding long-term risk."
-  - "Primary care and liver specialists can work together when specialist care is needed."
+  - "GPs and liver specialists can work together when specialist care is needed."
 questionsToAsk: []
 faqs:
-  - q: "Can a primary care doctor treat fatty liver?"
-    a: "Yes. Primary care or internal medicine doctors can evaluate many cases of fatty liver and manage associated conditions such as diabetes, high cholesterol, high blood pressure, and weight-related metabolic risk."
+  - q: "Can a GP treat fatty liver?"
+    a: "Yes. GPs or internal medicine doctors can evaluate many cases of fatty liver and manage associated conditions such as diabetes, high cholesterol, high blood pressure, and weight-related metabolic risk."
   - q: "When should I see a hepatologist for fatty liver?"
     a: "A hepatology referral may be appropriate when there is concern about significant liver fibrosis, advanced liver disease, persistent unexplained liver abnormalities, or uncertainty about the diagnosis."
   - q: "Is a gastroenterologist the same as a liver specialist?"
@@ -55,13 +55,13 @@ Being told that you have [fatty liver disease](/health-library/fatty-liver-disea
 
 Not necessarily.
 
-Many people with [fatty liver](/conditions/fatty-liver/) can begin evaluation and management with a primary care or internal medicine doctor. These doctors can assess common risk factors, review blood tests and imaging, and address related conditions such as obesity, diabetes, high cholesterol, and high blood pressure.
+Many people with [fatty liver](/conditions/fatty-liver/) can begin evaluation and management with a GP or internal medicine doctor. These doctors can assess common risk factors, review blood tests and imaging, and address related conditions such as obesity, diabetes, high cholesterol, and high blood pressure.
 
 A liver specialist may become important when there are signs of more advanced liver disease, uncertainty about the diagnosis, or a need for more specialised assessment.
 
-## What Can a Primary Care Doctor Do?
+## What Can a GP Do?
 
-Primary care is often the starting point after fatty liver is discovered on an ultrasound, blood test, or other evaluation.
+A GP or internist is often the starting point after fatty liver is discovered on an ultrasound, blood test, or other evaluation.
 
 Your doctor can review:
 
@@ -119,11 +119,11 @@ Some people with fatty liver and clinically important liver disease may not have
 
 If fatty liver has been identified, ask your doctor whether your risk of liver fibrosis needs further evaluation.
 
-## Primary Care and Liver Specialists Can Work Together
+## GPs and Liver Specialists Can Work Together
 
 You do not necessarily have to choose one doctor permanently.
 
-A primary care or internal medicine doctor can continue managing your broader health while a hepatologist or gastroenterologist provides specialist input when needed.
+A GP or internal medicine doctor can continue managing your broader health while a hepatologist or gastroenterologist provides specialist input when needed.
 
 This team-based approach can be particularly useful when fatty liver occurs alongside diabetes, obesity, high cholesterol, or other metabolic conditions.
 
@@ -139,7 +139,7 @@ You may also find these guides helpful: [NAFLD, MASLD, MASH: Why Fatty Liver Dis
 
 ## Starting with the right doctor
 
-A fatty liver diagnosis does not automatically mean you need a liver specialist. For many people, primary care or internal medicine is an appropriate place to begin evaluation and management. The important question is whether there are signs of liver injury or fibrosis that require more specialised assessment. Your doctor can review your risk factors and test results and determine whether monitoring, lifestyle-focused management, further testing, or referral to a liver specialist is appropriate.
+A fatty liver diagnosis does not automatically mean you need a liver specialist. For many people, a GP or internal medicine clinic is an appropriate place to begin evaluation and management. The important question is whether there are signs of liver injury or fibrosis that require more specialised assessment. Your doctor can review your risk factors and test results and determine whether monitoring, lifestyle-focused management, further testing, or referral to a liver specialist is appropriate.
 
 This article is for general information and does not replace personal medical advice.
 
