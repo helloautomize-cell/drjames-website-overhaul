@@ -11,7 +11,7 @@ const STEPS: { badge: BadgeName; title: string; body: ReactNode; chips?: string[
     title: "Book",
     body: (
       <>
-        WhatsApp or call +968 9751 0975. Appointments only — we confirm your time by message.{" "}
+        WhatsApp or call +968 9751 0975. Appointments only: we confirm your time by message.{" "}
         <Confirm>Reply time to be confirmed</Confirm>
       </>
     ),
