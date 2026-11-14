@@ -14,7 +14,7 @@ import {
   medicalWebPageNode,
   physicianNode,
   hospitalNode,
-  medicalClinicNode,
+  practiceNode,
   websiteNode,
 } from "@/lib/seo";
 
@@ -35,7 +35,7 @@ export async function generateMetadata({
   if (!g) return {};
   return pageMeta(
     `${g.label} guides`,
-    `${g.intro} Plain-language guides written and reviewed by Dr. James.`,
+    `${g.intro} Guides written and reviewed by Dr. James.`,
     `/health-library/topic/${topic}/`,
   );
 }
@@ -65,7 +65,7 @@ export default async function TopicPage({ params }: { params: Promise<{ topic: s
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
+          practiceNode,
           medicalWebPageNode(
             `/health-library/topic/${g.id}/`,
             `${g.label} guides`,

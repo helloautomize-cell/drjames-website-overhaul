@@ -22,7 +22,7 @@ export type Cluster = {
   n: number;
   name: string;
   pillar: PostMeta;
-  /** The five support guides in calendar order (clusterOrder 1-5). */
+  /** Up to five support guides in calendar order (clusterOrder 1-5). */
   supports: PostMeta[];
 };
 
@@ -46,10 +46,10 @@ export function clusterPosts(posts: PostMeta[]): Cluster[] {
     const supports = members
       .filter((p) => p.role === "support")
       .sort((a, b) => (a.clusterOrder ?? 99) - (b.clusterOrder ?? 99));
-    if (pillars.length !== 1 || supports.length !== 5) {
+    if (pillars.length !== 1 || supports.length < 1 || supports.length > 5) {
       throw new Error(
         `Health Library cluster ${c.n} (${c.name}) must have exactly 1 pillar ` +
-          `and 5 support guides; found ${pillars.length} pillar(s) and ` +
+          `and 1 to 5 support guides; found ${pillars.length} pillar(s) and ` +
           `${supports.length} support(s) [${members.map((m) => m.slug).join(", ")}].`,
       );
     }

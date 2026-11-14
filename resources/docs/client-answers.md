@@ -61,7 +61,7 @@ We do not need treatment details (protocols, drug names, machine models). The si
 
 ## E. Brand assets
 
-33. ★ **Logo source file.** The logo is an AI-generated PNG. Is there an SVG, AI or PDF version? If not, we redraw it as SVG for approval. OK?
+33. ★ **Logo source file.** The logo is a PNG only. Is there an SVG, AI or PDF version? If not, we redraw it as SVG for approval. OK?
 34. **Hospital brand rules.** Are there any rules about using the Badr Al Samaa name, logo or photos inside the hospital?
 35. **Service badges.** Who makes the 18 illustrated badges, the agency or the client? The prompt is in the style guide.
 

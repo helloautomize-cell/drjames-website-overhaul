@@ -136,9 +136,9 @@ If you feel too sleepy to drive safely, do not try to push through it. Stop driv
 
 See a doctor if you snore loudly with daytime sleepiness, wake gasping, or have high blood pressure that is hard to control. Never drive or operate machinery when you are very drowsy.
 
-You may also find these guides helpful: [Sleep Apnea or Insomnia? Why the Symptoms Overlap and How to Tell Them Apart](/health-library/sleep-apnea-vs-insomnia-symptoms/), [New Medication Options for Sleep Apnea: What Patients Should Know](/health-library/new-medication-options-for-sleep-apnea/), [Primary Care Doctor or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/).
+You may also find these guides helpful: [Sleep Apnea or Insomnia? Why the Symptoms Overlap and How to Tell Them Apart](/health-library/sleep-apnea-vs-insomnia-symptoms/), [New Medication Options for Sleep Apnea: What Patients Should Know](/health-library/new-medication-options-for-sleep-apnea/), [GP, Internist or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/).
 
-## Final Thoughts
+## Your next step
 
 If you think you may have sleep apnea, you do not need to diagnose yourself. Start by discussing your symptoms with a doctor. A careful medical history, risk assessment, and appropriate sleep testing can help determine whether repeated breathing disturbances are affecting your sleep. Identifying the problem is the first step toward choosing treatment that can improve sleep quality, daytime alertness, and overall health.
 

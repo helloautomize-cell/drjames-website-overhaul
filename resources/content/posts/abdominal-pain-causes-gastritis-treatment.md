@@ -359,8 +359,6 @@ Fact: The occasional antacid is usually harmless. Needing them most days for wee
 
 ## Which guides go deeper on this topic?
 
-- [What Causes Abdominal Pain? Common Causes by Location, Timing and Symptoms](/health-library/what-causes-abdominal-pain/)
-
 - [Gastritis Symptoms: What Does Gastritis Pain Feel Like and Where Does It Hurt?](/health-library/gastritis-symptoms-what-does-gastritis-pain-feel-like/)
 
 - [Gastritis vs Acid Reflux: What Is the Difference Between the Symptoms?](/health-library/gastritis-vs-acid-reflux-symptoms/)
@@ -369,7 +367,7 @@ Fact: The occasional antacid is usually harmless. Needing them most days for wee
 
 - [When Is Abdominal Pain Serious? Warning Signs You Should Not Ignore](/health-library/when-is-abdominal-pain-serious-warning-signs/)
 
-## Final Thoughts
+## Getting abdominal pain checked
 
 Most abdominal pain has a cause that can be managed, and gastritis usually improves well once its trigger is identified. The hard part is that very different conditions can feel alike, and a few of them can't wait. Noticing where the pain is, how it behaves and what comes with it will help you decide whether to watch and wait, see a doctor, or get help now.
 

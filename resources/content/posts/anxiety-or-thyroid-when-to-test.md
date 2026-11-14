@@ -124,7 +124,7 @@ Seek urgent care for chest pain, fainting, severe breathlessness, a very fast or
 
 You may also find these guides helpful: [Normal Thyroid Test but Still Feeling Unwell? What Now](/health-library/normal-thyroid-test-still-feel-unwell/), [Ashwagandha and Thyroid Medication: Is It Safe?](/health-library/ashwagandha-thyroid-medication-safety/).
 
-## Final Thoughts
+## When in doubt, test the thyroid
 
 If your anxiety feels physical and comes with other changes, it is worth checking your thyroid. Either way, effective help is available.
 

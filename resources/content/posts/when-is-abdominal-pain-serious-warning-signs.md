@@ -156,9 +156,9 @@ A physical examination may be followed by blood tests, urine testing, ultrasound
 
 The correct evaluation depends on your symptoms and suspected cause.
 
-You may also find these guides helpful: [What Causes Abdominal Pain? Common Causes by Location, Timing and Symptoms](/health-library/what-causes-abdominal-pain/), [Gastritis Symptoms: What Does Gastritis Pain Feel Like and Where Does It Hurt?](/health-library/gastritis-symptoms-what-does-gastritis-pain-feel-like/), [Gastritis vs Acid Reflux: What Is the Difference Between the Symptoms?](/health-library/gastritis-vs-acid-reflux-symptoms/).
+You may also find these guides helpful: [Gastritis Symptoms: What Does Gastritis Pain Feel Like and Where Does It Hurt?](/health-library/gastritis-symptoms-what-does-gastritis-pain-feel-like/), [Gastritis vs Acid Reflux: What Is the Difference Between the Symptoms?](/health-library/gastritis-vs-acid-reflux-symptoms/).
 
-## Final Thoughts
+## Knowing when to act
 
 Most abdominal pain is not an emergency, but certain patterns and accompanying symptoms can signal a more serious problem. Severe or worsening pain, digestive bleeding, persistent vomiting, fainting, significant swelling, or other concerning symptoms should prompt medical attention rather than waiting for the problem to resolve. Even when pain is mild, recurring or persistent symptoms deserve evaluation. Understanding the warning signs can help you know when abdominal pain needs more than home care.
 

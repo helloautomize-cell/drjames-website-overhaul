@@ -134,9 +134,9 @@ Your doctor may assess your symptoms, inhaler technique, medication use, possibl
 
 Do not increase the frequency of your inhaler or start additional medication without professional advice.
 
-You may also find these guides helpful: [What Are the Symptoms of Asthma? Early Signs, Common Triggers and Warning Symptoms](/health-library/asthma-symptoms-early-signs-common-triggers/), [Asthma vs COPD: What Is the Difference and How Can You Tell?](/health-library/asthma-vs-copd-difference-symptoms/), [When Should You See a Doctor for Shortness of Breath or Breathing Difficulty?](/health-library/when-to-see-doctor-for-shortness-of-breath/).
+You may also find these guides helpful: [Asthma vs COPD: What Is the Difference and How Can You Tell?](/health-library/asthma-vs-copd-difference-symptoms/), [When Should You See a Doctor for Shortness of Breath or Breathing Difficulty?](/health-library/when-to-see-doctor-for-shortness-of-breath/).
 
-## Final Thoughts
+## Time for a review, not more puffs
 
 Being short of breath despite using an inhaler is a reason to reassess the situation, not simply to take more medication. The cause may be uncontrolled asthma, inhaler technique, ongoing triggers, or an entirely different medical condition. If breathlessness keeps returning or is getting worse, speak with a healthcare professional for a proper evaluation. If breathing becomes severe or rapidly deteriorates, seek urgent medical care.
 

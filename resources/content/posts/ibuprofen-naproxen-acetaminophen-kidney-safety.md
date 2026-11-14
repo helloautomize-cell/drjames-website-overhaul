@@ -117,9 +117,9 @@ Long-term self-treatment can delay diagnosis and may increase medication-related
 
 Speak to a doctor before using painkillers regularly if you have kidney disease, diabetes, high blood pressure or heart problems. Seek medical advice if pain lasts more than a few days, or if you notice reduced urine, swelling or unusual tiredness after taking pain medicine.
 
-You may also find these guides helpful: [Early Signs of Kidney Disease: Why Foamy Urine and Fatigue Matter](/health-library/early-signs-of-kidney-disease-foamy-urine-fatigue/), [Primary Care Doctor or Nephrologist? Who Should Manage Your Kidney Health?](/health-library/primary-care-doctor-or-nephrologist-kidney-health/), [Do Kidney Cleanses Actually Work? What the Evidence Really Shows](/health-library/do-kidney-cleanses-work/).
+You may also find these guides helpful: [Early Signs of Kidney Disease: Why Foamy Urine and Fatigue Matter](/health-library/early-signs-of-kidney-disease-foamy-urine-fatigue/), [GP, Internist or Nephrologist? Who Should Manage Your Kidney Health?](/health-library/primary-care-doctor-or-nephrologist-kidney-health/), [Do Kidney Cleanses Actually Work? What the Evidence Really Shows](/health-library/do-kidney-cleanses-work/).
 
-## Final Thoughts
+## Choosing a painkiller safely
 
 There is no single painkiller that is automatically safe for everyone. Ibuprofen and naproxen require particular caution because NSAIDs can affect kidney function, while acetaminophen has important dosing and liver-safety considerations. Your kidney function, other medical conditions, medications, and how long you need pain relief all matter. If you have kidney disease or regularly need pain medication, speak with your doctor before choosing a treatment.
 

@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "Understanding High Blood Pressure: Causes and Risks"
-description: "You can have high blood pressure and feel perfectly well. That is one of the reasons hypertension is so often discovered during an unrelated appointment,"
+description: "You can have high blood pressure and feel perfectly well. Learn what causes hypertension, the risks it carries and how it is managed."
 heading: "Understanding High Blood Pressure: Causes, Risks & Management"
 standfirst: "You can have high blood pressure and feel perfectly well. That is one of the reasons hypertension is so often discovered during an unrelated appointment,"
 topic: heart-blood-pressure
@@ -608,8 +608,6 @@ A series of readings gives your doctor much more information than saying, "My bl
 
 Because heart and circulation symptoms can overlap, our guide on [heart disease warning signs](/health-library/heart-disease-warning-signs/) is also worth reading.
 
-## Final Thoughts
-
 ## Which guides go deeper on this topic?
 
 - [Why High Blood Pressure Has No Symptoms: The Silent Killer](/health-library/why-high-blood-pressure-has-no-symptoms-silent-killer/)
@@ -620,7 +618,7 @@ Because heart and circulation symptoms can overlap, our guide on [heart disease 
 
 - [Why Is My Blood Pressure Different at Home Than at the Doctor's Office?](/health-library/why-is-my-blood-pressure-different-at-home-than-doctor/)
 
-- [Primary Care Doctor or Cardiologist for Blood Pressure?](/health-library/primary-care-doctor-or-cardiologist-blood-pressure/)
+- [GP, Internist or Cardiologist for Blood Pressure?](/health-library/primary-care-doctor-or-cardiologist-blood-pressure/)
 
 High blood pressure is an unusual condition in one important respect: you can have it for years without feeling ill.
 

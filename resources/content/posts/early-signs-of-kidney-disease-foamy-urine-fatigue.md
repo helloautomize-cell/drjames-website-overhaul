@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "Early Signs of Kidney Disease"
-description: "Kidney disease can develop quietly without obvious symptoms. Foamy urine and persistent fatigue may sometimes signal a kidney problem, especially when"
+description: "Kidney disease can develop quietly. Foamy urine and lasting fatigue can sometimes signal a kidney problem, especially with swelling or urine changes."
 heading: "Early Signs of Kidney Disease: Why Foamy Urine and Fatigue Matter"
 standfirst: "Kidney disease can develop quietly without obvious symptoms. Foamy urine and persistent fatigue may sometimes signal a kidney problem, especially when they occur with swelling, changes in urination, or other warning signs."
 topic: kidney-liver-gut
@@ -115,9 +115,9 @@ See a healthcare professional if foamy urine is persistent, you notice blood in 
 
 Early evaluation can help identify whether the kidneys are involved and whether further testing or treatment is needed.
 
-You may also find these guides helpful: [Primary Care Doctor or Nephrologist? Who Should Manage Your Kidney Health?](/health-library/primary-care-doctor-or-nephrologist-kidney-health/), [Is a Nephrologist Referral Bad News? What It Actually Means for Your Kidneys](/health-library/nephrologist-referral-what-it-means-for-your-kidneys/), [Do Kidney Cleanses Actually Work? What the Evidence Really Shows](/health-library/do-kidney-cleanses-work/).
+You may also find these guides helpful: [GP, Internist or Nephrologist? Who Should Manage Your Kidney Health?](/health-library/primary-care-doctor-or-nephrologist-kidney-health/), [Is a Nephrologist Referral Bad News? What It Actually Means for Your Kidneys](/health-library/nephrologist-referral-what-it-means-for-your-kidneys/), [Do Kidney Cleanses Actually Work? What the Evidence Really Shows](/health-library/do-kidney-cleanses-work/).
 
-## Final Thoughts
+## If the symptoms keep coming back
 
 Foamy urine and persistent fatigue do not automatically mean you have kidney disease, but recurring or unexplained symptoms should not be ignored. [Kidney problems](/conditions/kidney-problems/) can develop quietly, making appropriate medical evaluation important. If you notice persistent urinary changes, swelling, or unexplained fatigue, speak with a healthcare professional about whether kidney function testing is appropriate.
 

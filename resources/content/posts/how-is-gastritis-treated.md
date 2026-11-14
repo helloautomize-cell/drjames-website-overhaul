@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "How Is Gastritis Treated? Causes, Tests, Lifestyle"
-description: "Gastritis treatment depends on what is inflaming the stomach lining — acid, H. pylori, medicines or alcohol. How each cause is found and treated."
+description: "Gastritis treatment depends on what is inflaming the stomach lining: acid, H. pylori, medicines or alcohol. How each cause is found and treated."
 heading: "How Is Gastritis Treated? Causes, Tests and Lifestyle Measures That May Help"
 standfirst: "Gastritis treatment depends on what is causing inflammation of the stomach lining. Learn how doctors identify the cause, which tests may be recommended, how gastritis is treated, and which lifestyle measures may help protect your stomach."
 topic: kidney-liver-gut
@@ -134,9 +134,9 @@ Seek urgent medical attention if you vomit blood, pass black or bloody stools, e
 
 Persistent vomiting, unexplained weight loss, difficulty swallowing, or recurring abdominal pain should also be evaluated by a healthcare professional.
 
-You may also find these guides helpful: [Gastritis Symptoms: What Does Gastritis Pain Feel Like and Where Does It Hurt?](/health-library/gastritis-symptoms-what-does-gastritis-pain-feel-like/), [Gastritis vs Acid Reflux: What Is the Difference Between the Symptoms?](/health-library/gastritis-vs-acid-reflux-symptoms/), [What Causes Abdominal Pain? Common Causes by Location, Timing and Symptoms](/health-library/what-causes-abdominal-pain/).
+You may also find these guides helpful: [Gastritis Symptoms: What Does Gastritis Pain Feel Like and Where Does It Hurt?](/health-library/gastritis-symptoms-what-does-gastritis-pain-feel-like/), [Gastritis vs Acid Reflux: What Is the Difference Between the Symptoms?](/health-library/gastritis-vs-acid-reflux-symptoms/).
 
-## Final Thoughts
+## Getting gastritis treated properly
 
 Gastritis can often be managed effectively once the underlying cause is identified. Treatment may involve addressing H. pylori infection, reviewing medications, reducing stomach irritation, or using acid-reducing medicines when appropriate. Lifestyle changes can support recovery and help control symptoms, but they should not replace medical evaluation when symptoms persist. If your stomach pain keeps returning or you develop warning signs such as bleeding, severe pain, vomiting, or unexplained weight loss, seek professional medical advice.
 

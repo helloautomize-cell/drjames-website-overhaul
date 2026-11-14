@@ -195,6 +195,26 @@ export const site = {
   legalLastUpdated: "[CONFIRM]",
   mohLicence: "[CONFIRM: number]",
   languages: ["English"],
+  /** Topics for structured data: the specialty plus the conditions with a page on this site. */
+  knowsAbout: [
+    "Internal medicine",
+    "Diabetes",
+    "Prediabetes",
+    "High blood pressure",
+    "High cholesterol",
+    "Heart risk assessment",
+    "Thyroid disorders",
+    "Weight management",
+    "Fatty liver",
+    "Kidney problems",
+    "Asthma",
+    "Sleep apnoea",
+    "Chest infections and pneumonia",
+    "Digestive problems",
+    "Anaemia",
+    "Care for older adults",
+    "Preventive check-ups",
+  ],
   languagesConfirm: true,
 } as const;
 

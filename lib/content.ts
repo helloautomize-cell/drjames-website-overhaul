@@ -246,7 +246,7 @@ function parseFrontmatter<T>(file: { slug: string; raw: string }, schema: z.ZodT
   } catch (e) {
     if (e instanceof z.ZodError) {
       const lines = e.issues.map(
-        (i) => `  ${file.slug}.md: ${i.path.join(".") || "(root)"} — ${i.message}`,
+        (i) => `  ${file.slug}.md: ${i.path.join(".") || "(root)"}: ${i.message}`,
       );
       throw new Error(`Invalid front matter:\n${lines.join("\n")}`);
     }
@@ -319,6 +319,18 @@ export function isPublished(p: {
 /** Guides shown in listings, sitemap, RSS and static params. */
 export const publishedPostMeta = (): PostMeta[] =>
   IS_PROD ? postMeta().filter(isPublished) : postMeta();
+
+/** Plain markdown bodies for llms-full.txt; open [CONFIRM] items are removed. */
+const plainBody = (raw: string) =>
+  split(raw)
+    .content.replace(/\[CONFIRM[^\]]*\]/g, "")
+    .replace(/^:::.*$/gm, "")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+export const conditionBodies = (): { slug: string; body: string }[] =>
+  files.conditions().map((f) => ({ slug: f.slug, body: plainBody(f.raw) }));
+export const postBodies = (): { slug: string; body: string }[] =>
+  files.posts().map((f) => ({ slug: f.slug, body: plainBody(f.raw) }));
 
 export const legalMeta = (): LegalMeta[] => files.legal().map((f) => meta(f, legalFrontmatter));
 export const legalDoc = (slug: string): Promise<LegalDoc | null> =>

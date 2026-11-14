@@ -1,13 +1,13 @@
 /**
  * SEO helpers: per-page metadata and one JSON-LD @graph per page.
- * The SITE_INDEXABLE env var gates indexing until launch: while it is
- * unset or "false", every page is noindex and robots.txt disallows all.
+ * The SITE_INDEXABLE env var gates indexing: while it is unset or "false",
+ * every page is noindex and robots.txt disallows all.
  */
 import type { Metadata } from "next";
 import { site } from "./site-config";
 import type { Crumb } from "@/components/shell/Breadcrumbs";
 
-export const SITE_URL = process.env.SITE_URL ?? "https://drjamesp.com";
+export const SITE_URL = process.env.SITE_URL ?? "https://www.drjamesp.com";
 
 export const siteIndexable = process.env.SITE_INDEXABLE === "true";
 
@@ -15,23 +15,35 @@ const robots = siteIndexable
   ? { index: true, follow: true }
   : { index: false, follow: false };
 
+/** Must match the title template in app/layout.tsx. */
+export const TITLE_SUFFIX = " | Dr. James";
+const TITLE_MAX = 60;
+
 export function pageMeta(
   title: string,
   description: string,
   path: string,
-  opts: { noindex?: boolean } = {},
+  opts: { noindex?: boolean | "follow"; ogType?: "website" | "profile" | "article" } = {},
 ): Metadata {
+  // the layout template appends the brand suffix; skip it when the full
+  // title would run past the length search results show
+  const fitsSuffix = `${title}${TITLE_SUFFIX}`.length <= TITLE_MAX;
   return {
-    title,
+    title: fitsSuffix ? title : { absolute: title },
     description,
     alternates: { canonical: `${SITE_URL}${path}` },
-    robots: opts.noindex ? { index: false, follow: false } : robots,
+    robots:
+      opts.noindex === "follow"
+        ? { index: false, follow: true }
+        : opts.noindex
+          ? { index: false, follow: false }
+          : robots,
     openGraph: {
       title,
       description,
       url: `${SITE_URL}${path}`,
       siteName: site.name,
-      type: "website",
+      type: opts.ogType ?? "website",
       locale: "en_OM",
       // explicit: the root opengraph-image file does not apply to child
       // segments when openGraph is set per page
@@ -85,55 +97,64 @@ const logo = {
   height: 602,
 };
 
+/** Schema.org MedicalSpecialty values for the areas the practice covers. */
+const specialties = [
+  "https://schema.org/PrimaryCare",
+  "https://schema.org/Endocrine",
+  "https://schema.org/Cardiovascular",
+  "https://schema.org/Pulmonary",
+  "https://schema.org/Renal",
+  "https://schema.org/Gastroenterologic",
+  "https://schema.org/Geriatric",
+];
+
+/** The doctor as a person: credentials, role and profiles. */
 export const physicianNode = {
-  "@type": "Physician" as const,
+  "@type": "Person" as const,
   "@id": `${SITE_URL}/#dr-james`,
   name: site.name,
-  alternateName: site.logoName,
-  jobTitle: site.title,
+  alternateName: [site.logoName, site.shortName],
+  honorificPrefix: "Dr.",
+  jobTitle: `Specialist Internist; ${site.roleShort} and Head of Quality Control`,
   description: `${site.title}. ${site.role}.`,
-  medicalSpecialty: "InternalMedicine",
-  telephone: site.phoneDisplay.replace(/\s/g, ""),
-  email: site.email,
-  address,
   url: `${SITE_URL}${site.profileUrl}`,
   image: `${SITE_URL}/images/doctor/d04-headshot.jpg`,
-  // his personal profiles + the Google Maps listing; the Hospital node gets
-  // no sameAs — these are not the hospital's accounts
+  // his own profiles and the Google Maps listing
   sameAs: [...site.social.map((s) => s.href), site.mapsPlaceUrl],
+  worksFor: { "@id": `${SITE_URL}/#hospital` },
   workLocation: { "@id": `${SITE_URL}/#hospital` },
-  affiliation: { "@id": `${SITE_URL}/#hospital` },
   knowsLanguage: site.languages,
+  knowsAbout: site.knowsAbout,
   alumniOf: [
-    // confirmed institutions only; the MSc university stays out until the client
-    // confirms Cardiff vs University of South Wales (see site.training)
     {
       "@type": "CollegeOrUniversity",
       name: "Vinayaka Missions Kirupananda Variyar Medical College, Tamil Nadu",
     },
-    { "@type": "CollegeOrUniversity", name: "Manipal Institute of Health Sciences, Karnataka" },
     { "@type": "CollegeOrUniversity", name: "Cardiff University" },
     { "@type": "CollegeOrUniversity", name: "Vinayaka Missions University" },
     { "@type": "CollegeOrUniversity", name: "Coventry University" },
   ],
-  // TODO: add areaServed with the patient towns once the client confirms the list
   hasCredential: [
-    { "@type": "EducationalOccupationalCredential", name: "MBBS Medicine, 2002" },
-    { "@type": "EducationalOccupationalCredential", name: "MD Internal Medicine, Manipal, 2007" },
+    { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "MBBS Medicine, 2002" },
+    { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "MD Internal Medicine, Manipal, 2007" },
     {
       "@type": "EducationalOccupationalCredential",
+      credentialCategory: "diploma",
       name: "Postgraduate Diploma in Diabetes, Cardiff University, 2012",
     },
     {
       "@type": "EducationalOccupationalCredential",
+      credentialCategory: "degree",
       name: "MSc Diabetes, 2014",
     },
     {
       "@type": "EducationalOccupationalCredential",
+      credentialCategory: "degree",
       name: "MBA Hospital Management, Vinayaka Missions University, 2012",
     },
     {
       "@type": "EducationalOccupationalCredential",
+      credentialCategory: "degree",
       name: "DBA Business Administration, Coventry University, 2024",
     },
   ],
@@ -141,6 +162,35 @@ export const physicianNode = {
     "@type": "Organization" as const,
     name: `${c}, ${site.hospital}`,
   })),
+};
+
+/** The hospital he consults at: a reference only, its own site is the source. */
+export const hospitalNode = {
+  "@type": "Hospital" as const,
+  "@id": `${SITE_URL}/#hospital`,
+  name: site.hospital,
+  url: "https://www.brhoman.com/",
+};
+
+/** His practice as the one local listing on this site, matching Google Maps. */
+export const practiceNode = {
+  "@type": "IndividualPhysician" as const,
+  "@id": `${SITE_URL}/#physician`,
+  name: site.name,
+  alternateName: site.logoName,
+  description: `${site.title} at ${site.hospital}, Muscat.`,
+  url: `${SITE_URL}/`,
+  image: `${SITE_URL}/images/doctor/d04-headshot.jpg`,
+  logo,
+  telephone: site.phoneDisplay.replace(/\s/g, ""),
+  email: site.email,
+  medicalSpecialty: specialties,
+  practicesAt: { "@id": `${SITE_URL}/#hospital` },
+  address,
+  geo,
+  hasMap: site.mapsUrl,
+  sameAs: [site.mapsPlaceUrl],
+  openingHoursSpecification: openingHours,
   contactPoint: {
     "@type": "ContactPoint" as const,
     contactType: "appointments",
@@ -149,48 +199,17 @@ export const physicianNode = {
     url: `${SITE_URL}/contact/`,
     availableLanguage: site.languages,
   },
-  geo,
-  openingHoursSpecification: openingHours,
 };
 
-export const hospitalNode = {
-  "@type": "Hospital" as const,
-  "@id": `${SITE_URL}/#hospital`,
-  name: site.hospital,
-  address,
-  // the hospital's own contact details and profiles, from its official site
-  // brhoman.com — Dr. James's phone and socials are his, not the hospital's
-  telephone: "+96822387777",
-  url: "https://brhoman.com/",
-  image: `${SITE_URL}/images/doctor/d01-hero-2400w.jpg`,
-  sameAs: [
-    "https://www.instagram.com/badralsamaaroyal",
-    "https://x.com/badr_royal",
-    "https://youtube.com/@badralsamaaroyal",
-    "https://www.facebook.com/share/p/Znejy5cQj13zP19n/",
-  ],
-  hasMap: site.mapsUrl,
-  geo,
-  openingHoursSpecification: openingHours,
-};
-
-/** The Internal Medicine clinic Dr. James runs inside the hospital. */
-export const medicalClinicNode = {
-  "@type": "MedicalClinic" as const,
-  "@id": `${SITE_URL}/#clinic`,
-  name: `Internal Medicine Clinic — ${site.hospital}`,
-  medicalSpecialty: ["InternalMedicine", "Endocrinology"] as const,
-  address,
-  telephone: site.phoneDisplay.replace(/\s/g, ""),
-  url: `${SITE_URL}/`,
-  image: `${SITE_URL}/images/clinic/dr-james-consultation.jpg`,
-  logo,
-  sameAs: [site.mapsPlaceUrl],
-  geo,
-  isPartOf: { "@id": `${SITE_URL}/#hospital` },
-  employee: { "@id": `${SITE_URL}/#dr-james` },
-  openingHoursSpecification: openingHours,
-};
+/** The About page as a profile of the doctor. */
+export const profilePageNode = (url: string, name: string) => ({
+  "@type": "ProfilePage" as const,
+  "@id": `${SITE_URL}${url}#webpage`,
+  url: `${SITE_URL}${url}`,
+  name,
+  isPartOf: { "@id": `${SITE_URL}/#website` },
+  mainEntity: { "@id": `${SITE_URL}/#dr-james` },
+});
 
 export const websiteNode = {
   "@type": "WebSite" as const,
@@ -278,19 +297,18 @@ export const blogPostingNode = (opts: {
   ...(realDate(opts.lastReviewed)
     ? { lastReviewed: opts.lastReviewed, reviewedBy: { "@id": `${SITE_URL}/#dr-james` } }
     : {}),
-  // @id merges this with the canonical Physician node; name and url are
+  // @id merges this with the Person node; name and url are
   // inline so the Article fields resolve even without @id dereferencing
   author: {
-    "@type": "Physician" as const,
+    "@type": "Person" as const,
     "@id": `${SITE_URL}/#dr-james`,
     name: site.name,
     url: `${SITE_URL}${site.profileUrl}`,
   },
   publisher: {
-    "@type": "MedicalClinic" as const,
-    "@id": `${SITE_URL}/#clinic`,
-    name: medicalClinicNode.name,
-    logo,
+    "@type": "Person" as const,
+    "@id": `${SITE_URL}/#dr-james`,
+    name: site.name,
   },
   isPartOf: { "@id": `${SITE_URL}/#website` },
   ...(opts.about ? { about: opts.about } : {}),

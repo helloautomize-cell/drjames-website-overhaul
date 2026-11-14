@@ -152,7 +152,7 @@ If you regularly struggle to stay awake while driving or performing potentially 
 
 You may also find these guides helpful: [Think You Might Have Sleep Apnea? A Step-by-Step Guide to Getting Evaluated](/health-library/think-you-have-sleep-apnea-evaluation-guide/), [Is Melatonin Safe to Take Every Night? What the New Heart Research Actually Shows](/health-library/is-melatonin-safe-to-take-every-night/), [New Medication Options for Sleep Apnea: What Patients Should Know](/health-library/new-medication-options-for-sleep-apnea/).
 
-## Final Thoughts
+## Why the difference matters
 
 Insomnia and sleep apnea can look similar from the outside because both can leave you tired, irritable, and unable to concentrate. The important difference is what is causing the disrupted sleep. Difficulty falling or staying asleep may suggest insomnia, while snoring, gasping, breathing pauses, and significant daytime sleepiness can point toward sleep apnea. If your sleep problems continue, a medical evaluation can help identify the underlying cause and guide appropriate treatment.
 

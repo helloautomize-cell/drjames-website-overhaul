@@ -45,7 +45,7 @@ import {
   faqPageNode,
   physicianNode,
   hospitalNode,
-  medicalClinicNode,
+  practiceNode,
   websiteNode,
 } from "@/lib/seo";
 
@@ -120,7 +120,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
+          practiceNode,
           medicalWebPageNode(url, doc.heading, undefined, doc.reviewedOn ?? doc.lastReviewed),
           blogPostingNode({
             url,

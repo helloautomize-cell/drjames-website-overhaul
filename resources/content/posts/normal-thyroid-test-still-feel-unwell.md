@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "Normal Thyroid Test but Still Feeling Unwell? What Now"
-description: "A normal thyroid test does not mean your symptoms are imagined. Learn what normal results mean, other common causes of tiredness and weight change, and."
+description: "A normal thyroid test does not mean your symptoms are imagined. What normal results mean and other common causes of tiredness and weight change."
 heading: "Normal Thyroid Test but Still Feeling Unwell? What Now"
 standfirst: "A normal thyroid test does not mean your symptoms are imagined. Learn what normal results mean, other common causes of tiredness and weight change, and next steps."
 topic: diabetes-metabolism
@@ -120,7 +120,7 @@ Seek urgent care for chest pain, fainting, severe breathlessness, confusion, a v
 
 You may also find these guides helpful: [Is Your Anxiety Actually Your Thyroid? When to Test](/health-library/anxiety-or-thyroid-when-to-test/).
 
-## Final Thoughts
+## Your symptoms still deserve an answer
 
 Your symptoms are real and worth investigating. A thoughtful review can uncover the cause and guide treatment.
 

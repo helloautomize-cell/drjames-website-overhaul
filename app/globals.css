@@ -7997,6 +7997,7 @@ main > .sec:not(.x-night) {
   letter-spacing: -0.022em;
   margin: 18px 0 22px;
   color: #fff;
+  text-wrap: balance;
 }
 .hxo-h1 em.acc {
   color: var(--gold-2);

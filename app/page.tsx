@@ -22,13 +22,15 @@ import {
   websiteNode,
   physicianNode,
   hospitalNode,
-  medicalClinicNode,
+  practiceNode,
   medicalWebPageNode,
   faqPageNode,
 } from "@/lib/seo";
+const HOME_TITLE = `${site.name} | Internal Medicine, Muscat`;
+
 export const metadata: Metadata = pageMeta(
-  `${site.name} · ${site.title} in Muscat`,
-  "Specialist in Internal Medicine and Diabetes at Badr Al Samaa Royal Hospital, Muscat — one senior doctor for diabetes, heart, kidney, gut and sleep.",
+  HOME_TITLE,
+  "Dr. James Kumar Pallivathukkal, Specialist in Internal Medicine and Diabetes at Badr Al Samaa Royal Hospital, Muscat. Book by phone or WhatsApp.",
   "/",
 );
 
@@ -40,10 +42,10 @@ export default function Home() {
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
+          practiceNode,
           medicalWebPageNode(
             "/",
-            `${site.name} · ${site.title} in Muscat`,
+            HOME_TITLE,
             undefined,
             "[CONFIRM]",
           ),

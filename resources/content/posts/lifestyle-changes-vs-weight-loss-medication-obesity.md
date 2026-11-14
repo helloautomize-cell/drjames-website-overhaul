@@ -152,7 +152,7 @@ Talk to a doctor if lifestyle changes have not given enough benefit, or if you h
 
 You may also find these guides helpful: [Are Weight-Loss Injections Safe? Benefits, Risks and What Patients Should Know](/health-library/are-weight-loss-injections-safe/), [Why Is It So Hard to Lose Weight? Medical and Lifestyle Factors That Can Affect Weight](/health-library/why-is-it-hard-to-lose-weight-medical-lifestyle-factors/), [When Should You See a Doctor About Your Weight? Signs You May Benefit From Medical Weight Management](/health-library/when-to-see-doctor-about-your-weight/).
 
-## Final Thoughts
+## It is rarely one or the other
 
 The choice between lifestyle changes and weight-loss medication is not always an either-or decision. Lifestyle habits remain central to obesity management, while medication can provide additional support for people who meet appropriate criteria or have difficulty achieving sufficient weight loss through lifestyle measures alone. A medical evaluation can help determine whether lifestyle treatment, medication, or a combination of both is the most appropriate approach for your health and long-term goals.
 

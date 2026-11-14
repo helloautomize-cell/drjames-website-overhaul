@@ -59,7 +59,7 @@ Most adult sleep problems come down to a small group of conditions: insomnia, ob
 
 A lot of people put up with bad sleep for a long time. They blame work, children, age or the heat. Sometimes that's fair. Quite often, though, there's a specific problem behind it that can be found and treated.
 
-This guide walks through how the common [sleep disorders](/health-library/sleep-disorders/) differ, how they can affect the rest of your health, what a proper assessment involves, and when it's worth booking an appointment with a doctor in Muscat.
+This guide walks through how the common sleep disorders differ, how they can affect the rest of your health, what a proper assessment involves, and when it's worth booking an appointment with a doctor in Muscat.
 
 ## Why does sleep affect so much of your health?
 
@@ -315,9 +315,9 @@ If you're in Muscat and aren't sure whether your tiredness is a sleep disorder, 
 
 - [New Medication Options for Sleep Apnea: What Patients Should Know](/health-library/new-medication-options-for-sleep-apnea/)
 
-- [Primary Care Doctor or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/)
+- [GP, Internist or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/)
 
-## Final Thoughts
+## Getting your sleep looked at
 
 Bad sleep is common, and it's easy to treat it as just part of life. It doesn't have to be. Most sleep disorders can be pinned down with a straightforward assessment, and treating them often improves more than just energy. Blood pressure, blood sugar and mood can all benefit.
 

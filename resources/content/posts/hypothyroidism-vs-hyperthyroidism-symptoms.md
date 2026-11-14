@@ -531,8 +531,6 @@ Persistent symptoms may require a broader medical evaluation.
 
 Fact: Thyroid medication affects hormone levels, and too little or too much treatment can cause problems. Dose changes should be made with appropriate medical guidance.
 
-## Final Thoughts
-
 ## Which guides go deeper on this topic?
 
 - [Ashwagandha and Thyroid Medication: Is It Safe?](/health-library/ashwagandha-thyroid-medication-safety/)
@@ -541,7 +539,7 @@ Fact: Thyroid medication affects hormone levels, and too little or too much trea
 
 - [Is Your Anxiety Actually Your Thyroid? When to Test](/health-library/anxiety-or-thyroid-when-to-test/)
 
-- [Primary Care Doctor or Endocrinologist for Thyroid?](/health-library/primary-care-or-endocrinologist-thyroid/)
+- [GP, Internist or Endocrinologist for Thyroid?](/health-library/primary-care-or-endocrinologist-thyroid/)
 
 The thyroid may be a small gland, but changes in thyroid hormone levels can have a noticeable effect on how you feel.
 

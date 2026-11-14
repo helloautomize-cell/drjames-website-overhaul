@@ -115,9 +115,9 @@ See a doctor if you have been told you have fatty liver, if your liver tests are
 
 :::
 
-You may also find these guides helpful: [Elevated Liver Enzymes on a Routine Blood Test: What ALT and AST Actually Mean](/health-library/elevated-liver-enzymes-alt-ast-meaning/), [Can Fatty Liver Disease Be Reversed? A Step-by-Step Guide to Protecting Your Liver](/health-library/can-fatty-liver-disease-be-reversed/), [New Medication Options for Advanced Fatty Liver Disease: What Patients Should Know](/health-library/new-medication-options-advanced-fatty-liver-disease/).
+You may also find these guides helpful: [Elevated Liver Enzymes on a Routine Blood Test: What ALT and AST Actually Mean](/health-library/elevated-liver-enzymes-alt-ast-meaning/), [New Medication Options for Advanced Fatty Liver Disease: What Patients Should Know](/health-library/new-medication-options-advanced-fatty-liver-disease/).
 
-## Final Thoughts
+## What the new names mean for you
 
 The shift from NAFLD to MASLD and MASH can seem confusing, but the new terminology provides a clearer way to describe fatty liver disease and its relationship with metabolic health. If you have been told that you have fatty liver, understanding which term applies to your condition can help you have a more informed discussion with your doctor about liver health, risk factors, and appropriate follow-up.
 

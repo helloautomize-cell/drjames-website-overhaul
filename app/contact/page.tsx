@@ -14,7 +14,7 @@ import {
   medicalWebPageNode,
   physicianNode,
   hospitalNode,
-  medicalClinicNode,
+  practiceNode,
   websiteNode,
 } from "@/lib/seo";
 
@@ -41,7 +41,7 @@ export default async function ContactPage({
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
+          practiceNode,
           medicalWebPageNode("/contact/", "Contact and book an appointment", undefined, "[CONFIRM]"),
           breadcrumbNode(crumbs, "/contact/"),
         ]}

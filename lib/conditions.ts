@@ -227,7 +227,7 @@ export function conditionGroup(slug: string) {
   return conditionGroups.find((g) => g.conditions.some((c) => c.slug === slug));
 }
 
-/** Graded group photography per design/handoff/IMAGE-MAP.md. */
+/** Graded group photography for each condition group. */
 export const GROUP_PHOTO: Record<string, { src: string; alt: string; imagePosition?: string }> = {
   "diabetes-metabolism": {
     src: "/images/doctor/d08-blood-sugar-1800w.jpg",

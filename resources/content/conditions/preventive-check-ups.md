@@ -2,7 +2,7 @@
 kind: condition
 title: "Preventive health check-ups in Muscat"
 updated: "2026-10-16"
-description: "Health check-ups planned by Dr. James in Muscat after a consultation, not a fixed package — tests selected for your age, symptoms and risk factors."
+description: "Health check-ups planned by Dr. James in Muscat after a consultation, not a fixed package. Tests are selected for your age, symptoms and risk factors."
 heading: "Preventive check-ups"
 intro: "A check-up starts with a consultation. Tests are selected according to your age, family history, symptoms and other risk factors."
 badge: checkup

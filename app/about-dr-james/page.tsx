@@ -15,19 +15,20 @@ import {
   pageMeta,
   JsonLd,
   breadcrumbNode,
-  medicalWebPageNode,
+  profilePageNode,
   physicianNode,
   hospitalNode,
-  medicalClinicNode,
+  practiceNode,
   websiteNode,
 } from "@/lib/seo";
 
 const exp = experience();
 
 export const metadata: Metadata = pageMeta(
-  "About Dr. James",
-  `Specialist Internist, Head of Internal Medicine and Head of Quality Control at Badr Al Samaa Royal Hospital, Muscat. ${exp.inMedicine} years in medicine, ${exp.inOman} in Oman.`,
+  "About Dr. James Kumar Pallivathukkal, Internist in Muscat",
+  `Dr. James Kumar Pallivathukkal is a Specialist Internist and Head of Internal Medicine at Badr Al Samaa Royal Hospital, Muscat. ${exp.inMedicine} years in medicine.`,
   "/about-dr-james/",
+  { ogType: "profile" },
 );
 
 const crumbs = [{ label: "Home", href: "/" }, { label: "About Dr. James" }];
@@ -64,8 +65,8 @@ export default function AboutPage() {
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
-          medicalWebPageNode("/about-dr-james/", "About Dr. James", undefined, "[CONFIRM]"),
+          practiceNode,
+          profilePageNode("/about-dr-james/", "About Dr. James Kumar Pallivathukkal"),
           breadcrumbNode(crumbs, "/about-dr-james/"),
         ]}
       />
