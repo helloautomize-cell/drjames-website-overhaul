@@ -1,7 +1,11 @@
 ---
 kind: condition
 title: "Allergy testing and treatment in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-14"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-11-14"
+lastReviewed: "2026-11-14"
 description: "Sneezing, rashes and suspected allergies assessed by Dr. James in Muscat. Finding the real trigger and calming the symptoms without guesswork."
 heading: "Allergies"
 intro: "Sneezing, itchy eyes, rashes and wheeze can all be allergy, but guessing the trigger rarely works. Dr. James maps your symptoms to likely causes and only tests when the answer will change what you do."
@@ -28,6 +32,12 @@ related: [asthma-and-breathing, digestive-problems, fevers-and-infections, chest
 - Suspected food, medicine or insect allergy.
 - A chronic cough or wheeze that may be allergy-driven.
 - You had a severe reaction before and want a clear plan.
+
+## Common triggers and how they are found
+
+An allergy is the immune system reacting to something harmless. Common triggers are dust and dust mites, pollen, mould, animal dander, certain foods and some medicines. Symptoms depend on where the reaction happens: sneezing and a blocked or runny nose, itchy eyes, skin rashes or hives, or wheeze and cough.
+
+The first step is a careful history: when symptoms start, where you are, and what makes them better or worse. A symptom diary often identifies the trigger. Allergy tests are useful in some cases and are arranged when the history points to them. Treatment usually combines avoiding the trigger where possible with medicines such as antihistamines and nasal sprays.
 
 ## What happens at your visit
 

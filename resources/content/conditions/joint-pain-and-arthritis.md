@@ -1,7 +1,11 @@
 ---
 kind: condition
 title: "Joint pain and arthritis care in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-14"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-11-14"
+lastReviewed: "2026-11-14"
 description: "Knee, back and joint pain assessed by Dr. James in Muscat. Telling wear-and-tear apart from inflammatory arthritis, and treating each correctly."
 heading: "Joint pain and arthritis"
 intro: "Joint pain has many causes and they are not all arthritis. Wear-and-tear, inflammation, gout, vitamin D lack and simple strain feel different once the pattern is read properly, and each is treated differently."
@@ -28,6 +32,12 @@ related: [weight-management, care-for-older-adults, diabetes-and-prediabetes, pr
 - Sudden severe joint pain, especially a red hot toe or foot.
 - Widespread body aches, muscle weakness or persistent fatigue.
 - Pain limiting your walking, sleep, work or prayer positions.
+
+## Common causes of joint pain
+
+Joint pain has many causes, and the pattern usually points to the right one. Osteoarthritis is wear in the joint. It tends to affect knees, hips and hands, feels worse after use and eases with rest. Inflammatory arthritis, such as rheumatoid arthritis, causes swelling, warmth and morning stiffness that lasts more than half an hour. Gout causes sudden, severe pain in one joint, often the big toe. Thyroid problems, low vitamin D and some infections can also cause aching joints.
+
+Blood tests and X-rays help to tell these apart. Most joint pain can be assessed and treated by an internist. If the pattern suggests inflammatory arthritis, early referral to a rheumatologist matters, because early treatment protects the joints.
 
 ## What happens at your visit
 

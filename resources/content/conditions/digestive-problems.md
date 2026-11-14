@@ -1,7 +1,11 @@
 ---
 kind: condition
 title: "Digestive problems and gut health in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-14"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-11-14"
+lastReviewed: "2026-11-14"
 description: "Acidity, bloating, reflux and bowel changes assessed by Dr. James in Muscat. Most gut problems settle once the real cause is named and treated."
 heading: "Digestive problems"
 intro: "Acidity, bloating and bowel changes are among the most common reasons people see a doctor, and among the most mismanaged by self-treatment. Dr. James finds the pattern first, because the same symptom can mean very different things."
@@ -29,6 +33,12 @@ relatedPost: common-digestive-problems
 - A new change in bowel habit, especially after 40 or 50.
 - Difficulty swallowing, vomiting, weight loss, or blood or black colour in stools.
 - Repeated nausea or abdominal discomfort without a clear cause.
+
+## Common causes of acidity, bloating and bowel changes
+
+Acid reflux happens when stomach acid rises into the food pipe and causes heartburn. Gastritis is inflammation of the stomach lining, often linked to a bacterium called H. pylori or to painkillers such as ibuprofen. Bloating and changes in bowel habit are often due to irritable bowel syndrome, food intolerance or constipation. Some medicines, including metformin and iron, can upset the gut.
+
+Simple tests, such as a breath or stool test for H. pylori and a blood count, help to find the cause. Most of these problems can be treated without a camera test. An endoscopy or colonoscopy is advised when there are warning signs, such as difficulty swallowing, weight loss, blood in the stool, anaemia, or new symptoms at an older age.
 
 ## What happens at your visit
 

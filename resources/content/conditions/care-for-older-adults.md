@@ -1,7 +1,11 @@
 ---
 kind: condition
 title: "Care for older adults in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-14"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-11-14"
+lastReviewed: "2026-11-14"
 description: "Physician-led care for older adults in Muscat. Several conditions handled as one plan, with medicines reviewed together and family kept informed."
 heading: "Care for older adults"
 intro: "Older patients rarely have one problem; they have several, plus a list of medicines that interact. Dr. James looks after the whole picture at once, so visits, tests and medicines stay coordinated instead of scattered."
@@ -28,6 +32,12 @@ related: [diabetes-and-prediabetes, high-blood-pressure, joint-pain-and-arthriti
 - Regular review of diabetes, pressure, cholesterol and kidney function together.
 - A medicines list has grown long and needs checking for interactions.
 - Family wants one doctor who knows the whole story.
+
+## Why care changes with age
+
+As people get older, several conditions often arrive together, and the treatment for one can affect another. A medicine that helped at 55 may cause dizziness or falls at 75. Kidney function slows with age, so doses that were once right may need to change. Targets change as well: very tight sugar or blood pressure control can do more harm than good in a frail person.
+
+Symptoms can be less obvious too. An infection may show as confusion or weakness, with no fever. A good review looks at the whole person: every medicine, memory and mood, balance and falls, eating and weight, and what matters most to the person and the family.
 
 ## What happens at your visit
 

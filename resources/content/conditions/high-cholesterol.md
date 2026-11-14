@@ -1,7 +1,11 @@
 ---
 kind: condition
 title: "High cholesterol checks and treatment in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-14"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-11-14"
+lastReviewed: "2026-11-14"
 description: "High cholesterol explained and managed by Dr. James in Muscat. Know your numbers, understand your heart risk, and follow a plan that fits your life."
 heading: "High cholesterol"
 intro: "High cholesterol has no symptoms, but it quietly raises the risk of heart attack and stroke. Dr. James reads your cholesterol numbers together with your age, blood pressure and family history to decide what, if anything, needs treatment."
@@ -28,6 +32,12 @@ related: [diabetes-and-prediabetes, heart-risk-assessment, high-blood-pressure, 
 - You have diabetes, high blood pressure, or you smoke.
 - You started a cholesterol medicine and want the dose, side effects or targets reviewed.
 - You have never had your cholesterol checked and want a baseline.
+
+## What the cholesterol numbers mean
+
+A cholesterol test, also called a lipid profile, reports several numbers. LDL is the cholesterol that builds up in artery walls, so lower is better. HDL helps to carry cholesterol away. Triglycerides are another blood fat, raised by sugar, alcohol and excess weight. High cholesterol causes no symptoms, so the test is the only way to know.
+
+The right target is not the same for everyone. It depends on your overall risk of heart disease and stroke, which takes in age, blood pressure, diabetes, smoking and family history. Cholesterol can be high in people who are slim and active, because genes play a large part. Thyroid problems, kidney disease and some medicines can raise it too, so these are checked before treatment is chosen.
 
 ## What happens at your visit
 

@@ -1,7 +1,11 @@
 ---
 kind: condition
 title: "Chest infections and pneumonia in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-14"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-11-14"
+lastReviewed: "2026-11-14"
 description: "Chest infections, bronchitis and pneumonia assessed and treated by Dr. James in Muscat. When a cough needs more than rest, and what tests decide."
 heading: "Chest infections and pneumonia"
 intro: "Most chest infections are viral and settle on their own, but some turn into pneumonia and need treatment quickly. Dr. James examines your chest and decides when an X-ray or antibiotics are genuinely needed."
@@ -28,6 +32,12 @@ related: [asthma-and-breathing, fevers-and-infections, allergies, care-for-older
 - You feel seriously unwell, or an older relative suddenly becomes confused with an infection.
 - Chest infections keep coming back, or a previous pneumonia needs follow-up.
 - You smoke, have diabetes, or have a long-term lung or heart condition and get a chest infection.
+
+## Chest infection or pneumonia?
+
+Bronchitis is an infection of the airways. It is usually viral, and the cough can last two to three weeks. Pneumonia is an infection deeper in the lung tissue. It tends to cause fever, breathlessness, chest pain on breathing in and a feeling of being very unwell. A chest X-ray confirms pneumonia. Bacterial pneumonia is treated with antibiotics. Most bronchitis is not helped by them.
+
+Recovery from pneumonia takes time. Tiredness and cough can last for several weeks after the fever has gone. People who are older, or who have diabetes, asthma, COPD or heart disease, are more at risk and are followed more closely. Repeated chest infections need a check for an underlying cause.
 
 ## What happens at your visit
 

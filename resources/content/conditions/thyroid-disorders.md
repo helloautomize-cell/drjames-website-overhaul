@@ -2,6 +2,10 @@
 kind: condition
 title: "Thyroid problems checked and treated in Muscat"
 updated: "2026-10-16"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-10-23"
+lastReviewed: "2026-10-23"
 description: "Underactive and overactive thyroid care with Dr. James in Muscat. Simple blood tests, a clear explanation of TSH results, and steady follow-up."
 heading: "Thyroid disorders"
 intro: "The thyroid is a small gland in the neck that sets the body's speed. When it runs slow or fast, it can cause tiredness, weight change, hair loss and palpitations. Blood tests help assess thyroid function; interpretation depends on symptoms, medicines and other findings."

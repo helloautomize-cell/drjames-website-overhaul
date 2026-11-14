@@ -1,7 +1,11 @@
 ---
 kind: condition
 title: "Anaemia and low iron checks in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-14"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-11-14"
+lastReviewed: "2026-11-14"
 description: "Anaemia assessment with Dr. James in Muscat. Why your haemoglobin is low matters more than the number itself, and how possible causes are investigated."
 heading: "Anaemia"
 intro: "Anaemia means the blood carries less oxygen than usual. Assessment looks for possible causes and guides treatment; further investigation or referral may be needed."
@@ -28,6 +32,12 @@ related: [thyroid-disorders, digestive-problems, kidney-problems, preventive-che
 - Heavy periods, or a vegetarian or restricted diet.
 - You were told your red cells are small and iron never helped.
 - Anaemia found in pregnancy planning, before surgery, or on a routine check.
+
+## Common causes of anaemia
+
+Anaemia is a finding, and the cause decides the treatment. Iron deficiency is the most common cause. It can come from diet, heavy periods or slow blood loss from the gut. Low vitamin B12 or folate causes a different pattern, with larger red cells. Long-term conditions such as kidney disease, thyroid problems and chronic inflammation can lower the blood count too. Inherited conditions, including thalassaemia trait, give small red cells that can be mistaken for iron deficiency.
+
+The size and pattern of the red cells on a blood count point to which of these is likely, and further tests confirm it. Treating the number without finding the cause can hide a problem that needs attention.
 
 ## What happens at your visit
 
