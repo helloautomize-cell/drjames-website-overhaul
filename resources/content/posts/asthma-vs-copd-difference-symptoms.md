@@ -33,7 +33,7 @@ faqs:
   - q: "Can asthma turn into COPD?"
     a: "Asthma does not simply “turn into” COPD. They are different conditions, although long-standing asthma can be associated with persistent changes in lung function in some people. Some individuals can also have features of both conditions."
   - q: "Is wheezing more common in asthma or COPD?"
-    a: "Wheezing can occur in both asthma and COPD. It is not specific enough to determine which condition a person has. The pattern around it — age, smoking history, triggers and lung function tests — is what separates the two."
+    a: "Wheezing can occur in both asthma and COPD. It is not specific enough to determine which condition a person has. The pattern around it (age, smoking history, triggers and lung function tests) is what separates the two."
   - q: "Can a lung function test diagnose asthma or COPD?"
     a: "Spirometry measures how much air you breathe out and how fast. It is an important test to help diagnose both conditions, alongside your history and examination."
   - q: "Does quitting smoking help COPD?"
@@ -144,9 +144,9 @@ Severe or rapidly worsening breathing difficulty requires urgent medical attenti
 
 Do not wait for symptoms to become severe before seeking help.
 
-You may also find these guides helpful: [What Are the Symptoms of Asthma? Early Signs, Common Triggers and Warning Symptoms](/health-library/asthma-symptoms-early-signs-common-triggers/), [When Should You See a Doctor for Shortness of Breath or Breathing Difficulty?](/health-library/when-to-see-doctor-for-shortness-of-breath/), [Why Am I Still Short of Breath Even With an Inhaler? Common Reasons and When to Get Help](/health-library/still-short-of-breath-with-inhaler/).
+You may also find these guides helpful: [When Should You See a Doctor for Shortness of Breath or Breathing Difficulty?](/health-library/when-to-see-doctor-for-shortness-of-breath/), [Why Am I Still Short of Breath Even With an Inhaler? Common Reasons and When to Get Help](/health-library/still-short-of-breath-with-inhaler/).
 
-## Final Thoughts
+## Telling asthma and COPD apart
 
 Asthma and COPD can look similar at first because both may cause coughing, wheezing, and shortness of breath. The key difference is the underlying pattern of airway and lung disease. Asthma often involves variable airway narrowing, while COPD generally causes persistent airflow limitation. If you regularly experience breathing problems, getting an accurate diagnosis is more useful than trying to determine the condition yourself. A medical evaluation and appropriate lung function testing can help guide the right treatment.
 

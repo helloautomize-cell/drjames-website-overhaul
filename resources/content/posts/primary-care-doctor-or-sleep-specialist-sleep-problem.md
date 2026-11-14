@@ -1,9 +1,9 @@
 ---
 kind: post
-title: "Primary Care Doctor or Sleep Specialist?"
+title: "GP, Internist or Sleep Specialist for Sleep Problems?"
 description: "Snoring, insomnia and daytime fatigue have many causes. When your family doctor or internist is enough, and when a sleep specialist is worth it."
-heading: "Primary Care Doctor or Sleep Specialist? Who Should Manage Your Sleep Problem"
-standfirst: "Persistent snoring, insomnia, daytime fatigue, or repeated nighttime awakenings can have many causes. Learn when a primary care doctor can manage a sleep problem and when seeing a sleep specialist may provide a more detailed evaluation."
+heading: "GP, Internist or Sleep Specialist? Who Should Manage Your Sleep Problem"
+standfirst: "Persistent snoring, insomnia, daytime fatigue, or repeated nighttime awakenings can have many causes. Learn when a GP or internist can manage a sleep problem and when seeing a sleep specialist may provide a more detailed evaluation."
 topic: lungs-sleep-infections
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
@@ -152,7 +152,7 @@ If you regularly become sleepy while driving, take the situation seriously. Avoi
 
 You may also find these guides helpful: [Sleep Apnea or Insomnia? Why the Symptoms Overlap and How to Tell Them Apart](/health-library/sleep-apnea-vs-insomnia-symptoms/), [Think You Might Have Sleep Apnea? A Step-by-Step Guide to Getting Evaluated](/health-library/think-you-have-sleep-apnea-evaluation-guide/), [Is Melatonin Safe to Take Every Night? What the New Heart Research Actually Shows](/health-library/is-melatonin-safe-to-take-every-night/).
 
-## Final Thoughts
+## Finding the right doctor for your sleep
 
 There is no single doctor who is right for every sleep problem. For many people, a primary care or internal medicine doctor is the appropriate first step because sleep difficulties can be connected to medications, medical conditions, lifestyle, or other health concerns. A sleep specialist can provide more focused evaluation when symptoms suggest a sleep disorder or when problems persist despite initial care. The most important step is not choosing the “right” specialist immediately, it is getting persistent sleep problems properly evaluated.
 

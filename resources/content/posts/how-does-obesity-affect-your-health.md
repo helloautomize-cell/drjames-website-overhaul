@@ -134,7 +134,7 @@ See a doctor if you have obesity along with high blood sugar, raised blood press
 
 You may also find these guides helpful: [Why Is It So Hard to Lose Weight? Medical and Lifestyle Factors That Can Affect Weight](/health-library/why-is-it-hard-to-lose-weight-medical-lifestyle-factors/), [When Should You See a Doctor About Your Weight? Signs You May Benefit From Medical Weight Management](/health-library/when-to-see-doctor-about-your-weight/), [Lifestyle Changes vs Weight-Loss Medication: Which Approach Is Right for Obesity?](/health-library/lifestyle-changes-vs-weight-loss-medication-obesity/).
 
-## Final Thoughts
+## Looking at your own risks
 
 Obesity can influence many aspects of health, including blood sugar, heart health, sleep, liver function, and mobility. However, the risks are not identical for everyone, and obesity does not determine a person's health on its own. If you are concerned about your weight or have related health problems, a medical evaluation can help identify your individual risks and guide an appropriate treatment plan. The goal is sustainable improvement in health and quality of life, not simply a lower number on the scale.
 

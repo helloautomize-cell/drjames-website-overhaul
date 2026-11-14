@@ -317,31 +317,22 @@ Home
 Services 
 <h2> Healthcare Services 
 Delivering expert internal medicine care, healthcare leadership, and patient-centered medical solutions with compassion, experience, and excellence. 
-[IMG https://drjamesp.com/wp-content/uploads/2026/05/ChatGPT-Image-May-17-2026-06_00_21-PM-768x512.webp alt='']
 <h3> Critical Care Medicine 
 Advanced care for critically ill patients and emergency medical conditions. 
-[IMG https://drjamesp.com/wp-content/uploads/2026/05/ChatGPT-Image-May-17-2026-06_02_58-PM-768x512.webp alt='']
 <h3> Cardiology Diagnosis 
 Expert evaluation and diagnosis of heart-related conditions. 
-[IMG https://drjamesp.com/wp-content/uploads/2026/05/ChatGPT-Image-May-17-2026-06_05_12-PM-768x512.webp alt='']
 <h3> Infectious Diseases 
 Comprehensive treatment for bacterial, viral, and infectious illnesses. 
-[IMG https://drjamesp.com/wp-content/uploads/2026/05/ChatGPT-Image-May-17-2026-06_08_26-PM-768x615.webp alt='']
 <h3> Neurological Illnesses 
 Care for disorders affecting the brain, nerves, and nervous system. 
-[IMG https://drjamesp.com/wp-content/uploads/2026/05/ChatGPT-Image-May-19-2026-12_27_15-AM-768x615.webp alt='']
 <h3> Respiratory Illnesses 
 Diagnosis and treatment for lung and breathing disorders. 
-[IMG https://drjamesp.com/wp-content/uploads/2026/05/ChatGPT-Image-May-19-2026-12_30_02-AM-768x615.webp alt='']
 <h3> Rheumatology 
 pecialized care for arthritis, joint pain, and autoimmune diseases. 
-[IMG https://drjamesp.com/wp-content/uploads/2026/05/ChatGPT-Image-May-19-2026-12_32_30-AM-768x615.webp alt='']
 <h3> Endocrinology 
 Management of hormonal and metabolic health conditions. 
-[IMG https://drjamesp.com/wp-content/uploads/2026/05/ChatGPT-Image-May-19-2026-12_35_52-AM-768x615.webp alt='']
 <h3> Gastroenterology 
 Treatment for digestive system and gastrointestinal disorders. 
-[IMG https://drjamesp.com/wp-content/uploads/2026/05/ChatGPT-Image-May-19-2026-12_42_05-AM-768x615.webp alt='']
 <h3> Geriatric Medicine 
 Personalized healthcare focused on elderly patients and aging-related conditions. 
 [IMG https://drjamesp.com/wp-content/uploads/2026/05/Gemini_Generated_Image_63bf0763bf0763bf-1-3-768x514.webp alt='']

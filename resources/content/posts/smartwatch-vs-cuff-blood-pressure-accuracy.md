@@ -98,7 +98,7 @@ Arrange a review if cuff readings stay high, if your home and clinic numbers dif
 
 You may also find these guides helpful: [Why Is My Blood Pressure Different at Home Than at the Doctor's Office?](/health-library/why-is-my-blood-pressure-different-at-home-than-doctor/) and [Primary Care Doctor or Cardiologist for Blood Pressure?](/health-library/primary-care-doctor-or-cardiologist-blood-pressure/).
 
-## Final Thoughts
+## Use the watch and the cuff together
 
 Wearables have helped many people start paying attention to their heart health, and that counts for something. The best results come from pairing the watch with careful cuff readings and an honest conversation with a clinician. For patients in Muscat who track their pressure at home, a written log often tells a clearer story at a consultation than a screenshot does.
 

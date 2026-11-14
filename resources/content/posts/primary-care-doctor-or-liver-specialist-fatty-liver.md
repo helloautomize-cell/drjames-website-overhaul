@@ -1,8 +1,8 @@
 ---
 kind: post
-title: "Primary Care Doctor or Liver Specialist for Fatty Liver"
+title: "GP, Internist or Liver Specialist for Fatty Liver?"
 description: "A fatty liver result does not always mean you need a liver specialist. What an internist can manage first, and the findings that warrant a referral."
-heading: "Primary Care Doctor or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis"
+heading: "GP, Internist or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis"
 standfirst: "A fatty liver diagnosis does not always mean you need to see a liver specialist immediately."
 topic: kidney-liver-gut
 status: published
@@ -135,9 +135,9 @@ Book a visit if you have fatty liver, abnormal liver tests, diabetes or obesity.
 
 :::
 
-You may also find these guides helpful: [NAFLD, MASLD, MASH: Why Fatty Liver Disease Has So Many Names Now](/health-library/nafld-masld-mash-fatty-liver-disease-names/), [Elevated Liver Enzymes on a Routine Blood Test: What ALT and AST Actually Mean](/health-library/elevated-liver-enzymes-alt-ast-meaning/), [Can Fatty Liver Disease Be Reversed? A Step-by-Step Guide to Protecting Your Liver](/health-library/can-fatty-liver-disease-be-reversed/).
+You may also find these guides helpful: [NAFLD, MASLD, MASH: Why Fatty Liver Disease Has So Many Names Now](/health-library/nafld-masld-mash-fatty-liver-disease-names/), [Elevated Liver Enzymes on a Routine Blood Test: What ALT and AST Actually Mean](/health-library/elevated-liver-enzymes-alt-ast-meaning/).
 
-## Final Thoughts
+## Starting with the right doctor
 
 A fatty liver diagnosis does not automatically mean you need a liver specialist. For many people, primary care or internal medicine is an appropriate place to begin evaluation and management. The important question is whether there are signs of liver injury or fibrosis that require more specialised assessment. Your doctor can review your risk factors and test results and determine whether monitoring, lifestyle-focused management, further testing, or referral to a liver specialist is appropriate.
 

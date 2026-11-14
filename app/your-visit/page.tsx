@@ -24,7 +24,7 @@ import {
   faqPageNode,
   physicianNode,
   hospitalNode,
-  medicalClinicNode,
+  practiceNode,
   websiteNode,
 } from "@/lib/seo";
 
@@ -65,7 +65,7 @@ export default function VisitPage() {
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
+          practiceNode,
           medicalWebPageNode("/your-visit/", "Plan your visit", undefined, "[CONFIRM]"),
           faqPageNode("/your-visit/", practical),
           breadcrumbNode(crumbs, "/your-visit/"),

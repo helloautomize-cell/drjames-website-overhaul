@@ -129,9 +129,9 @@ Ask your doctor about your liver scarring stage if you have fatty liver with dia
 
 :::
 
-You may also find these guides helpful: [NAFLD, MASLD, MASH: Why Fatty Liver Disease Has So Many Names Now](/health-library/nafld-masld-mash-fatty-liver-disease-names/), [Can Fatty Liver Disease Be Reversed? A Step-by-Step Guide to Protecting Your Liver](/health-library/can-fatty-liver-disease-be-reversed/), [Primary Care Doctor or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/).
+You may also find these guides helpful: [NAFLD, MASLD, MASH: Why Fatty Liver Disease Has So Many Names Now](/health-library/nafld-masld-mash-fatty-liver-disease-names/), [Primary Care Doctor or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/).
 
-## Final Thoughts
+## Where the new medicines fit
 
 Newer medicines have expanded treatment options for selected patients with advanced fatty liver disease, particularly those with MASH and significant fibrosis. However, these treatments are not suitable for everyone. Understanding your diagnosis and the degree of liver scarring is essential before deciding whether medication is appropriate. If you have been diagnosed with advanced fatty liver disease, discuss your test results and treatment options with a qualified healthcare professional rather than starting supplements or medications on your own.
 

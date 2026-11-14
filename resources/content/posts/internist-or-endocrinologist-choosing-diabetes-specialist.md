@@ -98,7 +98,7 @@ Some symptoms should not wait for any appointment. Seek urgent care for persiste
 
 You may also find these guides helpful: [What Causes Blood Sugar to Rise When You Haven't Eaten?](/health-library/what-causes-blood-sugar-rise-without-eating/) and [Can Prediabetes Be Reversed? A Step-by-Step Guide](/health-library/can-prediabetes-be-reversed-step-by-step-guide/).
 
-## Final Thoughts
+## How to decide
 
 Either specialist can provide good care. The deciding factors are the type of diabetes you have, how it responds to treatment, and whether complications or other hormone problems are involved. Diabetes is managed over years, so continuity matters. A doctor who knows your history and follows up reliably often serves you better than any title does.
 

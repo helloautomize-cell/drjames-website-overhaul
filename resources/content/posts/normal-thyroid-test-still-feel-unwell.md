@@ -120,7 +120,7 @@ Seek urgent care for chest pain, fainting, severe breathlessness, confusion, a v
 
 You may also find these guides helpful: [Is Your Anxiety Actually Your Thyroid? When to Test](/health-library/anxiety-or-thyroid-when-to-test/).
 
-## Final Thoughts
+## Your symptoms still deserve an answer
 
 Your symptoms are real and worth investigating. A thoughtful review can uncover the cause and guide treatment.
 

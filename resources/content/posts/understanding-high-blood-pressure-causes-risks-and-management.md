@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "Understanding High Blood Pressure: Causes and Risks"
-description: "You can have high blood pressure and feel perfectly well. That is one of the reasons hypertension is so often discovered during an unrelated appointment,"
+description: "You can have high blood pressure and feel perfectly well. Learn what causes hypertension, the risks it carries and how it is managed."
 heading: "Understanding High Blood Pressure: Causes, Risks & Management"
 standfirst: "You can have high blood pressure and feel perfectly well. That is one of the reasons hypertension is so often discovered during an unrelated appointment,"
 topic: heart-blood-pressure
@@ -607,8 +607,6 @@ Take the record to your medical appointment.
 A series of readings gives your doctor much more information than saying, "My blood pressure was high last week."
 
 Because heart and circulation symptoms can overlap, our guide on [heart disease warning signs](/health-library/heart-disease-warning-signs/) is also worth reading.
-
-## Final Thoughts
 
 ## Which guides go deeper on this topic?
 

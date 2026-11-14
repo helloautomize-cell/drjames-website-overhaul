@@ -122,9 +122,9 @@ Call your doctor or seek urgent care for severe or persistent abdominal pain, vo
 
 :::
 
-You may also find these guides helpful: [GLP-1 Medicines: Why They Are Becoming More Accessible](/health-library/glp-1-medicines-more-affordable-accessible/), [How Much Weight Can You Lose on GLP-1 Medicines?](/health-library/how-much-weight-lose-glp-1-medicines/), [Is a GLP-1 Medicine Worth the Cost?](/health-library/is-glp-1-medicine-worth-the-cost/).
+You may also find these guides helpful: [How Much Weight Can You Lose on GLP-1 Medicines?](/health-library/how-much-weight-lose-glp-1-medicines/).
 
-## Final Thoughts
+## Staying on treatment safely
 
 Most people can manage GLP-1 side effects with simple changes and close follow-up. Knowing the warning signs keeps treatment safe.
 

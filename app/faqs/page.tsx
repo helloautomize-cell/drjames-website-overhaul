@@ -10,7 +10,7 @@ import {
   faqPageNode,
   physicianNode,
   hospitalNode,
-  medicalClinicNode,
+  practiceNode,
   websiteNode,
 } from "@/lib/seo";
 
@@ -31,7 +31,7 @@ export default function FaqsPage() {
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
+          practiceNode,
           medicalWebPageNode("/faqs/", "FAQs", undefined, "[CONFIRM]"),
           faqPageNode("/faqs/", faqs),
           breadcrumbNode(crumbs, "/faqs/"),

@@ -156,9 +156,9 @@ Sometimes it is, but not always.
 
 Persistent or unexplained breathing difficulty deserves a proper medical assessment, particularly if it is new or getting worse.
 
-You may also find these guides helpful: [What Are the Symptoms of Asthma? Early Signs, Common Triggers and Warning Symptoms](/health-library/asthma-symptoms-early-signs-common-triggers/), [Asthma vs COPD: What Is the Difference and How Can You Tell?](/health-library/asthma-vs-copd-difference-symptoms/), [Why Am I Still Short of Breath Even With an Inhaler? Common Reasons and When to Get Help](/health-library/still-short-of-breath-with-inhaler/).
+You may also find these guides helpful: [Asthma vs COPD: What Is the Difference and How Can You Tell?](/health-library/asthma-vs-copd-difference-symptoms/), [Why Am I Still Short of Breath Even With an Inhaler? Common Reasons and When to Get Help](/health-library/still-short-of-breath-with-inhaler/).
 
-## Final Thoughts
+## Do not ignore breathlessness
 
 Shortness of breath is a symptom, not a diagnosis. While becoming breathless after strenuous exercise can be normal, unexplained, persistent, or worsening breathing difficulty should be evaluated by a healthcare professional. The cause may involve the lungs, heart, blood, medications, or other health conditions. If breathing becomes suddenly severe or is accompanied by chest pain, fainting, confusion, or other serious symptoms, seek emergency medical care immediately.
 

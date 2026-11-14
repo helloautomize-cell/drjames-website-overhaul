@@ -86,7 +86,7 @@ Rare cases of liver injury have been reported with ashwagandha. It may also inte
 
 You may also find these guides helpful: [Normal Thyroid Test but Still Feeling Unwell? What Now](/health-library/normal-thyroid-test-still-feel-unwell/), [Is Your Anxiety Actually Your Thyroid? When to Test](/health-library/anxiety-or-thyroid-when-to-test/).
 
-## Final Thoughts
+## Before you take ashwagandha
 
 Ashwagandha may suit some people, but it is not automatically safe for those with thyroid conditions. A quick conversation with your doctor can prevent avoidable problems.
 

@@ -132,7 +132,7 @@ Talk to your doctor before starting or stopping any sleep apnea treatment. Seek 
 
 You may also find these guides helpful: [Think You Might Have Sleep Apnea? A Step-by-Step Guide to Getting Evaluated](/health-library/think-you-have-sleep-apnea-evaluation-guide/), [Sleep Apnea or Insomnia? Why the Symptoms Overlap and How to Tell Them Apart](/health-library/sleep-apnea-vs-insomnia-symptoms/), [Primary Care Doctor or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/).
 
-## Final Thoughts
+## What this means for treatment
 
 New medication options are expanding the way doctors can approach obstructive sleep apnea, particularly for adults with obesity. Tirzepatide represents an important development, but it is not a universal replacement for CPAP or other established treatments. If you have symptoms of sleep apnea, the first step is an appropriate evaluation and diagnosis. From there, your doctor can help determine whether medication, PAP therapy, an oral appliance, weight management, or a combination of approaches makes the most sense for you.
 

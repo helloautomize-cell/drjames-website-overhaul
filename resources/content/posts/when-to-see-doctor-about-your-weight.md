@@ -35,7 +35,7 @@ faqs:
   - q: "Do I need to be obese to see a weight-management doctor?"
     a: "No. People with different weight-related concerns may benefit from professional guidance. Whether medical treatment is appropriate depends on your overall health, weight-related risks, medical history, and individual circumstances."
   - q: "What tests may be done at a weight consultation?"
-    a: "Your doctor may check blood pressure, blood sugar, cholesterol, thyroid and liver tests, depending on your history. The aim is to find drivers and risks — such as sleep apnea, thyroid problems or fatty liver — before choosing a plan."
+    a: "Your doctor may check blood pressure, blood sugar, cholesterol, thyroid and liver tests, depending on your history. The aim is to find drivers and risks, such as sleep apnea, thyroid problems or fatty liver, before choosing a plan."
   - q: "Can a doctor help if I have tried many diets?"
     a: "Yes. A doctor can look for medical causes, review medicines and discuss a plan that fits your health and daily life rather than another short-term diet."
 sources:
@@ -142,7 +142,7 @@ If weight has become difficult to manage despite your efforts, talking with a do
 
 You may also find these guides helpful: [Why Is It So Hard to Lose Weight? Medical and Lifestyle Factors That Can Affect Weight](/health-library/why-is-it-hard-to-lose-weight-medical-lifestyle-factors/), [Lifestyle Changes vs Weight-Loss Medication: Which Approach Is Right for Obesity?](/health-library/lifestyle-changes-vs-weight-loss-medication-obesity/), [Are Weight-Loss Injections Safe? Benefits, Risks and What Patients Should Know](/health-library/are-weight-loss-injections-safe/).
 
-## Final Thoughts
+## When to book the appointment
 
 Knowing when to seek medical help for weight management can be just as important as knowing what to eat or how much to exercise. If you have persistent difficulty losing weight, repeated weight regain, or health problems associated with excess weight, a medical evaluation can help identify factors that may be making weight management difficult. The goal is not simply to reach a number on the scale, but to develop a safe, realistic approach that supports your overall health.
 

@@ -100,9 +100,9 @@ Some doctors reduce the dose gradually rather than stopping suddenly, though evi
 
 Options may include restarting treatment, using a different medicine, structured lifestyle programmes or metabolic surgery in selected cases.
 
-You may also find these guides helpful: [How Much Weight Can You Lose on GLP-1 Medicines?](/health-library/how-much-weight-lose-glp-1-medicines/), [Is a GLP-1 Medicine Worth the Cost?](/health-library/is-glp-1-medicine-worth-the-cost/), [GLP-1 Side Effects and How to Manage Them](/health-library/glp-1-side-effects-how-to-manage/).
+You may also find these guides helpful: [How Much Weight Can You Lose on GLP-1 Medicines?](/health-library/how-much-weight-lose-glp-1-medicines/), [GLP-1 Side Effects and How to Manage Them](/health-library/glp-1-side-effects-how-to-manage/).
 
-## Final Thoughts
+## Plan before you stop
 
 GLP-1 medicines work best as part of a long-term plan. If you plan to stop, preparing ahead and staying in touch with your doctor can protect your progress.
 

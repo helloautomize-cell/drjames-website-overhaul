@@ -1,9 +1,9 @@
 ---
 kind: post
-title: "Primary Care Doctor or Endocrinologist for Thyroid?"
+title: "GP, Internist or Endocrinologist for Thyroid Problems?"
 description: "Most thyroid conditions can be managed well by an internist or family doctor. Which thyroid problems genuinely need an endocrinologist, and which do not."
-heading: "Primary Care Doctor or Endocrinologist for Thyroid?"
-standfirst: "Many thyroid conditions can be managed by a primary care or internal medicine doctor. Learn what each doctor does and when an endocrinologist referral makes sense."
+heading: "GP, Internist or Endocrinologist for Thyroid Problems?"
+standfirst: "Many thyroid conditions can be managed by a GP or an internal medicine doctor. Learn what each doctor does and when an endocrinologist referral makes sense."
 topic: diabetes-metabolism
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
@@ -104,7 +104,7 @@ For straightforward, stable thyroid conditions, a primary care or internal medic
 
 You may also find these guides helpful: [Normal Thyroid Test but Still Feeling Unwell? What Now](/health-library/normal-thyroid-test-still-feel-unwell/), [Is Your Anxiety Actually Your Thyroid? When to Test](/health-library/anxiety-or-thyroid-when-to-test/).
 
-## Final Thoughts
+## Picking the right doctor for your thyroid
 
 You do not always need a specialist for a [thyroid condition](/conditions/thyroid-disorders/). The right doctor depends on your diagnosis and treatment response.
 

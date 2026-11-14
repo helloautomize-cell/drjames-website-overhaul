@@ -25,14 +25,14 @@ import {
   medicalWebPageNode,
   physicianNode,
   hospitalNode,
-  medicalClinicNode,
+  practiceNode,
   websiteNode,
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
   ...pageMeta(
     "Health Library",
-    "Plain-language health guides written and reviewed by Dr. James — covering diabetes, blood pressure, thyroid, liver, kidneys, sleep and gut health.",
+    "Plain-language health guides written and reviewed by Dr. James, covering diabetes, blood pressure, thyroid, liver, kidneys, sleep and gut health.",
     "/health-library/",
   ),
   alternates: {
@@ -73,7 +73,7 @@ export default function LibraryPage() {
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
+          practiceNode,
           medicalWebPageNode("/health-library/", "Health Library", undefined, "[CONFIRM]"),
           breadcrumbNode(crumbs, "/health-library/"),
         ]}

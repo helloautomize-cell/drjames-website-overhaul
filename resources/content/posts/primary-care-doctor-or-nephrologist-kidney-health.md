@@ -1,9 +1,9 @@
 ---
 kind: post
-title: "Primary Care Doctor or Nephrologist?"
-description: "Not every kidney concern requires a nephrologist. Learn what primary care doctors can manage, when specialist kidney care may be needed, and how both."
-heading: "Primary Care Doctor or Nephrologist? Who Should Manage Your Kidney Health?"
-standfirst: "Not every kidney concern requires a nephrologist. Learn what primary care doctors can manage, when specialist kidney care may be needed, and how both doctors can work together to protect your kidney health."
+title: "GP, Internist or Nephrologist for Kidney Health?"
+description: "Not every kidney concern needs a nephrologist. What a GP or internist can manage, when specialist kidney care is needed, and how both work together."
+heading: "GP, Internist or Nephrologist? Who Should Manage Your Kidney Health?"
+standfirst: "Not every kidney concern requires a nephrologist. Learn what a GP or internist can manage, when specialist kidney care may be needed, and how both doctors can work together to protect your kidney health."
 topic: kidney-liver-gut
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
@@ -129,7 +129,7 @@ Kidney disease can sometimes develop without obvious symptoms. If you have diabe
 
 You may also find these guides helpful: [Is a Nephrologist Referral Bad News? What It Actually Means for Your Kidneys](/health-library/nephrologist-referral-what-it-means-for-your-kidneys/), [Early Signs of Kidney Disease: Why Foamy Urine and Fatigue Matter](/health-library/early-signs-of-kidney-disease-foamy-urine-fatigue/), [Ibuprofen, Naproxen, or Acetaminophen: Which Painkillers Are Actually Safe for Your Kidneys?](/health-library/ibuprofen-naproxen-acetaminophen-kidney-safety/).
 
-## Final Thoughts
+## Where to begin with kidney concerns
 
 Your primary care doctor is often the right starting point for evaluating kidney health. If testing reveals a persistent, complex, or worsening kidney problem, a nephrologist can provide specialised assessment and management. Rather than choosing one doctor over the other, think of kidney care as a coordinated process designed to identify problems early and protect kidney function over time.
 

@@ -121,9 +121,9 @@ Talk to your doctor if a routine test shows high ALT or AST, especially if the r
 
 :::
 
-You may also find these guides helpful: [NAFLD, MASLD, MASH: Why Fatty Liver Disease Has So Many Names Now](/health-library/nafld-masld-mash-fatty-liver-disease-names/), [Can Fatty Liver Disease Be Reversed? A Step-by-Step Guide to Protecting Your Liver](/health-library/can-fatty-liver-disease-be-reversed/), [Primary Care Doctor or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/).
+You may also find these guides helpful: [NAFLD, MASLD, MASH: Why Fatty Liver Disease Has So Many Names Now](/health-library/nafld-masld-mash-fatty-liver-disease-names/), [Primary Care Doctor or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/).
 
-## Final Thoughts
+## What to do with a raised result
 
 An elevated ALT or AST result is a finding, not a diagnosis. While abnormal liver enzymes can sometimes indicate liver injury, they can also occur for other reasons. The most useful next step is to have the results interpreted in the context of your overall health, medications, symptoms, and other tests. If your liver enzymes remain elevated, appropriate evaluation can help identify the cause and determine whether further monitoring or treatment is needed.
 

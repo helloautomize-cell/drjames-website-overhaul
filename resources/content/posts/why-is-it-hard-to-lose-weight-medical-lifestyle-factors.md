@@ -138,7 +138,7 @@ Avoid crash diets, unregulated weight-loss products, or changing prescribed medi
 
 You may also find these guides helpful: [Lifestyle Changes vs Weight-Loss Medication: Which Approach Is Right for Obesity?](/health-library/lifestyle-changes-vs-weight-loss-medication-obesity/), [When Should You See a Doctor About Your Weight? Signs You May Benefit From Medical Weight Management](/health-library/when-to-see-doctor-about-your-weight/), [Are Weight-Loss Injections Safe? Benefits, Risks and What Patients Should Know](/health-library/are-weight-loss-injections-safe/).
 
-## Final Thoughts
+## It is not just willpower
 
 Losing weight can be challenging because body weight is influenced by biological, medical, behavioural, and environmental factors. If your efforts are not producing the results you expected, that does not automatically mean you are doing something wrong. Reviewing your diet, activity, sleep, medications, and overall health with a healthcare professional can help identify factors that may be making weight management more difficult and guide a safer, more individualized approach.
 

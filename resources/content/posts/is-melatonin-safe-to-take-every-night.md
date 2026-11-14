@@ -123,7 +123,7 @@ Talk to your doctor if you use melatonin nightly for months, if you have heart d
 
 You may also find these guides helpful: [Sleep Apnea or Insomnia? Why the Symptoms Overlap and How to Tell Them Apart](/health-library/sleep-apnea-vs-insomnia-symptoms/), [Think You Might Have Sleep Apnea? A Step-by-Step Guide to Getting Evaluated](/health-library/think-you-have-sleep-apnea-evaluation-guide/), [Primary Care Doctor or Sleep Specialist? Who Should Manage Your Sleep Problem](/health-library/primary-care-doctor-or-sleep-specialist-sleep-problem/).
 
-## Final Thoughts
+## Using melatonin sensibly
 
 Melatonin can be useful in certain situations, but long-term nightly use deserves thoughtful consideration. Recent preliminary research has raised questions about a possible relationship between prolonged melatonin use and cardiovascular outcomes, but it does not establish that melatonin causes heart failure. If you rely on melatonin regularly, especially because of ongoing insomnia, discuss your sleep difficulties and supplement use with a healthcare professional. The goal is not simply to treat sleeplessness but to understand and address what may be causing it.
 

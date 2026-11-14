@@ -456,8 +456,6 @@ Kidney disease is also associated with an increased risk of cardiovascular compl
 
 This is why identifying a problem early and addressing the underlying cause is important.
 
-## Final Thoughts
-
 ## Which guides go deeper on this topic?
 
 - [Early Signs of Kidney Disease: Why Foamy Urine and Fatigue Matter](/health-library/early-signs-of-kidney-disease-foamy-urine-fatigue/)

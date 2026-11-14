@@ -92,7 +92,7 @@ Book a review if your home readings stay high, if they regularly differ from cli
 
 You may also find these guides helpful: [Why High Blood Pressure Has No Symptoms: The Silent Killer](/health-library/why-high-blood-pressure-has-no-symptoms-silent-killer/), [Smartwatch vs. Cuff: Can Wearables Measure Blood Pressure Accurately?](/health-library/smartwatch-vs-cuff-blood-pressure-accuracy/), [How to Lower Blood Pressure Naturally: A Step-by-Step Guide](/health-library/how-to-lower-blood-pressure-naturally-step-by-step/).
 
-## Final Thoughts
+## Getting your readings reviewed
 
 For patients in Muscat, a mismatch between home and clinic numbers is a good reason to book a proper review rather than to guess. An Internal Medicine consultation can establish whether you are dealing with white-coat effect, masked hypertension, or something else, and plan the next steps from there.
 

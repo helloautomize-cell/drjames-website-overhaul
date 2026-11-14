@@ -114,6 +114,6 @@ If you have not had a recent blood pressure measurement, ask a healthcare profes
 
 You may also find these guides helpful: [Primary Care Doctor or Cardiologist for Blood Pressure?](/health-library/primary-care-doctor-or-cardiologist-blood-pressure/), [Why Is My Blood Pressure Different at Home Than at the Doctor's Office?](/health-library/why-is-my-blood-pressure-different-at-home-than-doctor/), [How to Lower Blood Pressure Naturally: A Step-by-Step Guide](/health-library/how-to-lower-blood-pressure-naturally-step-by-step/).
 
-## Final Thoughts
+## The check that takes minutes
 
 A blood pressure check takes a few minutes and costs very little, yet it is the only reliable way to catch hypertension during its silent years. Keep a record of readings and discuss the pattern with a qualified healthcare professional.

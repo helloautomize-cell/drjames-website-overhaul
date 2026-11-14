@@ -131,7 +131,7 @@ Do not delay the appointment. Seek urgent care if you have very little urine, ma
 
 You may also find these guides helpful: [Primary Care Doctor or Nephrologist? Who Should Manage Your Kidney Health?](/health-library/primary-care-doctor-or-nephrologist-kidney-health/), [Early Signs of Kidney Disease: Why Foamy Urine and Fatigue Matter](/health-library/early-signs-of-kidney-disease-foamy-urine-fatigue/), [Ibuprofen, Naproxen, or Acetaminophen: Which Painkillers Are Actually Safe for Your Kidneys?](/health-library/ibuprofen-naproxen-acetaminophen-kidney-safety/).
 
-## Final Thoughts
+## A referral is a next step, not a verdict
 
 A referral to a nephrologist can sound alarming, but it does not necessarily mean that your kidneys are failing or that you have advanced disease. Often, the goal is to understand an abnormal finding, identify its cause, and determine whether monitoring or treatment is needed. If your doctor recommends a nephrology consultation, consider it an important step toward understanding and protecting your kidney health.
 

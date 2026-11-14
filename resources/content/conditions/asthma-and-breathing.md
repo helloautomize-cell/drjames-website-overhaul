@@ -19,7 +19,7 @@ faqs:
   - q: "What are my asthma triggers likely to be?"
     a: "Common ones are dust, air conditioning, smoke, perfumes, pets, weather changes, exercise and chest colds. Keeping a short note of when symptoms flare helps identify yours, and some people benefit from allergy assessment."
 related: [allergies, chest-infections-and-pneumonia, sleep-apnea, fevers-and-infections]
-relatedPost: sleep-disorders
+relatedPost: asthma-symptoms-triggers-relief
 ---
 
 ## Who should see an internist about this

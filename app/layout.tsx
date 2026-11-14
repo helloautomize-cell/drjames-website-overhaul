@@ -23,9 +23,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.SITE_URL ?? "https://drjamesp.com"),
+  metadataBase: new URL(process.env.SITE_URL ?? "https://www.drjamesp.com"),
   title: {
-    default: "Dr. James Kumar Pallivathukkal | Internal Medicine and Diabetes, Muscat",
+    default: "Dr. James Kumar Pallivathukkal | Internal Medicine, Muscat",
     template: "%s | Dr. James",
   },
   description:

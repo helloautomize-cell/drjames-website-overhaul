@@ -13,7 +13,7 @@ import {
   medicalWebPageNode,
   physicianNode,
   hospitalNode,
-  medicalClinicNode,
+  practiceNode,
   websiteNode,
 } from "@/lib/seo";
 
@@ -38,8 +38,9 @@ export async function generateMetadata({
   const { n } = await params;
   return pageMeta(
     `Health Library, page ${n}`,
-    `Page ${n} of Dr. James's Health Library — more plain-language guides on diabetes, heart, thyroid, liver, kidney and sleep health in Muscat.`,
+    `Page ${n} of Dr. James's Health Library: more plain-language guides on diabetes, heart, thyroid, liver, kidney and sleep health in Muscat.`,
     `/health-library/page/${n}/`,
+    { noindex: "follow" },
   );
 }
 
@@ -68,7 +69,7 @@ export default async function LibraryPageN({ params }: { params: Promise<{ n: st
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
+          practiceNode,
           medicalWebPageNode(`/health-library/page/${num}/`, `Health Library, page ${num}`, undefined, "[CONFIRM]"),
           breadcrumbNode(crumbs, `/health-library/page/${num}/`),
         ]}

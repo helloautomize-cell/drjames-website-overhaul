@@ -531,8 +531,6 @@ Persistent symptoms may require a broader medical evaluation.
 
 Fact: Thyroid medication affects hormone levels, and too little or too much treatment can cause problems. Dose changes should be made with appropriate medical guidance.
 
-## Final Thoughts
-
 ## Which guides go deeper on this topic?
 
 - [Ashwagandha and Thyroid Medication: Is It Safe?](/health-library/ashwagandha-thyroid-medication-safety/)

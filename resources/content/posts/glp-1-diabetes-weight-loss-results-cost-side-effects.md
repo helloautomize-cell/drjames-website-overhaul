@@ -562,17 +562,11 @@ Price is only one consideration. A treatment also needs to be appropriately indi
 
 You may also find these guides helpful: [Why Is It So Hard to Lose Weight? Medical and Lifestyle Factors That Can Affect Weight](/health-library/why-is-it-hard-to-lose-weight-medical-lifestyle-factors/), [Lifestyle Changes vs Weight-Loss Medication: Which Approach Is Right for Obesity?](/health-library/lifestyle-changes-vs-weight-loss-medication-obesity/), [Are Weight-Loss Injections Safe? Benefits, Risks and What Patients Should Know](/health-library/are-weight-loss-injections-safe/).
 
-## Final Thoughts
-
 ## Which guides go deeper on this topic?
-
-- [GLP-1 Medicines: Why They Are Becoming More Accessible](/health-library/glp-1-medicines-more-affordable-accessible/)
 
 - [How Much Weight Can You Lose on GLP-1 Medicines?](/health-library/how-much-weight-lose-glp-1-medicines/)
 
 - [GLP-1 Side Effects and How to Manage Them](/health-library/glp-1-side-effects-how-to-manage/)
-
-- [Is a GLP-1 Medicine Worth the Cost?](/health-library/is-glp-1-medicine-worth-the-cost/)
 
 - [What Happens When You Stop a GLP-1 Medicine?](/health-library/what-happens-when-you-stop-glp-1/)
 

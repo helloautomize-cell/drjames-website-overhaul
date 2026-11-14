@@ -132,9 +132,9 @@ If your prescribed rescue treatment is not providing the expected relief during 
 
 :::
 
-You may also find these guides helpful: [What Are the Symptoms of Asthma? Early Signs, Common Triggers and Warning Symptoms](/health-library/asthma-symptoms-early-signs-common-triggers/), [Asthma vs COPD: What Is the Difference and How Can You Tell?](/health-library/asthma-vs-copd-difference-symptoms/), [Why Am I Still Short of Breath Even With an Inhaler? Common Reasons and When to Get Help](/health-library/still-short-of-breath-with-inhaler/).
+You may also find these guides helpful: [Asthma vs COPD: What Is the Difference and How Can You Tell?](/health-library/asthma-vs-copd-difference-symptoms/), [Why Am I Still Short of Breath Even With an Inhaler? Common Reasons and When to Get Help](/health-library/still-short-of-breath-with-inhaler/).
 
-## Final Thoughts
+## Choosing with confidence
 
 Choosing an asthma and breathing specialist in Muscat is about more than finding the nearest clinic. Look for relevant specialist training, appropriate professional licensing, experience with respiratory conditions, access to suitable diagnostic testing, and a doctor who takes time to understand and explain your symptoms. The right evaluation can help distinguish asthma from other causes of breathing difficulty and support a treatment plan suited to your individual needs.
 

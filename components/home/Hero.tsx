@@ -51,10 +51,13 @@ export function Hero() {
             <span className="lc-sub">· {site.hospital}</span>
           </span>
           <br />
-          <span className="eyebrow">Specialist internist · Muscat, Oman</span>
-          <h1 id="hero-h" className="hxo-h1" aria-label="A physician who sees the whole picture.">
-            {words.map(w)} <em className="acc">{accWords.map((word, k) => w(word, k + words.length))}</em>
+          <h1 id="hero-h" className="eyebrow">
+            {site.name} · Internal Medicine and Diabetes, Muscat
           </h1>
+          <p className="hxo-h1">
+            <span className="sr-only">A physician who sees the whole picture.</span>
+            {words.map(w)} <em className="acc">{accWords.map((word, k) => w(word, k + words.length))}</em>
+          </p>
           <p className="hxo-lead">
             Comprehensive internal medicine for long-term health. Diabetes, heart and kidney risk,
             lungs, infections, inflammatory disorders and complex adult conditions, looked after

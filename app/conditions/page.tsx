@@ -12,11 +12,11 @@ import { bookingUrl } from "@/lib/booking-context";
 import { site } from "@/lib/site-config";
 import { whatsappLink } from "@/lib/whatsapp";
 import { conditionGroups, conditionUrl, GROUP_PHOTO } from "@/lib/conditions";
-import { pageMeta, JsonLd, breadcrumbNode, medicalWebPageNode, physicianNode, hospitalNode, medicalClinicNode, websiteNode } from "@/lib/seo";
+import { pageMeta, JsonLd, breadcrumbNode, medicalWebPageNode, physicianNode, hospitalNode, practiceNode, websiteNode } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta(
   "Areas of Expertise",
-  "The areas of expertise an internist covers — diabetes, blood pressure, cholesterol, thyroid, lungs, sleep, kidneys, liver and gut — in Muscat.",
+  "Conditions Dr. James looks after in Muscat: diabetes, blood pressure, cholesterol, thyroid, lungs, sleep, kidneys, liver and gut.",
   "/conditions/",
 );
 
@@ -35,7 +35,7 @@ export default function ConditionsPage() {
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
+          practiceNode,
           medicalWebPageNode("/conditions/", "Areas of Expertise", undefined, "[CONFIRM]"),
           breadcrumbNode(crumbs, "/conditions/"),
         ]}

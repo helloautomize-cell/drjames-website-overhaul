@@ -335,11 +335,7 @@ Myth: "My blue inhaler works, so using it a lot is fine." Needing it often means
 
 Myth: "No wheeze means no asthma." Some people only ever cough, or feel tight or breathless, without any wheeze.
 
-## Final Thoughts
-
 ## Which guides go deeper on this topic?
-
-- [What Are the Symptoms of Asthma? Early Signs, Common Triggers and Warning Symptoms](/health-library/asthma-symptoms-early-signs-common-triggers/)
 
 - [Asthma vs COPD: What Is the Difference and How Can You Tell?](/health-library/asthma-vs-copd-difference-symptoms/)
 
