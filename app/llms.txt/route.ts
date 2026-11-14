@@ -6,7 +6,7 @@ import { sortNewest } from "@/lib/library";
 
 /**
  * llms.txt generated from the same content sources as the site so it can never
- * drift from real hours, pages or guides (previously a stale static file).
+ * drift from real hours, pages or guides.
  */
 export function GET() {
   const guides = sortNewest(publishedPostMeta());
@@ -20,7 +20,26 @@ export function GET() {
     `> ${site.title} at ${site.hospital}, ${site.address.street}, ${site.address.city}, ${site.address.country}.`,
     `> Consultations: ${site.hours}; ${site.hoursClosed}. Appointments by phone (${site.phoneDisplay}) or WhatsApp (${site.whatsapp}).`,
     "",
-    `${site.name} provides internal medicine for adults in Muscat: diabetes and metabolic health, heart and blood pressure risk, kidneys, lungs, liver and gut, thyroid, sleep and energy, joints and care for older adults — looked after together by one senior physician.`,
+    `${site.name} provides internal medicine for adults in Muscat: diabetes and metabolic health, heart and blood pressure risk, kidneys, lungs, liver and gut, thyroid, sleep and energy, joints and care for older adults, looked after together by one senior physician.`,
+    "",
+    `Full content: ${SITE_URL}/llms-full.txt`,
+    "",
+    "## Key facts",
+    "",
+    `- Name: ${site.name} (also written ${site.logoName})`,
+    `- Title: Specialist Internist. ${site.role}`,
+    `- Practises at: ${site.hospital}, ${site.address.street}, ${site.address.city}, ${site.address.country}`,
+    `- Qualifications: ${site.training.map((t) => `${t.abbr} ${t.subject} (${t.inst})`).join("; ")}`,
+    `- Experience: in medicine since ${site.sinceYear}, in Oman since ${site.omanSince}`,
+    `- Hospital committees: ${site.committees.join(", ")}`,
+    `- Consultation hours: ${site.hours}; ${site.hoursClosed}. By appointment`,
+    `- Appointments: phone ${site.phoneDisplay}, WhatsApp ${site.whatsapp}, or ${SITE_URL}/contact/`,
+    `- Sees adults. For an emergency, call 9999 or go to the nearest emergency department`,
+    "",
+    "## Profiles",
+    "",
+    `- [Google Maps listing](${site.mapsUrl})`,
+    ...site.social.map((s) => `- [${s.label}](${s.href})`),
     "",
     "## Pages",
     "",

@@ -146,9 +146,9 @@ Gastritis can cause upper abdominal discomfort, but similar symptoms may occur w
 
 If your symptoms continue or repeatedly return, getting the correct diagnosis is more useful than repeatedly treating the pain on your own.
 
-You may also find these guides helpful: [Gastritis vs Acid Reflux: What Is the Difference Between the Symptoms?](/health-library/gastritis-vs-acid-reflux-symptoms/), [How Is Gastritis Treated? Causes, Tests and Lifestyle Measures That May Help](/health-library/how-is-gastritis-treated/), [What Causes Abdominal Pain? Common Causes by Location, Timing and Symptoms](/health-library/what-causes-abdominal-pain/).
+You may also find these guides helpful: [Gastritis vs Acid Reflux: What Is the Difference Between the Symptoms?](/health-library/gastritis-vs-acid-reflux-symptoms/), [How Is Gastritis Treated? Causes, Tests and Lifestyle Measures That May Help](/health-library/how-is-gastritis-treated/).
 
-## Final Thoughts
+## Making sense of the pain
 
 Gastritis can cause burning or aching discomfort in the upper abdomen, but the symptoms are not always specific. Where the pain occurs and how it feels can provide useful clues, but they cannot establish the diagnosis by themselves. If stomach pain is persistent, recurrent, or accompanied by warning signs such as bleeding, vomiting, weight loss, or severe pain, medical evaluation is important. Identifying the underlying cause allows treatment to be directed at the actual problem rather than simply masking the symptoms.
 

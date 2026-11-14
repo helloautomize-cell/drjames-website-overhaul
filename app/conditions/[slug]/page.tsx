@@ -20,7 +20,7 @@ import {
   faqPageNode,
   physicianNode,
   hospitalNode,
-  medicalClinicNode,
+  practiceNode,
   websiteNode,
 } from "@/lib/seo";
 
@@ -74,7 +74,7 @@ export default async function ConditionPage({
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
+          practiceNode,
           medicalWebPageNode(
             url,
             doc.heading,

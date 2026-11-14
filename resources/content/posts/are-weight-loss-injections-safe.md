@@ -37,7 +37,7 @@ faqs:
   - q: "Where should I get weight-loss injections from?"
     a: "Only from a licensed pharmacy with a prescription from a doctor who has assessed you. Avoid unverified online or informal sellers."
   - q: "Can weight-loss injections be used in pregnancy?"
-    a: "They are generally not recommended in pregnancy or when trying to conceive. Discuss this with your doctor. Safety data in pregnancy is limited, so doctors usually advise stopping these medicines well before trying to conceive — your doctor can give you a timeline."
+    a: "They are generally not recommended in pregnancy or when trying to conceive. Discuss this with your doctor. Safety data in pregnancy is limited, so doctors usually advise stopping these medicines well before trying to conceive. Your doctor can give you a timeline."
 sources:
   - name: "NIDDK: Prescription medications to treat overweight and obesity"
     url: "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity"
@@ -144,7 +144,7 @@ Contact your doctor if side effects are severe or do not settle. Seek urgent car
 
 You may also find these guides helpful: [Lifestyle Changes vs Weight-Loss Medication: Which Approach Is Right for Obesity?](/health-library/lifestyle-changes-vs-weight-loss-medication-obesity/), [When Should You See a Doctor About Your Weight? Signs You May Benefit From Medical Weight Management](/health-library/when-to-see-doctor-about-your-weight/), [Why Is It So Hard to Lose Weight? Medical and Lifestyle Factors That Can Affect Weight](/health-library/why-is-it-hard-to-lose-weight-medical-lifestyle-factors/).
 
-## Final Thoughts
+## So, are weight-loss injections safe?
 
 Weight-loss injections can be an effective medical option for some people, but calling them completely “safe” would be misleading. Every medication has potential benefits, side effects, and situations in which it may not be appropriate. Before starting a weight-loss injection, discuss your medical history, current medications, health goals, and potential risks with a qualified healthcare professional. The safest treatment is one selected and monitored specifically for you.
 

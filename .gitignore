@@ -51,3 +51,13 @@ tmp-lh.json
 /screenshots
 /screenshots/peek-*.png
 nul
+
+# local tooling files
+/AGENTS.md
+/CLAUDE.md
+/.claude
+/.cursor
+/.windsurf
+/shots-hero
+/verify-counts
+/tmp-*

@@ -6,7 +6,7 @@ import { site } from "@/lib/site-config";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const runtime = "nodejs";
-export const alt = `${site.name} — Specialist in Internal Medicine and Diabetes, Muscat`;
+export const alt = `${site.name}, Specialist in Internal Medicine and Diabetes, Muscat`;
 
 const font = (name: string) =>
   fs.readFileSync(path.join(process.cwd(), "resources", "fonts", name));

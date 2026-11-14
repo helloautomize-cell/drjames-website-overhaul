@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "How Much Weight Can You Lose on GLP-1 Medicines?"
-description: "GLP-1 medicines can lead to meaningful weight loss, but results vary. Learn what clinical trials showed, the typical timeline and what affects how much"
+description: "GLP-1 medicines can lead to meaningful weight loss, but results vary. What clinical trials showed, the usual timeline and what affects your result."
 heading: "How Much Weight Can You Lose on GLP-1 Medicines?"
 standfirst: "GLP-1 medicines can lead to meaningful weight loss, but results vary. Learn what clinical trials showed, the typical timeline and what affects how much you lose."
 topic: diabetes-metabolism
@@ -102,9 +102,9 @@ Besides weight loss, people may see improvements in blood sugar, blood pressure 
 
 If weight loss is limited after several months at the target dose, your doctor may review the dose, check for other causes or discuss alternative treatments.
 
-You may also find these guides helpful: [GLP-1 Medicines: Why They Are Becoming More Accessible](/health-library/glp-1-medicines-more-affordable-accessible/), [GLP-1 Side Effects and How to Manage Them](/health-library/glp-1-side-effects-how-to-manage/), [Is a GLP-1 Medicine Worth the Cost?](/health-library/is-glp-1-medicine-worth-the-cost/).
+You may also find these guides helpful: [GLP-1 Side Effects and How to Manage Them](/health-library/glp-1-side-effects-how-to-manage/).
 
-## Final Thoughts
+## Setting realistic expectations
 
 Response to GLP-1 treatment varies. Discuss expected benefits, risks, monitoring and what happens if treatment stops with a qualified healthcare professional.
 

@@ -1,8 +1,8 @@
 ---
 kind: legal
 title: "Editorial and medical review policy"
-updated: "2026-10-04"
-description: "How health content on this site is drafted, checked and medically reviewed by Dr. James, including our use of AI-assisted drafting and corrections."
+updated: "2026-11-14"
+description: "How health content on this site is drafted, checked and medically reviewed by Dr. James, and how corrections are made."
 heading: "Editorial and medical review policy"
 ---
 
@@ -10,14 +10,18 @@ This page explains how the health content on this website is produced and checke
 
 ## Who writes the content
 
-Condition pages, articles and guides are drafted by the site's content team using standard medical references and the practice's clinical experience. Drafting may be assisted by AI tools to organise and simplify language. **AI-assisted drafting is never published without human medical review:** every medical page is reviewed by Dr. James Kumar Pallivathukkal before it goes live, and nothing he has not approved is presented as medical information.
+Condition pages, articles and guides are drafted by the site's content team using standard medical references and the practice's clinical experience. **Nothing is published without medical review:** every medical page is reviewed by Dr. James Kumar Pallivathukkal before it goes live, and nothing he has not approved is presented as medical information.
+
+## Images
+
+All images on this site are reviewed and approved by Dr. James before they are published. No patient is identified in any image.
 
 ## Review standards
 
 Before a medical page is published, Dr. James checks that it is:
 
 - Factually accurate and consistent with current practice.
-- Educational and general, with no treatment protocols or drug names.
+- Educational and general, with no personal treatment advice and no drug brand names.
 - Free of promises, claims of superiority, or anything that could mislead.
 - Compliant with Omani health advertising expectations.
 

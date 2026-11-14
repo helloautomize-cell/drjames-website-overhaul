@@ -152,9 +152,9 @@ Chest pain should also not automatically be assumed to be acid reflux. If chest 
 
 :::
 
-You may also find these guides helpful: [Gastritis Symptoms: What Does Gastritis Pain Feel Like and Where Does It Hurt?](/health-library/gastritis-symptoms-what-does-gastritis-pain-feel-like/), [How Is Gastritis Treated? Causes, Tests and Lifestyle Measures That May Help](/health-library/how-is-gastritis-treated/), [What Causes Abdominal Pain? Common Causes by Location, Timing and Symptoms](/health-library/what-causes-abdominal-pain/).
+You may also find these guides helpful: [Gastritis Symptoms: What Does Gastritis Pain Feel Like and Where Does It Hurt?](/health-library/gastritis-symptoms-what-does-gastritis-pain-feel-like/), [How Is Gastritis Treated? Causes, Tests and Lifestyle Measures That May Help](/health-library/how-is-gastritis-treated/).
 
-## Final Thoughts
+## Gastritis or reflux: which is it?
 
 Gastritis and acid reflux can feel similar, but they involve different parts and processes within the digestive system. Gastritis primarily affects the stomach lining, while acid reflux involves stomach contents moving back into the esophagus. If symptoms continue, repeatedly return, or interfere with your daily life, a medical evaluation can help determine the actual cause and guide appropriate treatment. Avoid assuming that every episode of upper abdominal or chest discomfort is simply "acidity."
 

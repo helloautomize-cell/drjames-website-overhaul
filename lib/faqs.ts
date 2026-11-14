@@ -47,7 +47,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Is my information private?",
-    a: "Yes. Enquiries go only to the practice, and the website collects the minimum needed to answer you. The privacy policy explains what is stored and for how long, and analytics run only with your consent.",
+    a: "Yes. Enquiries go only to the practice, and the website collects the minimum needed to answer you. The privacy policy explains what is stored and for how long.",
   },
 ];
 

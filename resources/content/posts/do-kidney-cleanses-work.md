@@ -28,7 +28,7 @@ keyTakeaways:
 questionsToAsk: []
 faqs:
   - q: "Do kidney cleanses repair damaged kidneys?"
-    a: "No. There is no good evidence that commercial kidney cleanses can repair established kidney damage. Damaged kidneys are managed by controlling the cause — blood pressure, diabetes or infection — not by a cleanse product. Most such products have no proven benefit, and some can strain the kidneys they claim to help."
+    a: "No. There is no good evidence that commercial kidney cleanses can repair established kidney damage. Damaged kidneys are managed by controlling the cause, such as blood pressure, diabetes or infection, not by a cleanse product. Most such products have no proven benefit, and some can strain the kidneys they claim to help."
   - q: "Do kidney detox teas really work?"
     a: "Kidney detox teas have not been shown to detoxify healthy kidneys or reverse kidney disease. Some ingredients may also interact with medicines or cause side effects."
   - q: "Are kidney detox supplements safe?"
@@ -113,7 +113,7 @@ Blood and urine tests can help assess kidney function and identify abnormalities
 
 You may also find these guides helpful: [Early Signs of Kidney Disease: Why Foamy Urine and Fatigue Matter](/health-library/early-signs-of-kidney-disease-foamy-urine-fatigue/), [Ibuprofen, Naproxen, or Acetaminophen: Which Painkillers Are Actually Safe for Your Kidneys?](/health-library/ibuprofen-naproxen-acetaminophen-kidney-safety/), [Is a Nephrologist Referral Bad News? What It Actually Means for Your Kidneys](/health-library/nephrologist-referral-what-it-means-for-your-kidneys/).
 
-## Final Thoughts
+## What your kidneys actually need
 
 Kidney cleanses may sound appealing, but there is no need to “flush” healthy kidneys with special teas, juices, or supplements. Your kidneys already perform their filtering role continuously. Rather than relying on detox products, focus on proven health habits and appropriate medical monitoring. If you are concerned about your kidney function, proper blood and urine testing is far more useful than a commercial cleanse.
 

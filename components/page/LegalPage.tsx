@@ -13,7 +13,7 @@ import {
   medicalWebPageNode,
   physicianNode,
   hospitalNode,
-  medicalClinicNode,
+  practiceNode,
   websiteNode,
 } from "@/lib/seo";
 
@@ -38,7 +38,7 @@ export async function LegalPage({ slug }: { slug: string }) {
           websiteNode,
           physicianNode,
           hospitalNode,
-          medicalClinicNode,
+          practiceNode,
           medicalWebPageNode(`/${slug}/`, doc.heading, undefined, doc.lastReviewed),
           breadcrumbNode(crumbs, `/${slug}/`),
         ]}

@@ -586,8 +586,6 @@ For an adult with multiple metabolic or chronic health concerns, an Internal Med
 
 The aim is a practical plan that fits the person's health and circumstances.
 
-## Final Thoughts
-
 ## Which guides go deeper on this topic?
 
 - [Why Is It So Hard to Lose Weight? Medical and Lifestyle Factors That Can Affect Weight](/health-library/why-is-it-hard-to-lose-weight-medical-lifestyle-factors/)

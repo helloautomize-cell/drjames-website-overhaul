@@ -3,8 +3,7 @@ import type { NextConfig } from "next";
 const siteIndexable = process.env.SITE_INDEXABLE === "true";
 
 /**
- * Content-Security-Policy (section 8.5). Third parties are only the
- * consent/click-gated ones: GA4 (after cookie consent), Turnstile
+ * Content-Security-Policy. Third parties are only: GA4, Turnstile
  * (only when keys are configured), Google Maps (click-to-load frame),
  * Vercel Speed Insights (first-party /_vercel endpoints).
  */
@@ -54,7 +53,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/sleep-disorders",
-        destination: "/health-library/sleep-disorders/",
+        destination: "/health-library/common-sleep-disorders-symptoms-health-effects/",
         permanent: true,
       },
       {
@@ -63,10 +62,40 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       { source: "/plan-your-visit", destination: "/your-visit/", permanent: true },
-      // merged into the thyroid pillar to end keyword cannibalisation
+      // overlapping guides merged into the main guide for each topic
       {
         source: "/health-library/hypothyroidism-vs-hyperthyroidism",
         destination: "/health-library/hypothyroidism-vs-hyperthyroidism-symptoms/",
+        permanent: true,
+      },
+      {
+        source: "/health-library/sleep-disorders",
+        destination: "/health-library/common-sleep-disorders-symptoms-health-effects/",
+        permanent: true,
+      },
+      {
+        source: "/health-library/asthma-symptoms-early-signs-common-triggers",
+        destination: "/health-library/asthma-symptoms-triggers-relief/",
+        permanent: true,
+      },
+      {
+        source: "/health-library/can-fatty-liver-disease-be-reversed",
+        destination: "/health-library/fatty-liver-disease-causes-symptoms-and-how-to-reverse-it/",
+        permanent: true,
+      },
+      {
+        source: "/health-library/what-causes-abdominal-pain",
+        destination: "/health-library/abdominal-pain-causes-gastritis-treatment/",
+        permanent: true,
+      },
+      {
+        source: "/health-library/is-glp-1-medicine-worth-the-cost",
+        destination: "/health-library/glp-1-diabetes-weight-loss-results-cost-side-effects/",
+        permanent: true,
+      },
+      {
+        source: "/health-library/glp-1-medicines-more-affordable-accessible",
+        destination: "/health-library/glp-1-diabetes-weight-loss-results-cost-side-effects/",
         permanent: true,
       },
       { source: "/category/uncategorized", destination: "/health-library/", permanent: true },

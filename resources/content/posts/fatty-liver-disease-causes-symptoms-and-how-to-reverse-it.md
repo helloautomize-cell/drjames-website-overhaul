@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "Fatty Liver Disease: Causes, Symptoms & How to Reverse It"
-description: "Fatty liver disease means that excess fat has built up inside the liver. Many people have no obvious symptoms when it first develops, which is why it is."
+description: "Fatty liver disease means excess fat has built up in the liver. Learn the causes, why symptoms come late, and how weight loss can improve it."
 heading: "Fatty Liver Disease: Causes, Symptoms & How to Reverse It"
 standfirst: "Fatty liver disease means that excess fat has built up inside the liver. Many people have no obvious symptoms when it first develops, which is why it is often discovered during a routine blood test or an abdominal ultrasound."
 topic: kidney-liver-gut
@@ -636,19 +636,15 @@ Fact: Weight management can be important when excess weight contributes to fatty
 
 Fact: Commercial "detox" products are not a proven treatment for MASLD. Some supplements and herbal products can actually cause liver injury. Discuss supplements with your doctor before taking them.
 
-## Final Thoughts
-
 ## Which guides go deeper on this topic?
 
 - [NAFLD, MASLD, MASH: Why Fatty Liver Disease Has So Many Names Now](/health-library/nafld-masld-mash-fatty-liver-disease-names/)
 
 - [Elevated Liver Enzymes on a Routine Blood Test: What ALT and AST Actually Mean](/health-library/elevated-liver-enzymes-alt-ast-meaning/)
 
-- [Can Fatty Liver Disease Be Reversed? A Step-by-Step Guide to Protecting Your Liver](/health-library/can-fatty-liver-disease-be-reversed/)
-
 - [New Medication Options for Advanced Fatty Liver Disease: What Patients Should Know](/health-library/new-medication-options-advanced-fatty-liver-disease/)
 
-- [Primary Care Doctor or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/)
+- [GP, Internist or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis](/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/)
 
 Being told that you have fatty liver can be unsettling, particularly when the finding appears unexpectedly on an ultrasound report.
 

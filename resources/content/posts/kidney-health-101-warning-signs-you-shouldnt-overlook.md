@@ -1,7 +1,7 @@
 ---
 kind: post
 title: "Kidney Health 101: Warning Signs You Shouldn’t Overlook"
-description: "Kidney disease does not always announce itself with obvious symptoms. In many people, kidney function can decline for some time before they notice that."
+description: "Kidney disease often has no obvious symptoms at first. Learn the warning signs, who is at risk, and which simple tests check kidney function."
 heading: "Kidney Health 101: Warning Signs You Shouldn’t Overlook"
 standfirst: "Kidney disease does not always announce itself with obvious symptoms. In many people, kidney function can decline for some time before they notice that anything is wrong."
 topic: kidney-liver-gut
@@ -17,7 +17,7 @@ imageAlt: "Doctor reviewing kidney function test results with a patient"
 imageCaption: null
 imageCredit: null
 imageFocus: "50% 40%"
-quickAnswer: "Common warning signs can include: However, symptoms alone cannot confirm kidney disease. Some people with early kidney disease have no noticeable symptoms at all. Blood and urine tests are often needed to determine whether the kidneys are functioning normally."
+quickAnswer: "Common warning signs can include persistent foamy urine, swelling of the feet, ankles or around the eyes, blood in the urine, changes in urination and persistent unexplained fatigue. However, symptoms alone cannot confirm kidney disease. Some people with early kidney disease have no noticeable symptoms at all. Blood and urine tests are often needed to determine whether the kidneys are functioning normally."
 keyTakeaways:
   - "Kidney disease is not always obvious, particularly during its earlier stages."
   - "The warning signs worth paying attention to include:"
@@ -456,8 +456,6 @@ Kidney disease is also associated with an increased risk of cardiovascular compl
 
 This is why identifying a problem early and addressing the underlying cause is important.
 
-## Final Thoughts
-
 ## Which guides go deeper on this topic?
 
 - [Early Signs of Kidney Disease: Why Foamy Urine and Fatigue Matter](/health-library/early-signs-of-kidney-disease-foamy-urine-fatigue/)
@@ -468,7 +466,7 @@ This is why identifying a problem early and addressing the underlying cause is i
 
 - [Is a Nephrologist Referral Bad News? What It Actually Means for Your Kidneys](/health-library/nephrologist-referral-what-it-means-for-your-kidneys/)
 
-- [Primary Care Doctor or Nephrologist? Who Should Manage Your Kidney Health?](/health-library/primary-care-doctor-or-nephrologist-kidney-health/)
+- [GP, Internist or Nephrologist? Who Should Manage Your Kidney Health?](/health-library/primary-care-doctor-or-nephrologist-kidney-health/)
 
 Your kidneys can be under strain without giving you an obvious warning.
 

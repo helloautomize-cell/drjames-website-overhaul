@@ -19,7 +19,7 @@ faqs:
   - q: "I cannot sleep but do not snore. Is that different?"
     a: "Yes. Insomnia is difficulty falling or staying asleep and has different causes: stress, caffeine, irregular hours, thyroid problems, low mood or certain medicines. The assessment finds which applies and treats that cause rather than masking it."
 related: [weight-management, high-blood-pressure, diabetes-and-prediabetes, heart-risk-assessment]
-relatedPost: sleep-disorders
+relatedPost: common-sleep-disorders-symptoms-health-effects
 ---
 
 ## Who should see an internist about this
