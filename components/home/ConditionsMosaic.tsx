@@ -87,7 +87,7 @@ export function ConditionsMosaic() {
             Your body is one system. Your <em className="acc">care</em> should be too.
           </h2>
           <p>
-            Blood sugar, the heart, kidneys, lungs, liver, thyroid, sleep and joints — rarely
+            Blood sugar, the heart, kidneys, lungs, liver, thyroid, sleep and joints are rarely
             separate, so Dr. James looks at them together with one plan reviewed over time.
           </p>
         </div>
