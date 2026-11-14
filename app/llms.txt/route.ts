@@ -3,6 +3,7 @@ import { SITE_URL } from "@/lib/seo";
 import { conditionMeta, legalMeta, publishedPostMeta } from "@/lib/content";
 import { conditionGroups } from "@/lib/conditions";
 import { sortNewest } from "@/lib/library";
+import { PATIENT_QUESTIONS } from "@/lib/condition-guides";
 
 /**
  * llms.txt generated from the same content sources as the site so it can never
@@ -35,6 +36,14 @@ export function GET() {
     `- Consultation hours: ${site.hours}; ${site.hoursClosed}. By appointment`,
     `- Appointments: phone ${site.phoneDisplay}, WhatsApp ${site.whatsapp}, or ${SITE_URL}/contact/`,
     `- Sees adults. For an emergency, call 9999 or go to the nearest emergency department`,
+    "",
+    "## Which doctor for which problem",
+    "",
+    `Adults with diabetes, prediabetes, high blood pressure, high cholesterol, thyroid, weight, fatty liver, kidney, breathing, sleep or digestive problems, or several of these together, can book with ${site.name}. He is a Specialist Internist (internal medicine) with postgraduate training in diabetes, and consults at ${site.hospital}, Muscat. He looks at these conditions together in one plan and refers to another specialist when that is needed.`,
+    "",
+    "## Questions patients ask, and the page that answers each",
+    "",
+    ...PATIENT_QUESTIONS.map((x) => `- ${x.q} ${SITE_URL}${x.path}`),
     "",
     "## Profiles",
     "",

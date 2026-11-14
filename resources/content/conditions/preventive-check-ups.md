@@ -1,7 +1,11 @@
 ---
 kind: condition
 title: "Preventive health check-ups in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-14"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-11-14"
+lastReviewed: "2026-11-14"
 description: "Health check-ups planned by Dr. James in Muscat after a consultation, not a fixed package. Tests are selected for your age, symptoms and risk factors."
 heading: "Preventive check-ups"
 intro: "A check-up starts with a consultation. Tests are selected according to your age, family history, symptoms and other risk factors."
@@ -28,6 +32,12 @@ related: [heart-risk-assessment, diabetes-and-prediabetes, high-cholesterol, car
 - Family history of diabetes, heart disease, stroke or cancer worries you.
 - You had an abnormal result elsewhere and want it interpreted.
 - You smoke, carry extra weight, or sit most of the day and want a real assessment.
+
+## What a check-up usually covers
+
+A useful check-up is chosen for your age, family history and risks. It is not a long list of every test. For most adults it covers blood pressure, weight and waist, blood sugar, cholesterol, and kidney and liver function. A blood count and thyroid test are added when symptoms or history suggest them. Some screening depends on age and sex, such as bowel, breast and cervical screening.
+
+The results matter most when they are read together. A slightly raised sugar, a rising waist and a family history of heart disease mean more as a group than any one number alone. The aim is a short, clear plan: what is fine, what to watch, and what to act on now.
 
 ## What happens at your visit
 

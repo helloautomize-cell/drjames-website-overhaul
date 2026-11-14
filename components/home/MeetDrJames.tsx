@@ -24,7 +24,7 @@ const MILESTONES: { yr: string; now?: boolean; title: string; line: string }[] =
   {
     yr: "2022",
     now: true,
-    title: "Head of Internal Medicine & Head of Quality",
+    title: "Head of Internal Medicine & Head of Quality Control",
     line: "Badr Al Samaa Royal Hospital, Muscat",
   },
   {
@@ -105,7 +105,7 @@ export function MeetDrJames() {
               Dr. James Kumar <em className="acc">Pallivathukkal</em>
             </h2>
             <p className="dr-role">
-              MD Internal Medicine · Head of Internal Medicine &amp; Head of Quality
+              MD Internal Medicine · Head of Internal Medicine &amp; Head of Quality Control
             </p>
             <p className="dp-bio">
               A specialist internist for adults whose health has more than one moving part: diabetes
@@ -252,7 +252,7 @@ export function MeetDrJames() {
             </h3>
             <dl className="lead-list">
               <div>
-                <dt>Head of Quality</dt>
+                <dt>Head of Quality Control</dt>
                 <dd>Patient safety and clinical standards across the hospital</dd>
               </div>
               {site.committees.map((c) => (

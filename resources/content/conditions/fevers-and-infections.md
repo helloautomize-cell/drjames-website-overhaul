@@ -1,7 +1,11 @@
 ---
 kind: condition
 title: "Fever and infections in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-14"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-11-14"
+lastReviewed: "2026-11-14"
 description: "Fevers, persistent infections and infections that will not settle, assessed by Dr. James in Muscat. Finding the cause and treating it correctly."
 heading: "Fevers and infections"
 intro: "A fever is a symptom, not a diagnosis. Most settle in days, but a fever that persists, returns or comes with warning signs needs the cause found, not just paracetamol."
@@ -28,6 +32,12 @@ related: [chest-infections-and-pneumonia, allergies, asthma-and-breathing, diges
 - Infections that keep coming back: urine, skin, sinus, dental or chest.
 - Fever after recent travel outside Oman.
 - Fever in someone with diabetes, low immunity, or in an older adult.
+
+## Common causes of a fever that lasts
+
+Most fevers are caused by viral infections and settle within a few days. A fever that lasts longer, or keeps coming back, needs a cause. Common ones are infections of the chest, urine, sinuses or gut. Recent travel, contact with animals, unpasteurised milk and insect bites can point to less common infections. Sometimes a fever is not from infection at all, and comes from inflammation or a reaction to a medicine.
+
+The pattern of the fever, other symptoms and an examination guide which tests are needed, such as a blood count, urine test, markers of inflammation or a chest X-ray. Antibiotics help only bacterial infections, so they are used when a bacterial cause is likely or confirmed.
 
 ## What happens at your visit
 

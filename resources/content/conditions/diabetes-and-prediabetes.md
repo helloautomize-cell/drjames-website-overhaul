@@ -2,6 +2,10 @@
 kind: condition
 title: "Diabetes and prediabetes care in Muscat"
 updated: "2026-10-16"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-10-23"
+lastReviewed: "2026-10-23"
 description: "Type 2 diabetes and prediabetes care with Dr. James in Muscat. Checks that protect heart, kidneys and eyes, plus a plan you can actually follow."
 heading: "Diabetes and prediabetes"
 intro: "Diabetes is a long-term partnership, not a one-off prescription. Dr. James looks at your sugar reports alongside your blood pressure, weight and kidneys, then agrees a plan you can keep."
