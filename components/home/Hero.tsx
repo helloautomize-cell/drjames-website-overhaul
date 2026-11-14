@@ -127,7 +127,7 @@ export function Hero() {
             </span>
             <div>
               <b>Head of Internal Medicine</b>
-              <span>&amp; Head of Quality, {site.hospital}</span>
+              <span>&amp; Head of Quality Control, {site.hospital}</span>
             </div>
           </div>
           <div className="flt f1">

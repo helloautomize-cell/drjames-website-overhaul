@@ -250,10 +250,16 @@ export const medicalWebPageNode = (
     : {}),
 });
 
-export const medicalConditionNode = (url: string, name: string, description: string) => ({
+export const medicalConditionNode = (
+  url: string,
+  name: string,
+  description: string,
+  alternateName: string[] = [],
+) => ({
   "@type": "MedicalCondition" as const,
   "@id": `${SITE_URL}${url}#condition`,
   name,
+  ...(alternateName.length ? { alternateName } : {}),
   description,
   url: `${SITE_URL}${url}`,
 });

@@ -98,3 +98,61 @@ export const CONDITION_GUIDES: Record<string, string[]> = {
     "how-much-weight-lose-glp-1-medicines",
   ],
 };
+
+/** Other names patients and reports use for each condition page's topic (structured data only). */
+export const CONDITION_ALT_NAMES: Record<string, string[]> = {
+  allergies: ["Allergic rhinitis", "Dust allergy", "Hay fever", "Hives"],
+  anaemia: ["Anemia", "Low haemoglobin", "Iron deficiency", "Thalassaemia trait"],
+  "asthma-and-breathing": ["Asthma", "Wheezing", "Shortness of breath", "Breathlessness"],
+  "care-for-older-adults": ["Elderly care", "Geriatric care", "Multiple long-term conditions", "Medicines review"],
+  "chest-infections-and-pneumonia": ["Pneumonia", "Bronchitis", "Chest infection"],
+  "diabetes-and-prediabetes": ["Type 2 diabetes", "Prediabetes", "High blood sugar", "High HbA1c"],
+  "digestive-problems": ["Acid reflux", "Acidity", "Gastritis", "Bloating", "Irritable bowel syndrome"],
+  "fatty-liver": ["Fatty liver disease", "MASLD", "NAFLD", "Hepatic steatosis", "Grade 2 fatty liver"],
+  "fevers-and-infections": ["Persistent fever", "Recurrent fever", "Infection"],
+  "heart-risk-assessment": ["Cardiovascular risk assessment", "Heart check-up"],
+  "high-blood-pressure": ["Hypertension", "High BP", "Raised blood pressure"],
+  "high-cholesterol": ["Hypercholesterolaemia", "High LDL cholesterol", "Hyperlipidaemia"],
+  "joint-pain-and-arthritis": ["Osteoarthritis", "Rheumatoid arthritis", "Gout", "Knee pain"],
+  "kidney-problems": ["Chronic kidney disease", "High creatinine", "Low eGFR", "Protein in urine"],
+  "preventive-check-ups": ["Health check-up", "Preventive health check", "Annual check-up"],
+  "sleep-apnea": ["Obstructive sleep apnoea", "Sleep apnoea", "Snoring", "Daytime sleepiness"],
+  "thyroid-disorders": ["Hypothyroidism", "Hyperthyroidism", "Underactive thyroid", "High TSH"],
+  "weight-management": ["Obesity", "Overweight", "Medical weight management"],
+};
+
+/**
+ * Questions patients ask search engines and AI assistants, each with the page that answers it.
+ * Paths only; updated by hand after each round of query research.
+ */
+export const PATIENT_QUESTIONS: { q: string; path: string }[] = [
+  { q: "Who is Dr. James Kumar Pallivathukkal?", path: "/about-dr-james/" },
+  { q: "Which internal medicine specialist consults at Badr Al Samaa Royal Hospital in Muscat?", path: "/about-dr-james/" },
+  { q: "Which doctor in Muscat can manage diabetes, high blood pressure and cholesterol together?", path: "/conditions/diabetes-and-prediabetes/" },
+  { q: "My blood sugar or HbA1c is high. What should I do, and which doctor should I see?", path: "/conditions/diabetes-and-prediabetes/" },
+  { q: "My fasting sugar is high but I have no symptoms. Does it matter?", path: "/health-library/feel-fine-with-prediabetes-myths-warning-signs/" },
+  { q: "What are the early signs of diabetes?", path: "/health-library/diabetes-and-prediabetes-early-warning-signs-you-shouldnt-ignore/" },
+  { q: "Can prediabetes go back to normal?", path: "/health-library/can-prediabetes-be-reversed-step-by-step-guide/" },
+  { q: "Why is my blood sugar high in the morning when I have not eaten?", path: "/health-library/what-causes-blood-sugar-rise-without-eating/" },
+  { q: "My HbA1c is 8.5%. Should I see an endocrinologist or an internal medicine doctor?", path: "/health-library/internist-or-endocrinologist-choosing-diabetes-specialist/" },
+  { q: "My blood pressure is around 150/95. Is it dangerous, and do I need tablets?", path: "/conditions/high-blood-pressure/" },
+  { q: "Do I need a cardiologist or an internist for high blood pressure?", path: "/health-library/primary-care-doctor-or-cardiologist-blood-pressure/" },
+  { q: "How can I lower my blood pressure without medicines?", path: "/health-library/how-to-lower-blood-pressure-naturally-step-by-step/" },
+  { q: "Why is my blood pressure different at home and at the clinic?", path: "/health-library/why-is-my-blood-pressure-different-at-home-than-doctor/" },
+  { q: "My cholesterol is high even though I exercise. What does it mean?", path: "/conditions/high-cholesterol/" },
+  { q: "My ultrasound report says grade 2 fatty liver. Is it serious, and can it improve?", path: "/conditions/fatty-liver/" },
+  { q: "Can fatty liver be reversed?", path: "/health-library/fatty-liver-disease-causes-symptoms-and-how-to-reverse-it/" },
+  { q: "My liver enzymes (ALT, AST, SGPT, SGOT) are high. What does that mean?", path: "/health-library/elevated-liver-enzymes-alt-ast-meaning/" },
+  { q: "Which doctor should I see for fatty liver?", path: "/health-library/primary-care-doctor-or-liver-specialist-fatty-liver/" },
+  { q: "My creatinine is high. Do I need a nephrologist or can an internist manage it?", path: "/health-library/primary-care-doctor-or-nephrologist-kidney-health/" },
+  { q: "Which painkillers are safe for the kidneys?", path: "/health-library/ibuprofen-naproxen-acetaminophen-kidney-safety/" },
+  { q: "I feel tired all the time and my thyroid test is normal. What next?", path: "/health-library/normal-thyroid-test-still-feel-unwell/" },
+  { q: "My haemoglobin is low. What causes anaemia and how is it checked?", path: "/conditions/anaemia/" },
+  { q: "My partner snores and stops breathing at night. How is sleep apnoea checked?", path: "/health-library/think-you-have-sleep-apnea-evaluation-guide/" },
+  { q: "I am still short of breath even with my inhaler. Why?", path: "/health-library/still-short-of-breath-with-inhaler/" },
+  { q: "Is it gastritis or acid reflux?", path: "/health-library/gastritis-vs-acid-reflux-symptoms/" },
+  { q: "Which doctor is suitable for an older parent with several conditions and many medicines?", path: "/conditions/care-for-older-adults/" },
+  { q: "Are weight-loss injections safe, and what happens when you stop them?", path: "/health-library/are-weight-loss-injections-safe/" },
+  { q: "What should a preventive health check-up include?", path: "/conditions/preventive-check-ups/" },
+  { q: "How do I book an appointment with Dr. James?", path: "/contact/" },
+];

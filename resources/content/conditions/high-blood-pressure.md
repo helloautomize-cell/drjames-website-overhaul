@@ -2,6 +2,10 @@
 kind: condition
 title: "High blood pressure care in Muscat"
 updated: "2026-10-16"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-10-23"
+lastReviewed: "2026-10-23"
 description: "High blood pressure checks and treatment with Dr. James in Muscat. True readings, your real heart risk, and a practical plan to reach target."
 heading: "High blood pressure"
 intro: "High blood pressure rarely causes symptoms, but over years it strains the heart, brain and kidneys. Dr. James first confirms your real readings, then treats the cause and the number together."

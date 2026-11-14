@@ -15,7 +15,7 @@ import {
   publishedPostMeta,
   withHeadingIds,
 } from "@/lib/content";
-import { CONDITION_GUIDES } from "@/lib/condition-guides";
+import { CONDITION_ALT_NAMES, CONDITION_GUIDES } from "@/lib/condition-guides";
 import { allConditions, conditionCoin, conditionPhoto } from "@/lib/conditions";
 import { reasonForSlug } from "@/lib/booking-context";
 import {
@@ -97,7 +97,7 @@ export default async function ConditionPage({
             { "@id": `${SITE_URL}${url}#condition` },
             doc.reviewedOn ?? doc.lastReviewed,
           ),
-          medicalConditionNode(url, doc.heading, doc.description),
+          medicalConditionNode(url, doc.heading, doc.description, CONDITION_ALT_NAMES[slug]),
           faqPageNode(url, doc.faqs),
           breadcrumbNode(crumbs, url),
         ]}

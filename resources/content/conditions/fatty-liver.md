@@ -1,7 +1,11 @@
 ---
 kind: condition
 title: "Fatty liver disease in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-14"
+status: published
+reviewedBy: "Dr. James Kumar Pallivathukkal"
+reviewedOn: "2026-11-14"
+lastReviewed: "2026-11-14"
 description: "Fatty liver explained and managed by Dr. James in Muscat. Often found on a scan or blood test, and usually reversible with the right plan in place."
 heading: "Fatty liver"
 intro: "Fatty liver means fat has built up inside the liver, usually quietly, found on an ultrasound or through raised liver enzymes on a blood test. It is common, closely tied to weight, sugar and cholesterol, and usually improves when those are treated."
@@ -27,6 +31,12 @@ related: [diabetes-and-prediabetes, weight-management, high-cholesterol, digesti
 - Liver enzymes (ALT, AST, GGT) came back raised on a blood test.
 - You have diabetes, prediabetes, high cholesterol or central weight gain.
 - You want to know whether your liver needs monitoring or specialist review.
+
+## What fatty liver means
+
+Fatty liver means extra fat has built up in the liver cells. It is often found by chance on an ultrasound or a blood test. The most common type is linked to weight, blood sugar and cholesterol. Doctors now call it MASLD (it used to be called NAFLD). Alcohol and some medicines can also cause fatty liver.
+
+Most people have no symptoms. In some people the fat leads to inflammation and, over years, scarring of the liver. Blood tests and, where needed, a scan that measures liver stiffness help to show whether scarring is likely. Fatty liver often improves with gradual weight loss, regular activity and good control of sugar and cholesterol. If tests suggest scarring, a liver specialist is involved.
 
 ## What happens at your visit
 
