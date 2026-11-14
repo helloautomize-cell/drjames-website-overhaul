@@ -7,7 +7,15 @@ import { Toc, BookCard } from "@/components/page/Aside";
 import { ReviewerBox } from "@/components/page/ReviewerBox";
 import { FaqBlock } from "@/components/page/FaqBlock";
 import { RelatedConditions } from "@/components/page/RelatedConditions";
-import { conditionDoc, conditionMeta, isPublished, IS_PROD, withHeadingIds } from "@/lib/content";
+import {
+  conditionDoc,
+  conditionMeta,
+  isPublished,
+  IS_PROD,
+  publishedPostMeta,
+  withHeadingIds,
+} from "@/lib/content";
+import { CONDITION_GUIDES } from "@/lib/condition-guides";
 import { allConditions, conditionCoin, conditionPhoto } from "@/lib/conditions";
 import { reasonForSlug } from "@/lib/booking-context";
 import {
@@ -61,6 +69,14 @@ export default async function ConditionPage({
   // the doctor's sign-off exists in front matter — the page still ships either way.
   const reviewed = isPublished(doc);
   const draft = !reviewed && !IS_PROD;
+  const posts = publishedPostMeta();
+  const guideSlugs = [
+    ...(doc.relatedPost ? [doc.relatedPost] : []),
+    ...(CONDITION_GUIDES[slug] ?? []),
+  ].filter((s, i, all) => all.indexOf(s) === i);
+  const guides = guideSlugs
+    .map((s) => posts.find((p) => p.slug === s))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
   return (
     <main id="main">
@@ -102,13 +118,17 @@ export default async function ConditionPage({
             <FaqBlock faqs={doc.faqs} />
             {reviewed ? <ReviewerBox lastReviewed={doc.reviewedOn} /> : null}
             <RelatedConditions slugs={doc.related} />
-            {doc.relatedPost ? (
-              <p className="prose" style={{ marginTop: 28 }}>
-                From the Health Library:{" "}
-                <Link href={`/health-library/${doc.relatedPost}/`}>
-                  {doc.relatedPost.replace(/-/g, " ")}
-                </Link>
-              </p>
+            {guides.length > 0 ? (
+              <section className="prose" style={{ marginTop: 28 }} aria-labelledby="rel-guides-h">
+                <h2 id="rel-guides-h">Guides from the Health Library</h2>
+                <ul>
+                  {guides.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={`/health-library/${g.slug}/`}>{g.heading}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
             ) : null}
           </div>
           <aside className="pg-aside">

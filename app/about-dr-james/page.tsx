@@ -293,7 +293,7 @@ export default function AboutPage() {
                   {i > 0 && (
                     <i className="ab-dia" aria-hidden="true" />
                   )}
-                  {g.label}
+                  <Link href={`${site.conditionsUrl}#g-${g.id}`}>{g.label}</Link>
                 </span>
               ))}
             </p>

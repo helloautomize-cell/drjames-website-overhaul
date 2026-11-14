@@ -10190,3 +10190,13 @@ main > .sec:not(.x-night) {
   content-visibility: auto;
   contain-intrinsic-block-size: auto 700px;
 }
+
+.ab-groups a {
+  color: inherit;
+  text-decoration: none;
+}
+.ab-groups a:hover,
+.ab-groups a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

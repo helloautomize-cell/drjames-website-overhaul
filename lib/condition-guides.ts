@@ -1,0 +1,100 @@
+/**
+ * Health Library guides shown on each condition page, most relevant first.
+ * Slugs that are not published are skipped at render time.
+ */
+export const CONDITION_GUIDES: Record<string, string[]> = {
+  allergies: ["asthma-symptoms-triggers-relief", "still-short-of-breath-with-inhaler"],
+  anaemia: ["normal-thyroid-test-still-feel-unwell"],
+  "asthma-and-breathing": [
+    "asthma-symptoms-triggers-relief",
+    "still-short-of-breath-with-inhaler",
+    "asthma-vs-copd-difference-symptoms",
+    "how-to-choose-asthma-breathing-specialist-muscat",
+    "when-to-see-doctor-for-shortness-of-breath",
+  ],
+  "care-for-older-adults": [
+    "ibuprofen-naproxen-acetaminophen-kidney-safety",
+    "why-is-my-blood-pressure-different-at-home-than-doctor",
+    "is-melatonin-safe-to-take-every-night",
+  ],
+  "chest-infections-and-pneumonia": [
+    "when-to-see-doctor-for-shortness-of-breath",
+    "asthma-vs-copd-difference-symptoms",
+  ],
+  "diabetes-and-prediabetes": [
+    "diabetes-and-prediabetes-early-warning-signs-you-shouldnt-ignore",
+    "can-prediabetes-be-reversed-step-by-step-guide",
+    "feel-fine-with-prediabetes-myths-warning-signs",
+    "what-causes-blood-sugar-rise-without-eating",
+    "cgm-vs-a1c-prediabetes-early-detection",
+    "internist-or-endocrinologist-choosing-diabetes-specialist",
+  ],
+  "digestive-problems": [
+    "common-digestive-problems",
+    "gastritis-vs-acid-reflux-symptoms",
+    "gastritis-symptoms-what-does-gastritis-pain-feel-like",
+    "how-is-gastritis-treated",
+    "abdominal-pain-causes-gastritis-treatment",
+    "when-is-abdominal-pain-serious-warning-signs",
+  ],
+  "fatty-liver": [
+    "fatty-liver-disease-causes-symptoms-and-how-to-reverse-it",
+    "elevated-liver-enzymes-alt-ast-meaning",
+    "nafld-masld-mash-fatty-liver-disease-names",
+    "primary-care-doctor-or-liver-specialist-fatty-liver",
+    "new-medication-options-advanced-fatty-liver-disease",
+  ],
+  "heart-risk-assessment": [
+    "heart-disease-warning-signs",
+    "understanding-high-blood-pressure-causes-risks-and-management",
+    "why-high-blood-pressure-has-no-symptoms-silent-killer",
+    "how-does-obesity-affect-your-health",
+  ],
+  "high-blood-pressure": [
+    "understanding-high-blood-pressure-causes-risks-and-management",
+    "how-to-lower-blood-pressure-naturally-step-by-step",
+    "why-is-my-blood-pressure-different-at-home-than-doctor",
+    "smartwatch-vs-cuff-blood-pressure-accuracy",
+    "why-high-blood-pressure-has-no-symptoms-silent-killer",
+    "primary-care-doctor-or-cardiologist-blood-pressure",
+  ],
+  "high-cholesterol": ["heart-disease-warning-signs", "how-does-obesity-affect-your-health"],
+  "joint-pain-and-arthritis": ["ibuprofen-naproxen-acetaminophen-kidney-safety"],
+  "kidney-problems": [
+    "kidney-health-101-warning-signs-you-shouldnt-overlook",
+    "early-signs-of-kidney-disease-foamy-urine-fatigue",
+    "primary-care-doctor-or-nephrologist-kidney-health",
+    "nephrologist-referral-what-it-means-for-your-kidneys",
+    "ibuprofen-naproxen-acetaminophen-kidney-safety",
+    "do-kidney-cleanses-work",
+  ],
+  "preventive-check-ups": [
+    "feel-fine-with-prediabetes-myths-warning-signs",
+    "why-high-blood-pressure-has-no-symptoms-silent-killer",
+    "heart-disease-warning-signs",
+    "elevated-liver-enzymes-alt-ast-meaning",
+  ],
+  "sleep-apnea": [
+    "think-you-have-sleep-apnea-evaluation-guide",
+    "sleep-apnea-vs-insomnia-symptoms",
+    "common-sleep-disorders-symptoms-health-effects",
+    "primary-care-doctor-or-sleep-specialist-sleep-problem",
+    "new-medication-options-for-sleep-apnea",
+    "is-melatonin-safe-to-take-every-night",
+  ],
+  "thyroid-disorders": [
+    "hypothyroidism-vs-hyperthyroidism-symptoms",
+    "normal-thyroid-test-still-feel-unwell",
+    "anxiety-or-thyroid-when-to-test",
+    "primary-care-or-endocrinologist-thyroid",
+    "ashwagandha-thyroid-medication-safety",
+  ],
+  "weight-management": [
+    "obesity-weight-management",
+    "when-to-see-doctor-about-your-weight",
+    "why-is-it-hard-to-lose-weight-medical-lifestyle-factors",
+    "lifestyle-changes-vs-weight-loss-medication-obesity",
+    "are-weight-loss-injections-safe",
+    "how-much-weight-lose-glp-1-medicines",
+  ],
+};
