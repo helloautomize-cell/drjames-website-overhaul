@@ -14,14 +14,14 @@ Condition pages, articles and guides are drafted by the site's content team usin
 
 ## Images
 
-All photographs and illustrations on this site are reviewed and approved by Dr. James before they are published. No patient is identified in any image.
+All images on this site are reviewed and approved by Dr. James before they are published. No patient is identified in any image.
 
 ## Review standards
 
 Before a medical page is published, Dr. James checks that it is:
 
 - Factually accurate and consistent with current practice.
-- Educational and general, with no treatment protocols or drug names.
+- Educational and general, with no personal treatment advice and no drug brand names.
 - Free of promises, claims of superiority, or anything that could mislead.
 - Compliant with Omani health advertising expectations.
 
