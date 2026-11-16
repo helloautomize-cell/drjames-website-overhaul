@@ -1,6 +1,6 @@
 ---
 kind: post
-title: "Elevated Liver Enzymes on a Routine Blood Test"
+title: "High ALT and AST: What Elevated Liver Enzymes Mean"
 description: "An elevated ALT or AST result does not automatically mean serious liver disease. What these liver enzymes actually measure, and what to check next."
 heading: "Elevated Liver Enzymes on a Routine Blood Test: What ALT and AST Actually Mean"
 standfirst: "An elevated ALT or AST result does not automatically mean you have serious liver disease. Learn what these liver enzymes mean, why they can rise, and when abnormal results need further evaluation."

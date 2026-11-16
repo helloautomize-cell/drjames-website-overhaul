@@ -1,7 +1,7 @@
 ---
 kind: post
-title: "Why Am I Still Short of Breath Even With an Inhaler?"
-description: "Still feeling short of breath despite using an inhaler can be frustrating. The problem may involve asthma control, inhaler technique, another lung."
+title: "Shortness of Breath Not Relieved by an Inhaler: Why?"
+description: "Still short of breath after your inhaler? Common reasons are poorly controlled asthma, inhaler technique, the wrong inhaler type, or another condition."
 heading: "Why Am I Still Short of Breath Even With an Inhaler? Common Reasons and When to Get Help"
 standfirst: "Still feeling short of breath despite using an inhaler can be frustrating. The problem may involve asthma control, inhaler technique, another lung condition, or a non-respiratory cause."
 topic: lungs-sleep-infections

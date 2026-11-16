@@ -1,7 +1,7 @@
 ---
 kind: post
-title: "GP, Internist or Liver Specialist for Fatty Liver?"
-description: "A fatty liver result does not always mean you need a liver specialist. What an internist can manage first, and the findings that warrant a referral."
+title: "Which Doctor Treats Fatty Liver (MASLD)? GP or Specialist"
+description: "Most people with fatty liver can start with a GP or internist. What they manage first, and the findings that mean you need a liver specialist."
 heading: "GP, Internist or Liver Specialist? Who Should Manage Your Fatty Liver Diagnosis"
 standfirst: "A fatty liver diagnosis does not always mean you need to see a liver specialist immediately."
 topic: kidney-liver-gut

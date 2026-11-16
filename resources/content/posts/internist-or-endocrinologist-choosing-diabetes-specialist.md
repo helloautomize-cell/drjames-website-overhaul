@@ -1,6 +1,6 @@
 ---
 kind: post
-title: "Internist or Endocrinologist? Choosing a Diabetes Specialist"
+title: "Internist vs Endocrinologist: Who Treats Diabetes?"
 description: "Unsure whether to see an internist or an endocrinologist for diabetes? Learn who manages what, when a referral makes sense, and how to prepare."
 heading: "Internist or Endocrinologist? Choosing a Diabetes Specialist"
 standfirst: "Unsure whether to see an internist or an endocrinologist for diabetes? Learn who manages what, when a referral makes sense, and how to prepare for your visit."

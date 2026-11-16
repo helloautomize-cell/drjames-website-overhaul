@@ -1,6 +1,6 @@
 ---
 kind: post
-title: "Ashwagandha and Thyroid Medication: Is It Safe?"
+title: "Ashwagandha With Thyroid Medication (Levothyroxine): Safe?"
 description: "Ashwagandha may raise thyroid hormone levels and can interact with levothyroxine. What the evidence says, and what to do before you combine them."
 heading: "Ashwagandha and Thyroid Medication: Is It Safe?"
 standfirst: "Ashwagandha may raise thyroid hormone levels and interact with thyroid medicine. Learn the evidence, possible risks and why to speak with your doctor before taking it."

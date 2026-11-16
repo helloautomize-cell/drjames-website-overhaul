@@ -1,7 +1,7 @@
 ---
 kind: post
-title: "When to See a Doctor for Shortness of Breath"
-description: "Shortness of breath after exertion can be normal, but unexplained or persistent breathlessness needs checking. The patterns that matter, and when to book."
+title: "When Should You See a Doctor for Breathing Problems?"
+description: "See a doctor if breathlessness is new, worsening, wakes you at night or comes with wheeze or chest tightness. Sudden severe breathlessness is an emergency."
 heading: "When Should You See a Doctor for Shortness of Breath or Breathing Difficulty?"
 standfirst: "Shortness of breath can happen after exercise, but unexplained or persistent breathing difficulty may signal an underlying health problem. Learn the common causes, warning signs, and when breathing problems require medical attention."
 topic: lungs-sleep-infections
