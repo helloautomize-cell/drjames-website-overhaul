@@ -91,8 +91,8 @@ export function Hero() {
                 alt="Dr. James Kumar Pallivathukkal, Specialist Internist, in a white coat with arms crossed"
                 preload
                 fetchPriority="high"
-                quality={90}
-                sizes="(max-width: 600px) 58vw, 330px"
+                quality={80}
+                sizes="(max-width: 600px) 55vw, 330px"
                 placeholder="empty"
                 className="core-img"
               />

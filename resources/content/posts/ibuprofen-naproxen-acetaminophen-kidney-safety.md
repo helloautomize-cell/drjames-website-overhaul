@@ -1,7 +1,7 @@
 ---
 kind: post
-title: "Ibuprofen, Naproxen, or Acetaminophen: Kidney Safety"
-description: "Not all painkillers affect the kidneys in the same way. Learn how ibuprofen, naproxen, and acetaminophen differ, who should be cautious with these."
+title: "Is Naproxen or Ibuprofen Bad for Your Kidneys?"
+description: "Ibuprofen and naproxen can reduce blood flow to the kidneys. How they differ from paracetamol (acetaminophen), and who should be cautious."
 heading: "Ibuprofen, Naproxen, or Acetaminophen: Which Painkillers Are Actually Safe for Your Kidneys?"
 standfirst: "Not all painkillers affect the kidneys in the same way. Learn how ibuprofen, naproxen, and acetaminophen differ, who should be cautious with these medicines, and how to reduce the risk of kidney problems."
 topic: kidney-liver-gut

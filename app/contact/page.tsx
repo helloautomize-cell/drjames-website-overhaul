@@ -77,6 +77,24 @@ export default async function ContactPage({
               </p>
               <BookingForm defaultReason={reason} sourcePage={sourcePage} />
             </section>
+            <section className="page-sec">
+              <h2>What happens after you send the form</h2>
+              <ol className="prose">
+                <li>The clinic reads your request and confirms a time by WhatsApp or phone.</li>
+                <li>
+                  Consultations are at {site.address.hospital}, {site.hoursShort}. Appointments
+                  only.
+                </li>
+                <li>
+                  Bring your recent reports and a list of your medicines.{" "}
+                  <a href="/your-visit/">See how to prepare for your visit</a>.
+                </li>
+              </ol>
+              <p className="sec-sub">
+                For an emergency, call 9999 or go to the nearest emergency department. Do not
+                wait for a reply to the form.
+              </p>
+            </section>
           </div>
           <aside className="pg-aside">
             <div className="info-cards" style={{ gridTemplateColumns: "1fr", marginTop: 0 }}>

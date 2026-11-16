@@ -1,7 +1,7 @@
 ---
 kind: post
-title: "Gastritis vs Acid Reflux: How the Symptoms Differ"
-description: "Gastritis and acid reflux both cause upper digestive discomfort but affect different parts of the gut. How to tell burning from pain, and what helps each."
+title: "Gastritis vs Acidity (Acid Reflux): What Is the Difference?"
+description: "Gastritis causes upper abdominal pain, nausea and bloating. Acid reflux (acidity) causes heartburn and a sour taste. How to tell them apart."
 heading: "Gastritis vs Acid Reflux: What Is the Difference Between the Symptoms?"
 standfirst: "Gastritis and acid reflux can both cause upper digestive discomfort, but they affect the body differently."
 topic: kidney-liver-gut
