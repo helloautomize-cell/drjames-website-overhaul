@@ -139,7 +139,7 @@ export function Hero() {
             </span>
             <div>
               <b>UK-trained in diabetes</b>
-              <span>PG Dip, Cardiff University · MSc</span>
+              <span>PG Dip and MSc, Cardiff University</span>
             </div>
           </div>
         </div>
@@ -160,7 +160,7 @@ export function Hero() {
           </div>
           <div>
             <b>UK</b>
-            <span>Diabetes training: PG Diploma, Cardiff University, and MSc</span>
+            <span>Diabetes training: PG Diploma and MSc, Cardiff University</span>
           </div>
           <div>
             <b>Clear</b>

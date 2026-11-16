@@ -7,10 +7,10 @@ standfirst: "A normal thyroid test does not mean your symptoms are imagined. Lea
 topic: diabetes-metabolism
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-06"
+reviewedOn: "2026-11-16"
 date: "2026-10-06"
-updated: null
-lastReviewed: "2026-10-06"
+updated: "2026-11-16"
+lastReviewed: "2026-11-16"
 featured: false
 image: "/images/library/normal-thyroid-test-still-feel-unwell.webp"
 imageAlt: "Doctor pointing at a thyroid chart during a patient consultation"
@@ -36,6 +36,8 @@ faqs:
     a: "Yes. Vitamin D deficiency can cause tiredness, aches and low mood, which overlap with thyroid symptoms. A simple blood test can check it."
   - q: "Can I adjust my thyroid medicine if I still feel unwell?"
     a: "No. Always speak with your doctor before changing your dose. Too much or too little thyroid hormone can cause problems."
+  - q: "Why am I tired all the time when my blood tests are normal?"
+    a: "Routine blood tests do not rule out every cause of tiredness. Poor or interrupted sleep, sleep apnoea, low mood or anxiety, side effects of medicines, and some vitamin or hormone problems may need a more specific check. Tiredness that lasts for weeks deserves a proper review of your history and symptoms."
 sources:
   - name: "NHS: Underactive thyroid (hypothyroidism)"
     url: "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/"

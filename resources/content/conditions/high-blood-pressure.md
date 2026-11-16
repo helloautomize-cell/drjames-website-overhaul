@@ -1,11 +1,11 @@
 ---
 kind: condition
 title: "High blood pressure care in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-16"
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-23"
-lastReviewed: "2026-10-23"
+reviewedOn: "2026-11-16"
+lastReviewed: "2026-11-16"
 description: "High blood pressure checks and treatment with Dr. James in Muscat. True readings, your real heart risk, and a practical plan to reach target."
 heading: "High blood pressure"
 intro: "High blood pressure rarely causes symptoms, but over years it strains the heart, brain and kidneys. Dr. James first confirms your real readings, then treats the cause and the number together."
@@ -22,6 +22,12 @@ faqs:
     a: "Normal readings on treatment mean the medicine is working, not that the problem is gone. Stopping usually lets the pressure rise again. If your readings stay low for a long time, the dose can sometimes be reduced under review."
   - q: "What raises blood pressure besides salt?"
     a: "Extra weight, poor sleep, sleep apnea, alcohol, some painkillers, decongestants, liquorice, kidney problems and stress can all push it up. Part of the visit is hunting for these, because fixing a cause can lower pressure without extra medicine."
+  - q: "My blood pressure is 150/95. Is that dangerous?"
+    a: "A reading of 150/95 mmHg is above the normal range, but one reading does not make a diagnosis. Rest for five minutes and repeat it, then record readings at home over several days and bring them to a doctor. If a reading is above 180/120 (American Heart Association), or you have chest pain, breathlessness, weakness or trouble speaking, go to the nearest emergency department."
+  - q: "Do I need tablets if my blood pressure is 150/95?"
+    a: "Not always straight away. The decision depends on repeated readings, your age, and whether you have diabetes, kidney disease or a higher heart risk. Some people start with changes to salt, weight, activity and sleep. Others are advised to start medicine early. Do not start or stop tablets on your own."
+  - q: "Which doctor should I see for high blood pressure?"
+    a: "An internal medicine specialist can diagnose and treat most high blood pressure, and checks the kidneys, sugar and cholesterol at the same time. A cardiologist is usually involved if there is heart disease, or if blood pressure stays high despite several medicines."
 related: [heart-risk-assessment, diabetes-and-prediabetes, kidney-problems, sleep-apnea, weight-management]
 ---
 

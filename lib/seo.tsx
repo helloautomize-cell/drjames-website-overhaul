@@ -145,7 +145,7 @@ export const physicianNode = {
     {
       "@type": "EducationalOccupationalCredential",
       credentialCategory: "degree",
-      name: "MSc Diabetes, 2014",
+      name: "MSc Diabetes, Cardiff University, 2014",
     },
     {
       "@type": "EducationalOccupationalCredential",
