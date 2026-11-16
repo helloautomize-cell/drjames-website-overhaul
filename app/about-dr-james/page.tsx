@@ -170,12 +170,10 @@ export default function AboutPage() {
                     <b>{r.subject}</b>
                     <span className="ab-inst-m">
                       {r.inst}
-                      {"confirm" in r && r.confirm ? <Confirm>{r.confirm}</Confirm> : null}
                     </span>
                   </span>
                   <span className="ab-inst">
                     {r.inst}
-                    {"confirm" in r && r.confirm ? <Confirm>{r.confirm}</Confirm> : null}
                   </span>
                 </li>
               ))}
