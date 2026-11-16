@@ -1,6 +1,6 @@
 ---
 kind: post
-title: "GP, Internist or Sleep Specialist for Sleep Problems?"
+title: "Which Doctor to See for Insomnia or Sleep Problems?"
 description: "Snoring, insomnia and daytime fatigue have many causes. When your family doctor or internist is enough, and when a sleep specialist is worth it."
 heading: "GP, Internist or Sleep Specialist? Who Should Manage Your Sleep Problem"
 standfirst: "Persistent snoring, insomnia, daytime fatigue, or repeated nighttime awakenings can have many causes. Learn when a GP or internist can manage a sleep problem and when seeing a sleep specialist may provide a more detailed evaluation."

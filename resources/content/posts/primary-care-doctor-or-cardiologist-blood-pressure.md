@@ -1,7 +1,7 @@
 ---
 kind: post
-title: "GP, Internist or Cardiologist for Blood Pressure?"
-description: "Most people with high blood pressure are managed by a GP or internist. Learn when a cardiologist is needed and which symptoms need urgent care."
+title: "Which Doctor to Consult for High Blood Pressure?"
+description: "Most high blood pressure is managed by a GP or internist. When a cardiologist is needed, and which symptoms need urgent care."
 heading: "GP, Internist or Cardiologist for Blood Pressure?"
 standfirst: "Most people with high blood pressure are managed by a GP or internist. Learn when a cardiologist is needed, and which symptoms need urgent care instead of a routine referral."
 topic: heart-blood-pressure

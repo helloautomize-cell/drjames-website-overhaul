@@ -1,7 +1,7 @@
 ---
 kind: post
-title: "When Should You See a Doctor About Your Weight?"
-description: "Weight concerns are not always solved by dieting and exercise alone. Learn when persistent weight gain, difficulty losing weight, or weight-related health."
+title: "Will My Doctor Take My Weight Seriously? When to Go"
+description: "See a doctor about your weight if you keep gaining, cannot lose despite effort, or have high sugar, blood pressure, sleep apnea or joint pain."
 heading: "When Should You See a Doctor About Your Weight? Signs You May Benefit From Medical Weight Management"
 standfirst: "Weight concerns are not always solved by dieting and exercise alone."
 topic: diabetes-metabolism
