@@ -75,7 +75,7 @@ const conditionFrontmatter = baseFrontmatter
     intro: z.string().min(40).max(400),
     badge: z.string(),
     emergency: z.boolean().default(false),
-    faqs: z.array(faq).min(4).max(6),
+    faqs: z.array(faq).min(4).max(8),
     related: z.array(z.string()).min(1).max(6),
     relatedPost: z.string().nullable().default(null),
   })

@@ -183,9 +183,7 @@ export function MeetDrJames() {
                   </div>
                   <div className="dg">
                     <b>MSc</b>
-                    <span>
-                      Diabetes, 2014 <Confirm>[CONFIRM]</Confirm>
-                    </span>
+                    <span>Diabetes · Cardiff University, 2014</span>
                   </div>
                   <div className="dg l">
                     <b>DBA</b>

@@ -1,11 +1,11 @@
 ---
 kind: condition
 title: "Care for older adults in Muscat"
-updated: "2026-11-14"
+updated: "2026-11-16"
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-11-14"
-lastReviewed: "2026-11-14"
+reviewedOn: "2026-11-16"
+lastReviewed: "2026-11-16"
 description: "Physician-led care for older adults in Muscat. Several conditions handled as one plan, with medicines reviewed together and family kept informed."
 heading: "Care for older adults"
 intro: "Older patients rarely have one problem; they have several, plus a list of medicines that interact. Dr. James looks after the whole picture at once, so visits, tests and medicines stay coordinated instead of scattered."
@@ -22,6 +22,8 @@ faqs:
     a: "It depends on how many conditions and medicines are involved. Stable patients commonly review every three to six months; after any medicine change, sooner. Blood tests for kidney function and electrolytes matter more with age."
   - q: "Can family join the consultation?"
     a: "Yes, and we encourage it when the patient agrees. An adult child who knows the medicines and notices small changes is valuable. Reports and plans can be explained to the family member the patient chooses."
+  - q: "Which doctor is right for an older parent with several conditions?"
+    a: "An internal medicine specialist is usually the right starting point for an older adult with several conditions. One doctor reviews every medicine and condition together, and involves other specialists only where needed. Bring all current medicines, recent reports and a family member to the first visit."
 related: [diabetes-and-prediabetes, high-blood-pressure, joint-pain-and-arthritis, kidney-problems, anaemia]
 ---
 
