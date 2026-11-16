@@ -1,11 +1,11 @@
 ---
 kind: condition
 title: "Diabetes and prediabetes care in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-16"
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-23"
-lastReviewed: "2026-10-23"
+reviewedOn: "2026-11-16"
+lastReviewed: "2026-11-16"
 description: "Type 2 diabetes and prediabetes care with Dr. James in Muscat. Checks that protect heart, kidneys and eyes, plus a plan you can actually follow."
 heading: "Diabetes and prediabetes"
 intro: "Diabetes is a long-term partnership, not a one-off prescription. Dr. James looks at your sugar reports alongside your blood pressure, weight and kidneys, then agrees a plan you can keep."
@@ -22,6 +22,12 @@ faqs:
     a: "No. Portion size, timing and balance matter more than banning foods. You will get practical guidance on meals that fit your routine and your culture, not a diet sheet you cannot follow."
   - q: "I feel fine. Do I still need check-ups?"
     a: "Yes. Diabetes can damage the eyes, kidneys and nerves quietly for years before you feel anything. Regular checks find these changes early, when they are much easier to slow down."
+  - q: "My HbA1c is 6.5%. Does that mean I have diabetes?"
+    a: "An HbA1c of 6.5% or higher is in the diabetes range, and 5.7% to 6.4% is the prediabetes range (American Diabetes Association, Standards of Care in Diabetes). One result is usually confirmed with a second test before a diagnosis is made, unless you also have clear symptoms. Bring the report to your appointment."
+  - q: "My blood sugar report is high but I feel fine. Should I see a doctor?"
+    a: "Yes. High blood sugar often causes no symptoms for years, while it can still affect the eyes, kidneys, nerves and heart. A consultation confirms the result, checks for early changes and agrees a plan. Finding it early usually means simpler treatment."
+  - q: "Should I see an endocrinologist or an internal medicine doctor for a high HbA1c?"
+    a: "Most adults with type 2 diabetes can be looked after by an internal medicine specialist, who also manages blood pressure, cholesterol, kidneys and weight in the same visit. An endocrinologist is usually involved for type 1 diabetes, insulin pumps, pregnancy, or diabetes that stays hard to control."
 related: [high-cholesterol, weight-management, high-blood-pressure, kidney-problems, fatty-liver]
 ---
 

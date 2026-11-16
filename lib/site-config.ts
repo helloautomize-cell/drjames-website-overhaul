@@ -120,8 +120,7 @@ export const site = {
     {
       abbr: "MSc",
       subject: "Diabetes",
-      inst: "2014",
-      confirm: "[CONFIRM: Cardiff or University of South Wales]",
+      inst: "Cardiff University, 2014",
     },
     {
       abbr: "DBA",

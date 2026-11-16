@@ -1,11 +1,11 @@
 ---
 kind: condition
 title: "Fatty liver disease in Muscat"
-updated: "2026-11-14"
+updated: "2026-11-16"
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-11-14"
-lastReviewed: "2026-11-14"
+reviewedOn: "2026-11-16"
+lastReviewed: "2026-11-16"
 description: "Fatty liver explained and managed by Dr. James in Muscat. Often found on a scan or blood test, and usually reversible with the right plan in place."
 heading: "Fatty liver"
 intro: "Fatty liver means fat has built up inside the liver, usually quietly, found on an ultrasound or through raised liver enzymes on a blood test. It is common, closely tied to weight, sugar and cholesterol, and usually improves when those are treated."
@@ -22,6 +22,12 @@ faqs:
     a: "They are enzymes that leak from liver cells into the blood when the liver is irritated. Mild rises are common with fatty liver, but alcohol, viral hepatitis and some medicines cause them too, so the cause is checked before blaming fat."
   - q: "Do I need medicines for fatty liver?"
     a: "There is no tablet that removes liver fat directly. Treatment targets the drivers: weight, sugar, cholesterol and pressure. Dr. James decides the right tests and treatment for you after examining you, including checking for other liver causes first."
+  - q: "My ultrasound says grade 2 fatty liver. Is it serious?"
+    a: "Grade 2 means a moderate amount of fat is seen in the liver on ultrasound. The grade does not show whether the liver is inflamed or scarred. Blood tests and, where needed, a liver stiffness scan answer that question. Most people improve with weight loss and good control of sugar and cholesterol."
+  - q: "Can I have fatty liver if my liver blood tests are normal?"
+    a: "Yes. Liver enzymes such as ALT and AST (also called SGPT and SGOT) can be normal even when an ultrasound shows fat in the liver. This is why the assessment also looks at weight, blood sugar, cholesterol and, in some people, a scan for liver stiffness."
+  - q: "Which doctor should I see for fatty liver?"
+    a: "An internal medicine specialist is a suitable first doctor, because fatty liver is usually linked to weight, blood sugar and cholesterol, which are treated together. A liver specialist (hepatologist or gastroenterologist) is involved when tests suggest scarring or another liver disease."
 related: [diabetes-and-prediabetes, weight-management, high-cholesterol, digestive-problems, kidney-problems]
 ---
 
