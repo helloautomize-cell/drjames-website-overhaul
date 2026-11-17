@@ -5,7 +5,8 @@ const siteIndexable = process.env.SITE_INDEXABLE === "true";
 /**
  * Content-Security-Policy. Third parties are only: GA4, Turnstile
  * (only when keys are configured), Google Maps (click-to-load frame),
- * Vercel Speed Insights (first-party /_vercel endpoints).
+ * Vercel Speed Insights (first-party /_vercel endpoints), WhatsApp
+ * (form-action only — the no-JS booking path redirects to wa.me).
  */
 const csp = [
   "default-src 'self'",
@@ -18,7 +19,7 @@ const csp = [
   "frame-src https://www.google.com https://maps.google.com https://challenges.cloudflare.com",
   "object-src 'none'",
   "base-uri 'self'",
-  "form-action 'self'",
+  "form-action 'self' https://wa.me https://api.whatsapp.com",
   "frame-ancestors 'none'",
 ].join("; ");
 

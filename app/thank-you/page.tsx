@@ -3,7 +3,6 @@ import Image from "next/image";
 import { site } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/shell/Breadcrumbs";
 import { Icon } from "@/lib/icons";
-import { ThankYouTrack } from "@/components/analytics/ThankYouTrack";
 
 export const metadata: Metadata = {
   title: "Thank you",
@@ -11,11 +10,10 @@ export const metadata: Metadata = {
   alternates: { canonical: `${process.env.SITE_URL ?? "https://drjamesp.com"}/thank-you/` },
 };
 
-/** Confirmation shown after the booking form posts (wired in Phase 5). */
+/** Standalone thank-you page; other links may point here. */
 export default function ThankYou() {
   return (
     <main id="main" className="container">
-      <ThankYouTrack />
       <div className="empty-page">
         <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Thank you" }]} />
         <div className="thx-card">

@@ -12,7 +12,7 @@ This website is operated by [CONFIRM: Dr James personally or a company] ("we", "
 
 We collect the smallest amount of information needed to respond to you:
 
-- **Appointment request form:** your name, mobile number, age, the reason for your visit chosen from a short list, your preferred date and time of day, and whether the patient is under 18 (with guardian details where needed).
+- **Appointment request form:** your name, mobile number, age, the reason for your visit chosen from a short list, your preferred date and time of day, and whether the patient is under 18 (with guardian details where needed). When you press Send on WhatsApp, these details are sent from your own WhatsApp account to the practice's WhatsApp number. The website itself does not store or email them.
 - **Contact details you send us** by WhatsApp, phone or email when you get in touch.
 - **Analytics data:** The site uses Google Analytics to count visits and see which pages are read. It collects limited technical and usage information. It is not used for advertising. Appointment-form fields are not included in our custom analytics events.
 
@@ -36,7 +36,7 @@ Appointment requests and enquiry correspondence are kept for 12 months by defaul
 
 ## Where it is processed
 
-The website is hosted on Vercel. Form submissions are delivered by email through our email provider to the practice inbox. Analytics are processed by Google Analytics. These providers may process data outside Oman; we use them under appropriate safeguards for that purpose only.
+The website is hosted on Vercel. Appointment requests are sent by you through WhatsApp (operated by WhatsApp LLC, part of Meta) to the practice's WhatsApp number. Analytics are processed by Google Analytics. These providers may process data outside Oman; we use them under appropriate safeguards for that purpose only.
 
 ## Your rights
 

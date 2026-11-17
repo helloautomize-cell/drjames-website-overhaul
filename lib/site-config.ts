@@ -180,7 +180,7 @@ export const site = {
     "https://www.google.com/maps/place/Dr+James+Pallivathukkal/@23.5865399,58.4108339,17z",
   phoneDisplay: "+968 9751 0975",
   phoneTel: "tel:+96897510975",
-  whatsapp: "https://wa.me/918766039643",
+  whatsapp: "https://wa.me/96897510975",
   emailDisplay: "omanjamesp [at] gmail.com",
   email: "omanjamesp@gmail.com",
   /** Public social profiles confirmed by the agency, 27 Oct 2026. Display order

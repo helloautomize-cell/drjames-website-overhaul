@@ -72,7 +72,8 @@ export default async function ContactPage({
             <section className="page-sec" style={{ paddingTop: 0, borderTop: 0 }}>
               <h2>Request an appointment</h2>
               <p className="sec-sub">
-                Tell us the basics and we will confirm your slot by WhatsApp or phone. No
+                Tell us the basics and WhatsApp will open with your request written for
+                you. Press Send and we will confirm your slot by WhatsApp or phone. No
                 account needed. Please don&rsquo;t include medical details in the form.
               </p>
               <BookingForm defaultReason={reason} sourcePage={sourcePage} />
@@ -80,7 +81,10 @@ export default async function ContactPage({
             <section className="page-sec">
               <h2>What happens after you send the form</h2>
               <ol className="prose">
-                <li>The clinic reads your request and confirms a time by WhatsApp or phone.</li>
+                <li>
+                  Dr. James&apos;s team reads your WhatsApp message and confirms a time by
+                  WhatsApp or phone.
+                </li>
                 <li>
                   Consultations are at {site.address.hospital}, {site.hoursShort}. Appointments
                   only.
