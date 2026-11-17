@@ -48,6 +48,7 @@ tmp-lh.json
 
 # local scratch / working files
 /tmp/
+/audit/
 /screenshots
 /screenshots/peek-*.png
 nul
