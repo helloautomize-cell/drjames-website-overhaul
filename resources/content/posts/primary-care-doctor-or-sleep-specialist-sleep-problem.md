@@ -7,10 +7,10 @@ standfirst: "Persistent snoring, insomnia, daytime fatigue, or repeated nighttim
 topic: lungs-sleep-infections
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-16"
+reviewedOn: "2026-11-17"
 date: "2026-10-16"
-updated: null
-lastReviewed: "2026-10-16"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/primary-care-doctor-or-sleep-specialist-sleep-problem.webp"
 imageAlt: "Person struggling with daytime fatigue after a poor night of sleep"
@@ -59,6 +59,15 @@ Poor sleep is common, but persistent sleep problems should not always be dismiss
 If you regularly have trouble falling asleep, wake repeatedly during the night, snore loudly, wake up gasping, or feel excessively tired during the day, you may wonder whether you should see your GP or a sleep specialist.
 
 For many people, a GP or internist is the right place to begin. A sleep specialist becomes particularly useful when symptoms suggest a specific sleep disorder or when the problem requires specialised testing.
+
+## Quick Guide: Who Should You See?
+
+| Your situation | Who usually looks after it |
+| --- | --- |
+| Trouble falling or staying asleep | GP or internist first |
+| Loud snoring, gasping, breathing pauses, morning headaches or daytime sleepiness | Assessment for sleep apnea; sleep specialist and sleep study if suspected |
+| Insomnia that persists or does not improve with first treatment | Sleep specialist |
+| Feeling sleepy while driving | Do not drive when too tired; get medical advice promptly |
 
 ## What Can a GP Do?
 

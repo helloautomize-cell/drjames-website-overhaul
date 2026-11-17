@@ -7,10 +7,10 @@ standfirst: "There is a common assumption about diabetes: if something is wrong 
 topic: diabetes-metabolism
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-01"
+reviewedOn: "2026-11-17"
 date: "2026-10-01"
-updated: null
-lastReviewed: "2026-10-01"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/diabetes-and-prediabetes-early-warning-signs-you-shouldnt-ignore.webp"
 imageAlt: "Doctor explaining prediabetes warning signs to a patient in clinic"
@@ -47,6 +47,8 @@ sources:
     url: "https://diabetes.org/about-diabetes/prediabetes"
   - name: "WHO: Diabetes fact sheet"
     url: "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+  - name: "American Diabetes Association: Standards of Care in Diabetes 2026, Diagnosis and Classification"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/"
 related: [diabetes-and-prediabetes, weight-management, high-blood-pressure, preventive-check-ups]
 localSection: true
 cluster: 1

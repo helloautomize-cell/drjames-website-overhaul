@@ -1,11 +1,11 @@
 ---
 kind: condition
 title: "High blood pressure care in Muscat"
-updated: "2026-11-16"
+updated: "2026-11-17"
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-11-16"
-lastReviewed: "2026-11-16"
+reviewedOn: "2026-11-17"
+lastReviewed: "2026-11-17"
 description: "High blood pressure checks and treatment with Dr. James in Muscat. True readings, your real heart risk, and a practical plan to reach target."
 heading: "High blood pressure"
 intro: "High blood pressure rarely causes symptoms, but over years it strains the heart, brain and kidneys. Dr. James first confirms your real readings, then treats the cause and the number together."
@@ -30,6 +30,8 @@ faqs:
     a: "An internal medicine specialist can diagnose and treat most high blood pressure, and checks the kidneys, sugar and cholesterol at the same time. A cardiologist is usually involved if there is heart disease, or if blood pressure stays high despite several medicines."
 related: [heart-risk-assessment, diabetes-and-prediabetes, kidney-problems, sleep-apnea, weight-management]
 ---
+
+In Oman, the Ministry of Health's 2025 National Survey of Non-Communicable Diseases found that one in three adults has high blood pressure.
 
 ## Who should see an internist about this
 

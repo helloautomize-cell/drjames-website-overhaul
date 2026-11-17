@@ -14,6 +14,8 @@ export interface ConditionGroup {
   id: string;
   label: string;
   intro: string;
+  /** Optional longer introduction shown on the topic guides page. */
+  about?: string;
   /** Badge that stands for the whole group in menus and previews. */
   icon: IconName;
   blobVariant: 0 | 1 | 2 | 3 | 4;
@@ -70,6 +72,8 @@ export const conditionGroups: ConditionGroup[] = [
     id: "heart-blood-pressure",
     label: "Heart and blood pressure",
     intro: "For high blood pressure and for people who want to know their heart risk.",
+    about:
+      "High blood pressure usually causes no symptoms, so many people only find out at a routine check. These guides explain how to read your blood pressure numbers, why home and clinic readings can differ, how accurate smartwatches are, what you can do to lower blood pressure, which warning signs of heart disease need attention, and when a GP, an internist or a cardiologist should look after you. Dr. James looks at blood pressure together with blood sugar, cholesterol and kidney function, because these risks add up.",
     icon: "heart",
     blobVariant: 1,
     conditions: [

@@ -84,6 +84,7 @@ export default async function TopicPage({ params }: { params: Promise<{ topic: s
           <p className="hl-hero-intro">
             {g.intro} Plain-language guides written and reviewed by Dr. James.
           </p>
+          {g.about && <p className="hl-hero-intro">{g.about}</p>}
         </div>
       </section>
 

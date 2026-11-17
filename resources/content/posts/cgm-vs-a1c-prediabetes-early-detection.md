@@ -7,10 +7,10 @@ standfirst: "A1C remains the test that diagnoses prediabetes. A CGM shows someth
 topic: diabetes-metabolism
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-01"
+reviewedOn: "2026-11-17"
 date: "2026-10-01"
-updated: null
-lastReviewed: "2026-10-01"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/cgm-vs-a1c-prediabetes-early-detection.webp"
 imageAlt: "Continuous glucose monitor sensor worn on a person upper arm"
@@ -42,6 +42,8 @@ sources:
     url: "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
   - name: "American Diabetes Association: All About Prediabetes"
     url: "https://diabetes.org/about-diabetes/prediabetes"
+  - name: "American Diabetes Association: Standards of Care in Diabetes 2026, Diagnosis and Classification"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/"
 related: [diabetes-and-prediabetes, preventive-check-ups]
 localSection: true
 cluster: 1

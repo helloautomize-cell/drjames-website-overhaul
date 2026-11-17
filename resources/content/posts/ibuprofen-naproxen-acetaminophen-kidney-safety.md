@@ -7,10 +7,10 @@ standfirst: "Not all painkillers affect the kidneys in the same way. Learn how i
 topic: kidney-liver-gut
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-08"
+reviewedOn: "2026-11-17"
 date: "2026-10-08"
-updated: null
-lastReviewed: "2026-10-08"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/ibuprofen-naproxen-acetaminophen-kidney-safety.webp"
 imageAlt: "Common painkiller tablets beside a glass of water"
@@ -30,7 +30,7 @@ faqs:
   - q: "Is ibuprofen bad for the kidneys?"
     a: "Ibuprofen can affect kidney function, particularly with higher doses, prolonged use, dehydration, or in people with certain medical conditions. People with kidney disease should seek medical advice before using it."
   - q: "Is naproxen safer than ibuprofen for the kidneys?"
-    a: "Both are NSAIDs and can affect kidney function. Naproxen should not automatically be considered safer for the kidneys than ibuprofen."
+    a: "No. Naproxen and ibuprofen are both NSAIDs, and both can reduce blood flow to the kidneys. The risk is higher with large doses, long use, dehydration, or existing kidney disease, heart failure or high blood pressure. If you have any of these, ask your doctor before taking either, and do not combine NSAIDs."
   - q: "Is acetaminophen safer for the kidneys than ibuprofen?"
     a: "Acetaminophen does not have the same effect on kidney blood flow as NSAIDs and may be an alternative in some situations. However, it has important liver-related safety considerations and must be taken according to appropriate dosing instructions."
   - q: "Can people with kidney disease take ibuprofen?"

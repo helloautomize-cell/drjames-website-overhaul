@@ -7,10 +7,10 @@ standfirst: "Many thyroid conditions can be managed by a GP or an internal medic
 topic: diabetes-metabolism
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-07"
+reviewedOn: "2026-11-17"
 date: "2026-10-07"
-updated: null
-lastReviewed: "2026-10-07"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/primary-care-or-endocrinologist-thyroid.webp"
 imageAlt: "Doctor discussing autoimmune thyroid conditions with a patient"
@@ -31,7 +31,7 @@ faqs:
   - q: "When should I see an endocrinologist for thyroid?"
     a: "Consider an endocrinologist for hyperthyroidism needing specialist treatment, thyroid nodules, levels that are hard to control, unusual test results, thyroid eye disease or complex pregnancy-related thyroid issues."
   - q: "Is an endocrinologist better than an internist for thyroid?"
-    a: "Neither is automatically better. Internists manage most common thyroid conditions well, while endocrinologists add expertise for complex cases. Many patients see both."
+    a: "Neither is automatically better. An internist manages most common thyroid problems, such as an underactive thyroid on levothyroxine, and also looks after related diabetes, blood pressure and cholesterol. An endocrinologist adds value for an overactive thyroid needing radioactive iodine, nodules or goitre, thyroid eye disease, pregnancy, or results that stay abnormal despite treatment."
   - q: "Do thyroid nodules need a specialist?"
     a: "Many nodules are harmless, but evaluation with ultrasound and sometimes a biopsy may be needed. Your doctor will decide whether specialist assessment is appropriate."
   - q: "Can my doctor adjust my thyroid dose?"
@@ -51,6 +51,15 @@ clusterOrder: 5
 When you are diagnosed with a thyroid problem, you may wonder whether you need a specialist. GPs and internal medicine doctors manage many thyroid conditions well, while endocrinologists, who specialise in hormones, help with complex or difficult cases.
 
 For the wider picture, see our guide on [Thyroid Disorders Explained: Hypothyroidism vs. Hyperthyroidism](/health-library/hypothyroidism-vs-hyperthyroidism-symptoms/).
+
+## Quick Guide: Who Should You See?
+
+| Your situation | Who usually looks after it |
+| --- | --- |
+| Underactive thyroid, stable on levothyroxine | GP or internist |
+| Overactive thyroid needing treatment such as radioactive iodine | Endocrinologist |
+| Nodules or goitre, thyroid eye disease, levels abnormal despite treatment, or unusual results | Endocrinologist |
+| Thyroid disease in pregnancy or when planning pregnancy | Endocrinologist, depending on complexity |
 
 ## What Can a GP or Internal Medicine Doctor Do?
 

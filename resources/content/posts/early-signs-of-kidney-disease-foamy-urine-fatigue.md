@@ -7,10 +7,10 @@ standfirst: "Kidney disease can develop quietly without obvious symptoms. Foamy 
 topic: kidney-liver-gut
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-08"
+reviewedOn: "2026-11-17"
 date: "2026-10-08"
-updated: null
-lastReviewed: "2026-10-08"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/early-signs-of-kidney-disease-foamy-urine-fatigue.webp"
 imageAlt: "Laboratory blood and urine samples used for kidney function testing"
@@ -44,6 +44,8 @@ sources:
     url: "https://www.nhs.uk/conditions/kidney-disease/"
   - name: "NIDDK: Chronic kidney disease"
     url: "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd"
+  - name: "KDIGO: 2024 Clinical Practice Guideline for Chronic Kidney Disease"
+    url: "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
 related: [kidney-problems, diabetes-and-prediabetes]
 localSection: true
 cluster: 4

@@ -7,10 +7,10 @@ standfirst: "Fatty liver disease means that excess fat has built up inside the l
 topic: kidney-liver-gut
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-10"
+reviewedOn: "2026-11-17"
 date: "2026-10-10"
-updated: null
-lastReviewed: "2026-10-10"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/fatty-liver-disease-causes-symptoms-and-how-to-reverse-it.webp"
 imageAlt: "Doctor discussing fatty liver disease with a patient in clinic"
@@ -53,6 +53,8 @@ sources:
     url: "https://www.nhs.uk/conditions/non-alcoholic-fatty-liver-disease/"
   - name: "NIDDK: NAFLD and NASH"
     url: "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash"
+  - name: "Oman Ministry of Health: Nutritional interventions for non-alcoholic fatty liver disease"
+    url: "https://moh.gov.om/en/health-promotion/health-awareness/nutritional-interventions-for-non-alcoholic-fatty-liver-diseases/"
 related: [fatty-liver, diabetes-and-prediabetes, weight-management]
 localSection: true
 cluster: 5

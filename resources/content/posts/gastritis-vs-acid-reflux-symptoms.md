@@ -7,10 +7,10 @@ standfirst: "Gastritis and acid reflux can both cause upper digestive discomfort
 topic: kidney-liver-gut
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-23"
+reviewedOn: "2026-11-17"
 date: "2026-10-23"
-updated: null
-lastReviewed: "2026-10-23"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/gastritis-vs-acid-reflux-symptoms.webp"
 imageAlt: "Doctor comparing gastritis and acid reflux symptoms for a patient"
@@ -31,7 +31,7 @@ faqs:
   - q: "What is the main difference between gastritis and acid reflux?"
     a: "Gastritis is inflammation of the stomach lining, while acid reflux occurs when stomach contents flow backward into the esophagus. Their symptoms can overlap, but they are different conditions."
   - q: "Does gastritis cause heartburn?"
-    a: "Gastritis primarily causes upper abdominal discomfort, nausea, or indigestion. Heartburn is more characteristic of acid reflux, although digestive symptoms can overlap between conditions."
+    a: "Usually not. Gastritis mainly causes burning or aching in the upper stomach, nausea or indigestion. Heartburn, a burning behind the breastbone that rises toward the throat, is more typical of acid reflux. The two can overlap, and common causes of gastritis include H. pylori infection and painkillers such as ibuprofen. Never assume new chest pain is reflux."
   - q: "Where does acid reflux pain usually occur?"
     a: "Acid reflux commonly causes a burning sensation behind the breastbone, known as heartburn. The sensation may rise toward the throat and may be accompanied by a sour or bitter taste."
   - q: "Can gastritis and acid reflux occur together?"

@@ -7,10 +7,10 @@ standfirst: "Fatty liver disease has undergone an important change in terminolog
 topic: kidney-liver-gut
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-10"
+reviewedOn: "2026-11-17"
 date: "2026-10-10"
-updated: null
-lastReviewed: "2026-10-10"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/nafld-masld-mash-fatty-liver-disease-names.webp"
 imageAlt: "Ultrasound scan being used to check a patient liver"
@@ -32,9 +32,9 @@ faqs:
   - q: "What does MASLD stand for?"
     a: "MASLD stands for metabolic dysfunction-associated steatotic liver disease. It is the newer terminology used for fatty liver disease associated with metabolic dysfunction."
   - q: "What does MASH mean?"
-    a: "MASH stands for metabolic dysfunction-associated steatohepatitis. It refers to a form of MASLD involving liver inflammation and liver cell injury."
+    a: "MASH stands for metabolic dysfunction-associated steatohepatitis. It is the more active form of fatty liver (MASLD), where the liver is inflamed and liver cells are being injured, not just storing fat. MASH replaced the older name NASH in 2023. Because inflammation can lead to scarring over time, MASH needs regular follow-up."
   - q: "Is MASLD the same as NAFLD?"
-    a: "They describe a very similar condition. MASLD is the newer term and puts more emphasis on the metabolic risk factors linked with fatty liver."
+    a: "Largely, yes. In 2023 international liver societies renamed non-alcoholic fatty liver disease (NAFLD) to metabolic dysfunction-associated steatotic liver disease (MASLD). The new name requires at least one metabolic risk factor, such as excess weight, diabetes, high blood pressure or abnormal cholesterol. Older reports may still say NAFLD; the advice is the same."
   - q: "Is MASH more serious than simple fatty liver?"
     a: "MASH involves liver inflammation and injury, which can lead to scarring over time, so it is generally considered more concerning than fat alone. Your doctor can assess which applies to you."
 sources:
@@ -42,6 +42,10 @@ sources:
     url: "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash"
   - name: "NHS: Non-alcoholic fatty liver disease"
     url: "https://www.nhs.uk/conditions/non-alcoholic-fatty-liver-disease/"
+  - name: "AASLD: New MASLD nomenclature"
+    url: "https://www.aasld.org/new-masld-nomenclature"
+  - name: "Oman Ministry of Health: Nutritional interventions for non-alcoholic fatty liver disease"
+    url: "https://moh.gov.om/en/health-promotion/health-awareness/nutritional-interventions-for-non-alcoholic-fatty-liver-diseases/"
 related: [fatty-liver]
 localSection: true
 cluster: 5
