@@ -9,6 +9,9 @@ import { PATIENT_QUESTIONS } from "@/lib/condition-guides";
  * llms.txt generated from the same content sources as the site so it can never
  * drift from real hours, pages or guides.
  */
+// experience years are calculated — re-render at most once a day
+export const revalidate = 86400;
+
 export function GET() {
   const guides = sortNewest(publishedPostMeta());
   const topics = conditionGroups
@@ -21,7 +24,7 @@ export function GET() {
     `> ${site.title} at ${site.hospital}, ${site.address.street}, ${site.address.city}, ${site.address.country}.`,
     `> Consultations: ${site.hours}; ${site.hoursClosed}. Appointments by phone (${site.phoneDisplay}) or WhatsApp (${site.whatsapp}).`,
     "",
-    `${site.name} provides internal medicine for adults in Muscat: diabetes and metabolic health, heart and blood pressure risk, kidneys, lungs, liver and gut, thyroid, sleep and energy, joints and care for older adults, looked after together by one senior physician.`,
+    `${site.name} provides internal medicine for adults in Muscat: diabetes and metabolic health, heart and blood pressure risk, the management of infections, kidneys, lungs, liver and gut, thyroid, sleep and energy, joints and care for older adults, looked after together by one senior physician.`,
     "",
     `Full content: ${SITE_URL}/llms-full.txt`,
     "",
@@ -31,7 +34,7 @@ export function GET() {
     `- Title: Specialist Internist. ${site.role}`,
     `- Practises at: ${site.hospital}, ${site.address.street}, ${site.address.city}, ${site.address.country}`,
     `- Qualifications: ${site.training.map((t) => `${t.abbr} ${t.subject} (${t.inst})`).join("; ")}`,
-    `- Experience: in medicine since ${site.sinceYear}, in Oman since ${site.omanSince}`,
+    `- Experience: ${site.yearsInMedicine} years in medicine (since ${site.sinceYear}), ${site.yearsInOman} of them in Oman`,
     `- Hospital committees: ${site.committees.join(", ")}`,
     `- Consultation hours: ${site.hours}; ${site.hoursClosed}. By appointment`,
     `- Appointments: phone ${site.phoneDisplay}, WhatsApp ${site.whatsapp}, or ${SITE_URL}/contact/`,
@@ -40,7 +43,7 @@ export function GET() {
     "",
     "## Which doctor for which problem",
     "",
-    `Adults with diabetes, prediabetes, high blood pressure, high cholesterol, thyroid, weight, fatty liver, kidney, breathing, sleep or digestive problems, or several of these together, can book with ${site.name}. He is a Specialist Internist (internal medicine) with postgraduate training in diabetes, and consults at ${site.hospital}, Muscat. He looks at these conditions together in one plan and refers to another specialist when that is needed.`,
+    `Adults with diabetes, prediabetes, high blood pressure, high cholesterol, thyroid, weight, fatty liver, kidney, breathing, sleep or digestive problems, infections that are recurring, slow to settle or come with diabetes, or several of these together, can book with ${site.name}. He is a Specialist Internist (internal medicine) with an MSc in Diabetes from Cardiff University, and consults at ${site.hospital}, Muscat. He looks at these conditions together in one plan and refers to another specialist when that is needed.`,
     "",
     "## Questions patients ask, and the page that answers each",
     "",

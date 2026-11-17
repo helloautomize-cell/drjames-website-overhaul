@@ -2733,6 +2733,32 @@ main dd a.nowrap {
   flex-wrap: wrap;
   margin-top: 10px;
 }
+/* Sent panel: WhatsApp opened with the request written; replaces the
+   submit button row while the fields stay filled behind it. */
+.bform-sent {
+  grid-column: 1 / -1;
+  background: var(--pearl);
+}
+.bform-sent h3 {
+  margin: 0;
+  font-size: 19px;
+  outline: none;
+}
+.bform-sent .btns {
+  gap: 12px;
+}
+.bform-sent .qbtn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: 600 15px var(--sans);
+  color: var(--primary-500);
+  cursor: pointer;
+}
+.bform-sent .qbtn:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .tslot {
   grid-column: 1 / -1;
   min-height: 0;
@@ -5386,6 +5412,19 @@ main > .sec:not(.x-night) {
   text-align: right;
   max-width: 36ch;
 }
+/* featured credential (MSc Diabetes): quiet gold hairline + larger abbr + label */
+.ab-lrow.feat {
+  box-shadow: inset 1px 0 0 var(--gold-lt);
+}
+.ab-lrow.feat .ab-abbr {
+  font-size: 32px;
+}
+.ab-ltag {
+  font: 600 11px/1.4 var(--sans);
+  font-variant-caps: small-caps;
+  letter-spacing: 0.12em;
+  color: var(--gold-lt);
+}
 .ab-cert {
   margin: 0;
   padding: 10px;
@@ -5629,6 +5668,9 @@ main > .sec:not(.x-night) {
   .ab-abbr {
     grid-area: a;
     font-size: 24px;
+  }
+  .ab-lrow.feat .ab-abbr {
+    font-size: 28px;
   }
   .ab-ltx {
     grid-area: s;
@@ -9568,6 +9610,11 @@ main > .sec:not(.x-night) {
 .dg.p {
   border-left-color: #e8e2d4;
 }
+/* featured credential in the training map: gold serif abbr, one step larger */
+.dg.feat b {
+  color: var(--gold-2);
+  font-size: 22px;
+}
 .dg b {
   display: block;
   font: 400 20px/1.1 var(--serif);
@@ -9782,6 +9829,10 @@ main > .sec:not(.x-night) {
   .dp-stats {
     grid-template-columns: 1fr 1fr;
     row-gap: 16px;
+  }
+  /* role line already names Quality Control; the signature below repeats it */
+  .dr-role-hq {
+    display: none;
   }
 }
 /* ---------- VISIT — card + map facade ---------- */

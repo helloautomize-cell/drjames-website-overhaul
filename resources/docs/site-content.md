@@ -8,7 +8,7 @@ Items marked [CONFIRM] are not settled by the site.
 - Title: Specialist in Internal Medicine and Diabetes, Muscat, Oman
 - Role: Head of Internal Medicine and Head of Quality Control, Badr Al Samaa Royal Hospital, Muscat (since 2022)
 - Committees: Ethics Committee, Infection Control Committee, Pharmacy Council (hospital)
-- Experience: 23 years (graduated 2002), 15 years in Oman
+- Experience: 24 years in medicine, 16 years in Oman in 2026 (Dr. James, 17 Nov 2026); calculated from 2002 and 2010
 - Oman MOH licence number: [CONFIRM]. Languages: [CONFIRM]
 
 ## Training and career (About page timeline + certificate scans)
@@ -20,6 +20,7 @@ Items marked [CONFIRM] are not settled by the site.
 - 2025 Guinness World Records diabetes screening (hospital team achievement) [CONFIRM wording]
 - Certificates seen in a scan: Postgraduate Diploma in Diabetes, Cardiff University (Feb 2012); MSc Diabetes, University of South Wales (year [CONFIRM]); MBA Hospital Management, Vinayaka Missions University (year [CONFIRM])
 - Site also lists DBA and "multiple international certifications" [CONFIRM details]
+- PG Diploma in Diabetes is not shown on the site (Dr. James, 17 Nov 2026). MSc Diabetes, Cardiff University, is the headline credential.
 
 ## Contact (NAP)
 - Address: Badr Al Samaa Royal Hospital, Al Ghubrah Street, Muscat 133, Oman (plus code HCP6+M8F)

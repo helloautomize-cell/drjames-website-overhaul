@@ -30,7 +30,7 @@ We do not need treatment details (protocols, drug names, machine models). The si
    - DBA: university and year ___
    - Other certifications (healthcare leadership, quality, critical care): ___
 10. ★ **Licence.** His Oman Ministry of Health licence number. Do you also want his Indian registration shown (council and number)?
-11. **Experience.** Pre-filled: 23 years in medicine (since 2002), 15 years in Oman. Confirm.
+11. **Experience.** Pre-filled: 23 years in medicine (since 2002), 15 years in Oman. Confirm. Updated 17 Nov 2026: 24 years in medicine, 16 in Oman.
 12. **Career.** Pre-filled: MBBM Hospital, Kothamangalam (2007 to 2012); Atlas-NMC Hospital, Muscat (2012 to 2022); Badr Al Samaa Royal Hospital (2022 to now). Confirm. Is the "Director of COVID-19 operations across three hospitals" line correct and OK to show?
 13. **Roles and memberships.** Pre-filled: Ethics Committee, Infection Control Committee and Pharmacy Council at the hospital. Does he hold any association memberships or posts (Oman Medical Association, IMA, diabetes societies), conference talks or teaching roles?
 14. **Awards.** Guinness World Records 2025, diabetes screening: was it the hospital's record with Dr James on the team, or did he lead it? We need the exact wording. Are there any other awards?
@@ -119,7 +119,7 @@ We do not need treatment details (protocols, drug names, machine models). The si
 | 8 | Confirmed | "Specialist in Internal Medicine and Diabetes" / "Head of Internal Medicine and Head of Quality Control, Badr Al Samaa Royal Hospital, Muscat" |
 | 9 | Later, with the doctor | Open. Undated degrees show without a year until confirmed |
 | 10 | Later | Open (launch blocker) |
-| 11 | Correct | "23 years in medicine, 15 in Oman" |
+| 11 | Correct, updated 17 Nov 2026 | "24 years in medicine, 16 in Oman" |
 | 12 | Correct | Career timeline as pre-filled, COVID-19 line shown: "Led ICU and COVID-19 operations across three hospitals" |
 | 13 | Correct | Ethics Committee, Infection Control Committee, Pharmacy Council. No other memberships listed |
 | 14 | Keep as it is | "Associated with a Guinness World Records achievement for maximum diabetes patient screening at Badr Al Samaa Royal Hospital, 2025" |

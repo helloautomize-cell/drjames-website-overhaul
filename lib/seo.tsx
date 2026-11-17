@@ -139,11 +139,6 @@ export const physicianNode = {
     { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "MD Internal Medicine, Manipal, 2007" },
     {
       "@type": "EducationalOccupationalCredential",
-      credentialCategory: "diploma",
-      name: "Postgraduate Diploma in Diabetes, Cardiff University, 2012",
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
       credentialCategory: "degree",
       name: "MSc Diabetes, Cardiff University, 2014",
     },
