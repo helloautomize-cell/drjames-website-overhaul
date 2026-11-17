@@ -28,6 +28,10 @@ import {
 } from "@/lib/seo";
 const HOME_TITLE = `${site.name} | Internal Medicine, Muscat`;
 
+// experience years are calculated — re-render at most once a day so they
+// roll over on 1 January without a rebuild
+export const revalidate = 86400;
+
 export const metadata: Metadata = pageMeta(
   HOME_TITLE,
   "Dr. James Kumar Pallivathukkal, Specialist in Internal Medicine and Diabetes at Badr Al Samaa Royal Hospital, Muscat. Book by phone or WhatsApp.",

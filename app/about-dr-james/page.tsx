@@ -22,14 +22,19 @@ import {
   websiteNode,
 } from "@/lib/seo";
 
-const exp = experience();
+// experience years are calculated — re-render at most once a day so they
+// roll over on 1 January without a rebuild
+export const revalidate = 86400;
 
-export const metadata: Metadata = pageMeta(
-  "About Dr. James Kumar Pallivathukkal, Internist in Muscat",
-  `Dr. James Kumar Pallivathukkal is a Specialist Internist and Head of Internal Medicine at Badr Al Samaa Royal Hospital, Muscat. ${exp.inMedicine} years in medicine.`,
-  "/about-dr-james/",
-  { ogType: "profile" },
-);
+export async function generateMetadata(): Promise<Metadata> {
+  const exp = experience();
+  return pageMeta(
+    "About Dr. James Kumar Pallivathukkal, Internist in Muscat",
+    `Dr. James Kumar Pallivathukkal is a Specialist Internist and Head of Internal Medicine at Badr Al Samaa Royal Hospital, Muscat. MSc Diabetes (Cardiff), ${exp.inMedicine} yrs.`,
+    "/about-dr-james/",
+    { ogType: "profile" },
+  );
+}
 
 const crumbs = [{ label: "Home", href: "/" }, { label: "About Dr. James" }];
 
@@ -104,8 +109,7 @@ export default function AboutPage() {
                 <div>
                   <b>{site.yearsInMedicine} years</b>
                   <span>
-                    in medicine since {site.sinceYear}, {site.yearsInOman} of them in Oman{" "}
-                    <Confirm>[REVISIT before launch: hospital profile says 19 years]</Confirm>
+                    in medicine since {site.sinceYear}, {site.yearsInOman} of them in Oman
                   </span>
                 </div>
                 <div>
@@ -113,8 +117,8 @@ export default function AboutPage() {
                   <span>Internal Medicine, Manipal</span>
                 </div>
                 <div>
-                  <b>UK diabetes training</b>
-                  <span>PG Diploma 2012, MSc 2014</span>
+                  <b>MSc Diabetes</b>
+                  <span>Cardiff University, UK</span>
                 </div>
               </div>
             </div>
@@ -164,10 +168,15 @@ export default function AboutPage() {
           <div className="ab-train">
             <ul className="ab-ledger" aria-label="Qualifications">
               {site.training.map((r, i) => (
-                <li className="ab-lrow" key={r.abbr} style={{ "--i": i } as React.CSSProperties}>
+                <li
+                  className={`ab-lrow${r.featured ? " feat" : ""}`}
+                  key={r.abbr}
+                  style={{ "--i": i } as React.CSSProperties}
+                >
                   <span className="ab-abbr">{r.abbr}</span>
                   <span className="ab-ltx">
                     <b>{r.subject}</b>
+                    {r.featured ? <span className="ab-ltag">UK master&rsquo;s degree</span> : null}
                     <span className="ab-inst-m">
                       {r.inst}
                     </span>
@@ -243,6 +252,44 @@ export default function AboutPage() {
                 </Fragment>
               ))}
             </p>
+          </div>
+        </div>
+      </Reveal>
+
+      <Reveal as="section" className="ab-sec ab-sec-t ab-fade" aria-labelledby="ab-infect-h" threshold={0.15}>
+        <div className="container">
+          <div className="ab-inner">
+            <h2 id="ab-infect-h">Management of infections</h2>
+            <p className="ab-sub">
+              From a stubborn urine infection to a fever that will not settle, Dr.&nbsp;James finds
+              the cause first, then chooses the treatment that fits it.
+            </p>
+            <ul className="ab-com">
+              <li>
+                <b>The right treatment for the right germ</b>
+                <span>
+                  Tests when they change the decision, antibiotics only when they are needed, and a
+                  clear plan for how long.
+                </span>
+              </li>
+              <li>
+                <b>Infections alongside diabetes and other conditions</b>
+                <span>
+                  Sugar, kidneys and long-term medicines are looked after in the same plan, so
+                  infections settle and stay away.
+                </span>
+              </li>
+              <li>
+                <b>Experience where it matters most</b>
+                <span>
+                  Led ICU and COVID-19 care across three hospitals, and serves on the Infection
+                  Control Committee at {site.hospital}.
+                </span>
+              </li>
+            </ul>
+            <Link className="link" style={{ marginTop: 24 }} href="/conditions/fevers-and-infections/">
+              Fevers and infections <span aria-hidden="true">&rarr;</span>
+            </Link>
           </div>
         </div>
       </Reveal>

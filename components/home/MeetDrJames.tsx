@@ -105,7 +105,8 @@ export function MeetDrJames() {
               Dr. James Kumar <em className="acc">Pallivathukkal</em>
             </h2>
             <p className="dr-role">
-              MD Internal Medicine · Head of Internal Medicine &amp; Head of Quality Control
+              MD Internal Medicine · MSc Diabetes (Cardiff) · Head of Internal Medicine{" "}
+              <span className="dr-role-hq">&amp; Head of Quality Control</span>
             </p>
             <p className="dp-bio">
               A specialist internist for adults whose health has more than one moving part: diabetes
@@ -113,8 +114,12 @@ export function MeetDrJames() {
               don&rsquo;t yet have a name.
             </p>
             <p className="dp-bio">
-              He has practised in Muscat since 2012 and leads internal medicine and quality at{" "}
-              {site.hospital}.
+              He has practised in Oman for {site.yearsInOman} years and leads internal medicine and
+              quality at {site.hospital}.
+            </p>
+            <p className="dp-bio">
+              He is known in particular for the management of infections, from everyday ones to the
+              serious, shaped by years of leading ICU and COVID-19 care.
             </p>
             <div className="sig">
               <span className="sig-rule" aria-hidden="true" />
@@ -137,8 +142,8 @@ export function MeetDrJames() {
                 <span>countries of training</span>
               </div>
               <div>
-                <b>6</b>
-                <span>degrees &amp; diplomas</span>
+                <b>{site.training.length}</b>
+                <span>degrees</span>
               </div>
             </div>
           </div>
@@ -177,11 +182,7 @@ export function MeetDrJames() {
                 <div>
                   <h4>United Kingdom</h4>
                   <small>Cardiff · Coventry</small>
-                  <div className="dg">
-                    <b>PG Dip</b>
-                    <span>Diabetes · Cardiff University, 2012</span>
-                  </div>
-                  <div className="dg">
+                  <div className="dg feat">
                     <b>MSc</b>
                     <span>Diabetes · Cardiff University, 2014</span>
                   </div>

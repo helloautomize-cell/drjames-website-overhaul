@@ -5,21 +5,23 @@
  */
 
 const graduationYear = 2002;
-const omanSince = 2012;
+// Dr. James, 17 Nov 2026: 24 years in medicine and 16 in Oman in 2026. Both
+// counts are calculated and go up by one every 1 January.
+const omanSince = 2010;
 
-// REVISIT BEFORE LAUNCH: site shows years since 2002 (24 in 2026). Hospital
-// profile (brhoman.com) says 19 years, old site said 23. Client to confirm
-// which count to publish.
 /**
- * Years in medicine and in Oman, computed once from the two source years so every
+ * Years in medicine and in Oman, computed from the two source years so every
  * surface (hero strip, About, structured data) always shows the same pair.
- * [CONFIRM with client: show computed years, or the fixed 23 / 15 the old site used]
+ * The year is read in Asia/Muscat so the counts roll over at midnight on
+ * 1 January in Oman; the pages that show them re-render daily via `revalidate`.
  */
-export function experience(year = new Date().getFullYear()) {
+export function experience(
+  year = Number(
+    new Date().toLocaleString("en-GB", { timeZone: "Asia/Muscat", year: "numeric" }),
+  ),
+) {
   return { inMedicine: year - graduationYear, inOman: year - omanSince };
 }
-
-const exp = experience();
 
 /**
  * Single source of truth for clinic hours: consulting sessions per weekday
@@ -79,12 +81,32 @@ const HOURS_ROWS = SESSION_GROUPS.map((g) => ({
   closed: !g.sessions.length,
 }));
 
+/**
+ * True when the clinic has consulting sessions on the weekday of a
+ * YYYY-MM-DD date. The weekday is read as UTC so the civil date the
+ * patient picked never shifts into the day before or after.
+ */
+export function isClinicDay(dateStr: string): boolean {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateStr);
+  if (!m) return false;
+  const weekday = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])).getUTCDay();
+  return (CLINIC_SESSIONS[weekday] ?? []).length > 0;
+}
+
 /** A public social profile. `handle` renders after the label where present. */
 export interface SocialLink {
   id: "linkedin" | "instagram" | "facebook";
   label: "LinkedIn" | "Instagram" | "Facebook";
   href: string;
   handle?: string;
+}
+
+/** A credential in the training ledger. `featured` lifts the headline one. */
+export interface Training {
+  abbr: string;
+  subject: string;
+  inst: string;
+  featured?: boolean;
 }
 
 export const site = {
@@ -98,36 +120,40 @@ export const site = {
   committees: ["Ethics Committee", "Infection Control Committee", "Pharmacy Council"],
   graduationYear,
   omanSince,
-  yearsInMedicine: exp.inMedicine,
+  get yearsInMedicine() {
+    return experience().inMedicine;
+  },
   sinceYear: graduationYear,
-  yearsInOman: exp.inOman,
+  get yearsInOman() {
+    return experience().inOman;
+  },
   award:
     "Associated with a Guinness World Records achievement for maximum diabetes patient screening at Badr Al Samaa Royal Hospital, 2025.",
   /** Degrees shown once, in the training ledger. `confirm` renders only outside production. */
   training: [
     {
+      abbr: "MSc",
+      subject: "Diabetes",
+      inst: "Cardiff University, 2014",
+      featured: true,
+    },
+    { abbr: "MD", subject: "Internal Medicine", inst: "Manipal, 2007" },
+    {
       abbr: "MBBS",
       subject: "Medicine",
       inst: "Vinayaka Missions Kirupananda Variyar Medical College, Tamil Nadu, 2002",
     },
-    { abbr: "MD", subject: "Internal Medicine", inst: "Manipal, 2007" },
-    { abbr: "PG Dip", subject: "Diabetes", inst: "Cardiff University, 2012" },
     {
       abbr: "MBA",
       subject: "Hospital management",
       inst: "Vinayaka Missions University, 2012",
     },
     {
-      abbr: "MSc",
-      subject: "Diabetes",
-      inst: "Cardiff University, 2014",
-    },
-    {
       abbr: "DBA",
       subject: "Business administration",
       inst: "Coventry University, 2024",
     },
-  ],
+  ] as Training[],
   // names to be checked against certificates before launch
   furtherTraining: [
     "Physician Leadership, Stanford Medicine",
@@ -154,7 +180,7 @@ export const site = {
     "https://www.google.com/maps/place/Dr+James+Pallivathukkal/@23.5865399,58.4108339,17z",
   phoneDisplay: "+968 9751 0975",
   phoneTel: "tel:+96897510975",
-  whatsapp: "https://wa.me/96897510975",
+  whatsapp: "https://wa.me/918766039643",
   emailDisplay: "omanjamesp [at] gmail.com",
   email: "omanjamesp@gmail.com",
   /** Public social profiles confirmed by the agency, 27 Oct 2026. Display order
@@ -198,6 +224,7 @@ export const site = {
   knowsAbout: [
     "Internal medicine",
     "Diabetes",
+    "Management of infections",
     "Prediabetes",
     "High blood pressure",
     "High cholesterol",
@@ -209,6 +236,7 @@ export const site = {
     "Asthma",
     "Sleep apnoea",
     "Chest infections and pneumonia",
+    "Fevers and infections",
     "Digestive problems",
     "Anaemia",
     "Care for older adults",

@@ -60,8 +60,8 @@ export function Hero() {
           </p>
           <p className="hxo-lead">
             Comprehensive internal medicine for long-term health. Diabetes, heart and kidney risk,
-            lungs, infections, inflammatory disorders and complex adult conditions, looked after
-            together by one senior specialist.
+            the management of infections, lungs, inflammatory disorders and complex adult
+            conditions, looked after together by one senior specialist.
           </p>
           <div className="btnrow">
             <BookPill large />
@@ -139,7 +139,7 @@ export function Hero() {
             </span>
             <div>
               <b>UK-trained in diabetes</b>
-              <span>PG Dip and MSc, Cardiff University</span>
+              <span>MSc Diabetes, Cardiff University</span>
             </div>
           </div>
         </div>
@@ -159,8 +159,8 @@ export function Hero() {
             <span>Internal Medicine, Manipal, 2007</span>
           </div>
           <div>
-            <b>UK</b>
-            <span>Diabetes training: PG Diploma and MSc, Cardiff University</span>
+            <b>MSc</b>
+            <span>Diabetes, Cardiff University, UK</span>
           </div>
           <div>
             <b>Clear</b>
