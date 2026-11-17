@@ -51,8 +51,8 @@ sources:
     url: "https://www.who.int/news-room/fact-sheets/detail/hypertension"
   - name: "AHA/ACC: 2025 High Blood Pressure Guideline (Hypertension, 2025)"
     url: "https://pubmed.ncbi.nlm.nih.gov/40811516/"
-  - name: "Muscat Daily: Oman Ministry of Health 2025 National Survey of Non-Communicable Diseases"
-    url: "https://www.muscatdaily.com/?p=98172"
+  - name: "Oman Ministry of Health: Results of the 2025 National Survey on Noncommunicable Diseases (15 February 2026)"
+    url: "https://www.moh.gov.om/en/media-center/news/health-reveals-results-of-ncds-national-survey/"
 related: [high-blood-pressure, heart-risk-assessment, diabetes-and-prediabetes, kidney-problems]
 localSection: true
 cluster: 2
@@ -66,7 +66,7 @@ You can have [high blood pressure](/conditions/high-blood-pressure/) and feel pe
 
 That is one of the reasons hypertension is so often discovered during an unrelated appointment, a routine health check, a pharmacy measurement, or a blood pressure reading taken at home. There may be no headache, dizziness or other obvious warning that anything is wrong.
 
-It is also common. In Oman, the Ministry of Health's 2025 National Survey of Non-Communicable Diseases found that one in three adults has high blood pressure.
+It is also common. In Oman, the Ministry of Health's 2025 National Survey of Non-Communicable Diseases, published in February 2026, found that one in three adults has high blood pressure.
 
 High blood pressure does not usually develop because of one single thing. Age, family history, body weight, physical activity, diet, alcohol, smoking and other medical conditions can all play a part. Kidney disease and diabetes are particularly important because they can both contribute to hypertension and be affected by it.
 

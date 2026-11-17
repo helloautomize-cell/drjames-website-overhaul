@@ -31,7 +31,7 @@ faqs:
 related: [heart-risk-assessment, diabetes-and-prediabetes, kidney-problems, sleep-apnea, weight-management]
 ---
 
-In Oman, the Ministry of Health's 2025 National Survey of Non-Communicable Diseases found that one in three adults has high blood pressure.
+In Oman, the Ministry of Health's 2025 National Survey of Non-Communicable Diseases, published in February 2026, found that one in three adults has high blood pressure.
 
 ## Who should see an internist about this
 
