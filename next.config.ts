@@ -28,7 +28,9 @@ const nextConfig: NextConfig = {
   env: { NEXT_PUBLIC_SHOW_CONFIRM: process.env.VERCEL_ENV === "production" ? "0" : "1" },
   // cap static-gen workers: each OG image render loads native satori/vips,
   // and 7 parallel renders exhaust small CI/laptop memory budgets
-  experimental: { cpus: 3 },
+  // inlineCss: the stylesheet ships inside the HTML instead of a separate
+  // render-blocking request (mobile LCP). Remove this line to undo.
+  experimental: { cpus: 3, inlineCss: true },
   trailingSlash: true,
   poweredByHeader: false,
   // no dev indicator badge in dev/preview builds
