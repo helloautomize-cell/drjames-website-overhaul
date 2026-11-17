@@ -193,7 +193,7 @@ export const site = {
   libraryUrl: "/health-library/",
   legalLastUpdated: "[CONFIRM]",
   mohLicence: "[CONFIRM: number]",
-  languages: ["English"],
+  languages: ["English", "Arabic", "Hindi"],
   /** Topics for structured data: the specialty plus the conditions with a page on this site. */
   knowsAbout: [
     "Internal medicine",
@@ -214,7 +214,6 @@ export const site = {
     "Care for older adults",
     "Preventive check-ups",
   ],
-  languagesConfirm: true,
 } as const;
 
 export type Site = typeof site;

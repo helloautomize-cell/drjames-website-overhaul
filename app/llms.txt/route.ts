@@ -35,6 +35,7 @@ export function GET() {
     `- Hospital committees: ${site.committees.join(", ")}`,
     `- Consultation hours: ${site.hours}; ${site.hoursClosed}. By appointment`,
     `- Appointments: phone ${site.phoneDisplay}, WhatsApp ${site.whatsapp}, or ${SITE_URL}/contact/`,
+    `- Consultation languages: ${site.languages.join(", ")}`,
     `- Sees adults. For an emergency, call 9999 or go to the nearest emergency department`,
     "",
     "## Which doctor for which problem",
