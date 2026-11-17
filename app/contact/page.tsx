@@ -131,6 +131,8 @@ export default async function ContactPage({
                 <b>Phone and WhatsApp</b>
                 <p>
                   <a href={site.phoneTel}>{site.phoneDisplay}</a>
+                  <br />
+                  Consultations in {site.languages.join(", ").replace(/, ([^,]*)$/, " and $1")}
                 </p>
                 <a className="link" href={whatsappLink()} target="_blank" rel="noopener noreferrer">
                   Message on WhatsApp

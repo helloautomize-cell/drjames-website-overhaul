@@ -39,7 +39,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "What languages does Dr. James speak?",
-    a: "[CONFIRM: languages]. If you are worried about explaining symptoms in English, mention it when you book and we will help.",
+    a: "Dr. James consults in English, Arabic and Hindi. Tell us your preferred language when you book.",
   },
   {
     q: "How do I get my test results?",

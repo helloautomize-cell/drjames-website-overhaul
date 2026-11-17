@@ -156,7 +156,7 @@ export default function VisitPage() {
           <h2 id="yv-where-h">Where to go</h2>
           <p className="ab-sub">
             Dr. James sees patients at {site.address.hospital} on {site.address.street},{" "}
-            {site.address.city}.
+            {site.address.city}. He consults in English, Arabic and Hindi.
           </p>
           <div className="yv-where">
             <VisitMap />
