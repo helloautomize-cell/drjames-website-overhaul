@@ -7,10 +7,10 @@ standfirst: "Most people with high blood pressure are managed by a GP or interni
 topic: heart-blood-pressure
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-05"
+reviewedOn: "2026-11-17"
 date: "2026-10-05"
-updated: null
-lastReviewed: "2026-10-05"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/primary-care-doctor-or-cardiologist-blood-pressure.webp"
 imageAlt: "Doctor reviewing lifestyle habits linked to high blood pressure"
@@ -43,6 +43,10 @@ sources:
     url: "https://www.nhs.uk/conditions/high-blood-pressure-hypertension/"
   - name: "CDC: About high blood pressure"
     url: "https://www.cdc.gov/high-blood-pressure/about/index.html"
+  - name: "WHO: Hypertension fact sheet"
+    url: "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+  - name: "AHA/ACC: 2025 High Blood Pressure Guideline (Hypertension, 2025)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40811516/"
 related: [high-blood-pressure, heart-risk-assessment]
 localSection: true
 cluster: 2
@@ -53,6 +57,16 @@ clusterOrder: 5
 After a high reading, most patients ask the same follow-up question: who should be looking after this? For the majority of people, the answer is a GP or internist. They can confirm the diagnosis, start treatment, adjust medicines and check the kidneys, blood sugar and cholesterol. A cardiologist tends to join the team in more specific situations, such as pressure that won't settle on treatment or existing heart disease. Plenty of patients end up seeing both, each for a different part of the picture.
 
 For the wider picture, see our guide on [high blood pressure causes, risks and management](/health-library/understanding-high-blood-pressure-causes-risks-and-management/).
+
+## Quick Guide: Who Should You See?
+
+| Your situation | Who usually looks after it |
+| --- | --- |
+| New or uncomplicated high blood pressure | GP or internist |
+| Readings stay above target despite three types of medicine | Cardiologist |
+| Blood pressure that starts young, rises suddenly or is hard to explain | Specialist assessment to look for a cause |
+| Heart failure, coronary artery disease, atrial fibrillation, valve disease or an enlarged heart | Cardiologist, together with your GP or internist |
+| Chest pain, severe breathlessness, sudden weakness, difficulty speaking or a sudden severe headache | Emergency department now: call 9999 |
 
 ## Why a GP or Internist Is Usually the Starting Point
 

@@ -7,10 +7,10 @@ standfirst: "Being referred to a nephrologist does not automatically mean you ha
 topic: kidney-liver-gut
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-09"
+reviewedOn: "2026-11-17"
 date: "2026-10-09"
-updated: null
-lastReviewed: "2026-10-09"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/nephrologist-referral-what-it-means-for-your-kidneys.webp"
 imageAlt: "Urine test strip used to check protein levels for kidney screening"
@@ -42,6 +42,8 @@ sources:
     url: "https://www.nhs.uk/conditions/kidney-disease/"
   - name: "NIDDK: Chronic kidney disease"
     url: "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd"
+  - name: "KDIGO: 2024 Clinical Practice Guideline for Chronic Kidney Disease"
+    url: "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
 related: [kidney-problems]
 localSection: true
 cluster: 4

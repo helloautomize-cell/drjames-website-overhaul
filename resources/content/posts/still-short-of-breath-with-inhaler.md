@@ -7,10 +7,10 @@ standfirst: "Still feeling short of breath despite using an inhaler can be frust
 topic: lungs-sleep-infections
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-18"
+reviewedOn: "2026-11-17"
 date: "2026-10-18"
-updated: null
-lastReviewed: "2026-10-18"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/still-short-of-breath-with-inhaler.webp"
 imageAlt: "Common household asthma triggers such as dust and smoke"
@@ -35,12 +35,14 @@ faqs:
   - q: "Should I take more puffs if my inhaler is not helping?"
     a: "Do not take additional doses beyond your prescribed instructions unless your healthcare professional has given you a specific action plan. If your breathing remains severely difficult or your prescribed rescue treatment is not providing expected relief, seek urgent medical attention."
   - q: "Can a spacer help my inhaler work better?"
-    a: "A spacer can help many people get more medicine into the lungs. Ask your doctor or pharmacist whether one suits your inhaler."
+    a: "Yes, for many people using a metered-dose (spray) inhaler. A spacer is a tube that holds the medicine so you can breathe it in slowly, which gets more into the lungs and less in the mouth and throat. Spacers do not fit dry-powder inhalers. Ask your doctor or pharmacist whether one suits your device."
   - q: "Should I change my inhaler dose on my own?"
-    a: "No. Do not increase or stop doses without advice from your doctor. If your inhaler is not working as expected, get your treatment reviewed."
+    a: "No. Do not increase, reduce or stop an inhaler without your doctor's advice. If you need your reliever more often, or still feel short of breath, that is a sign your treatment needs review, not more puffs. Your doctor will check your technique, triggers and dose. Seek urgent care if you are struggling to breathe."
 sources:
   - name: "NHS: Asthma"
     url: "https://www.nhs.uk/conditions/asthma/"
+  - name: "Asthma + Lung UK: Spacers"
+    url: "https://www.asthmaandlung.org.uk/symptoms-tests-treatments/treatments/spacers"
 related: [asthma-and-breathing]
 localSection: true
 cluster: 8

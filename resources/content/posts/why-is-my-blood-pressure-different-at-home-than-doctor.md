@@ -7,10 +7,10 @@ standfirst: "Home and clinic blood pressure readings often disagree. Learn why w
 topic: heart-blood-pressure
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-04"
+reviewedOn: "2026-11-17"
 date: "2026-10-04"
-updated: null
-lastReviewed: "2026-10-04"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/why-is-my-blood-pressure-different-at-home-than-doctor.webp"
 imageAlt: "Patient having blood pressure measured by a doctor in clinic"
@@ -43,6 +43,10 @@ sources:
     url: "https://www.nhs.uk/conditions/high-blood-pressure-hypertension/"
   - name: "CDC: About high blood pressure"
     url: "https://www.cdc.gov/high-blood-pressure/about/index.html"
+  - name: "WHO: Hypertension fact sheet"
+    url: "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+  - name: "AHA/ACC: 2025 High Blood Pressure Guideline (Hypertension, 2025)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40811516/"
 related: [high-blood-pressure]
 localSection: true
 cluster: 2

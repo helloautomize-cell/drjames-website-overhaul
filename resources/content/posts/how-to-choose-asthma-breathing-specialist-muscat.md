@@ -7,10 +7,10 @@ standfirst: "Choosing the right asthma and breathing specialist in Muscat can ma
 topic: lungs-sleep-infections
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-19"
+reviewedOn: "2026-11-17"
 date: "2026-10-19"
-updated: null
-lastReviewed: "2026-10-19"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/how-to-choose-asthma-breathing-specialist-muscat.webp"
 imageAlt: "Patient consulting a breathing specialist in a Muscat clinic"
@@ -41,6 +41,8 @@ faqs:
 sources:
   - name: "NHS: Asthma"
     url: "https://www.nhs.uk/conditions/asthma/"
+  - name: "Asthma + Lung UK: Spacers"
+    url: "https://www.asthmaandlung.org.uk/symptoms-tests-treatments/treatments/spacers"
 related: [asthma-and-breathing]
 localSection: true
 cluster: 8

@@ -7,10 +7,10 @@ standfirst: "Not every kidney concern requires a nephrologist. Learn what a GP o
 topic: kidney-liver-gut
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-09"
+reviewedOn: "2026-11-17"
 date: "2026-10-09"
-updated: null
-lastReviewed: "2026-10-09"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/primary-care-doctor-or-nephrologist-kidney-health.webp"
 imageAlt: "Patient consulting a kidney specialist about recent test results"
@@ -42,6 +42,8 @@ sources:
     url: "https://www.nhs.uk/conditions/kidney-disease/"
   - name: "NIDDK: Chronic kidney disease"
     url: "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd"
+  - name: "KDIGO: 2024 Clinical Practice Guideline for Chronic Kidney Disease"
+    url: "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
 related: [kidney-problems]
 localSection: true
 cluster: 4
@@ -58,6 +60,15 @@ If you have an abnormal kidney test, protein in your urine, or a diagnosis of ki
 There is no single answer for everyone. The right doctor depends on your kidney function, symptoms, underlying health conditions, and how complex your kidney problem is.
 
 Many kidney health concerns can initially be evaluated by a GP. A nephrologist may become involved when a kidney condition is persistent, complicated, worsening, or requires specialist assessment.
+
+## Quick Guide: Who Should You See?
+
+| Your situation | Who usually looks after it |
+| --- | --- |
+| A mildly abnormal kidney test, first time | GP or internist; the test is usually repeated |
+| A stable kidney problem with diabetes or high blood pressure | GP or internist |
+| Kidney function keeps falling, or protein in the urine is persistent or significant | Nephrologist |
+| Cause unclear, significant electrolyte problems, or blood pressure hard to control | Nephrologist |
 
 ## What Can a GP Do?
 

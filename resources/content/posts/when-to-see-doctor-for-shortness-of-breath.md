@@ -7,10 +7,10 @@ standfirst: "Shortness of breath can happen after exercise, but unexplained or p
 topic: lungs-sleep-infections
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-18"
+reviewedOn: "2026-11-17"
 date: "2026-10-18"
-updated: null
-lastReviewed: "2026-10-18"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/when-to-see-doctor-for-shortness-of-breath.webp"
 imageAlt: "Doctor assessing a patient who feels short of breath"
@@ -29,7 +29,7 @@ keyTakeaways:
 questionsToAsk: []
 faqs:
   - q: "When should I see a doctor for shortness of breath?"
-    a: "See a doctor if breathlessness is unexplained, keeps returning, occurs during normal activities, affects your sleep, or is becoming worse."
+    a: "See a doctor if breathlessness is new and unexplained, keeps coming back, happens during normal daily activities, wakes you at night or is getting worse. The cause can be the lungs, heart, blood (such as anaemia) or a medicine. Go to emergency now if it comes with chest pain, bluish lips, confusion or difficulty speaking."
   - q: "Is shortness of breath always a sign of a lung problem?"
     a: "No. Breathlessness can be caused by lung conditions such as asthma or COPD, but heart conditions, anaemia, anxiety, medications, and other problems can also contribute."
   - q: "Can anxiety cause shortness of breath?"

@@ -7,10 +7,10 @@ standfirst: "Unsure whether to see an internist or an endocrinologist for diabet
 topic: diabetes-metabolism
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-02"
+reviewedOn: "2026-11-17"
 date: "2026-10-02"
-updated: null
-lastReviewed: "2026-10-02"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/internist-or-endocrinologist-choosing-diabetes-specialist.webp"
 imageAlt: "Patient consulting a diabetes specialist about ongoing treatment options"
@@ -43,6 +43,8 @@ sources:
     url: "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
   - name: "NHS: Diabetes"
     url: "https://www.nhs.uk/conditions/diabetes/"
+  - name: "American Diabetes Association: Standards of Care in Diabetes 2026, Diagnosis and Classification"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/"
 related: [diabetes-and-prediabetes, preventive-check-ups]
 localSection: true
 cluster: 1
@@ -53,6 +55,17 @@ clusterOrder: 4
 Most people do not start by looking for a specialist. They start with a number on a lab report, a glucose reading that seemed off, or a parent who has just been diagnosed and now has a long list of questions. Then comes the practical problem: who should you actually see? For most adults with [diabetes](/conditions/diabetes-and-prediabetes/), an internist is a sound place to begin. An endocrinologist is a physician with additional training in hormones and metabolism, and there are clear situations where that training makes a real difference. Knowing which situation you are in can save you weeks of waiting.
 
 For the wider picture, see our guide on [early warning signs of diabetes and prediabetes](/health-library/diabetes-and-prediabetes-early-warning-signs-you-shouldnt-ignore/).
+
+## Quick Guide: Who Should You See?
+
+| Your situation | Who usually looks after it |
+| --- | --- |
+| Type 2 diabetes, with or without blood pressure, cholesterol or early kidney concerns | Internist |
+| Type 1 diabetes | Endocrinologist |
+| Sugar stays high despite treatment, or keeps dropping too low | Endocrinologist |
+| Insulin pump or continuous glucose monitor | Endocrinologist |
+| Diabetes in pregnancy, or planning pregnancy | Endocrinologist with the wider team |
+| Persistent vomiting, fast or deep breathing, drowsiness or confusion | Urgent care now |
 
 ## What Does an Internist Do for Diabetes?
 
