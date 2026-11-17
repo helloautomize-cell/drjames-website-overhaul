@@ -7,10 +7,10 @@ standfirst: "Kidney disease does not always announce itself with obvious symptom
 topic: kidney-liver-gut
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-08"
+reviewedOn: "2026-11-17"
 date: "2026-10-08"
-updated: null
-lastReviewed: "2026-10-08"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/kidney-health-101-warning-signs-you-shouldnt-overlook.webp"
 imageAlt: "Doctor reviewing kidney function test results with a patient"
@@ -53,6 +53,8 @@ sources:
     url: "https://www.nhs.uk/conditions/kidney-disease/"
   - name: "NIDDK: Chronic kidney disease"
     url: "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd"
+  - name: "KDIGO: 2024 Clinical Practice Guideline for Chronic Kidney Disease"
+    url: "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
 related: [kidney-problems, diabetes-and-prediabetes, high-blood-pressure]
 localSection: true
 cluster: 4

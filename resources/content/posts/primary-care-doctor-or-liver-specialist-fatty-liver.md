@@ -7,10 +7,10 @@ standfirst: "A fatty liver diagnosis does not always mean you need to see a live
 topic: kidney-liver-gut
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-12"
+reviewedOn: "2026-11-17"
 date: "2026-10-12"
-updated: null
-lastReviewed: "2026-10-12"
+updated: "2026-11-17"
+lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/primary-care-doctor-or-liver-specialist-fatty-liver.webp"
 imageAlt: "Patient meeting a liver specialist for ongoing follow up care"
@@ -36,12 +36,14 @@ faqs:
   - q: "What is the difference between a hepatologist and a gastroenterologist?"
     a: "A hepatologist focuses on liver disease. A gastroenterologist treats the whole digestive system and often manages liver conditions as well."
   - q: "Can fatty liver exist with normal liver enzymes?"
-    a: "Yes. Liver enzymes can be normal even when fat or scarring is present, so doctors consider the whole picture, not one blood test."
+    a: "Yes. Liver enzymes (ALT and AST) can be normal even when there is fat or scarring in the liver. That is why doctors do not rely on one blood test. They look at your ultrasound, your risk factors such as diabetes and weight, and a scarring score (for example FIB-4) before deciding whether you need more tests."
 sources:
   - name: "NHS: Non-alcoholic fatty liver disease"
     url: "https://www.nhs.uk/conditions/non-alcoholic-fatty-liver-disease/"
   - name: "NIDDK: NAFLD and NASH"
     url: "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash"
+  - name: "Oman Ministry of Health: Nutritional interventions for non-alcoholic fatty liver disease"
+    url: "https://moh.gov.om/en/health-promotion/health-awareness/nutritional-interventions-for-non-alcoholic-fatty-liver-diseases/"
 related: [fatty-liver]
 localSection: true
 cluster: 5
@@ -58,6 +60,15 @@ Not necessarily.
 Many people with [fatty liver](/conditions/fatty-liver/) can begin evaluation and management with a GP or internal medicine doctor. These doctors can assess common risk factors, review blood tests and imaging, and address related conditions such as obesity, diabetes, high cholesterol, and high blood pressure.
 
 A liver specialist may become important when there are signs of more advanced liver disease, uncertainty about the diagnosis, or a need for more specialised assessment.
+
+## Quick Guide: Who Should You See?
+
+| Your situation | Who usually looks after it |
+| --- | --- |
+| Fatty liver found on an ultrasound or blood test | GP or internist |
+| Fatty liver with diabetes, excess weight or high cholesterol | GP or internist, treating them together |
+| Tests suggest liver scarring, or results are unexplained or not improving | Liver specialist (hepatologist or gastroenterologist) |
+| Yellow skin or eyes, vomiting blood or black stools | Urgent care now |
 
 ## What Can a GP Do?
 
