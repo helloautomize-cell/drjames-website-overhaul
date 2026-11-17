@@ -1,19 +1,21 @@
 "use client";
 
 import Link from "next/link";
-import { useActionState, useEffect, useRef } from "react";
-import { useFormStatus } from "react-dom";
+import { useActionState, useEffect, useRef, useState, type FormEvent } from "react";
 import { requestAppointment, type BookingState } from "@/app/actions/booking";
-import { Turnstile } from "@/components/Turnstile";
 import {
   BOOKING_REASONS,
   CONSENT_TEXT,
   GUARDIAN_TEXT,
   NO_MEDICAL_NOTE,
   dateLimits,
+  readBookingForm,
+  validateBooking,
+  type FieldError,
 } from "@/lib/booking";
 import { site } from "@/lib/site-config";
-import { whatsappLink } from "@/lib/whatsapp";
+import { bookingWhatsappUrl } from "@/lib/whatsapp";
+import { pageType, track } from "@/lib/analytics";
 import { Icon } from "@/lib/icons";
 
 const FIELD_ID: Record<string, string> = {
@@ -24,26 +26,18 @@ const FIELD_ID: Record<string, string> = {
   under18: "b-u18",
   guardian_name: "b-guardian",
   consent: "b-consent",
-  turnstile: "book",
   submit: "book",
 };
 
 export const BOOK_REASONS = BOOKING_REASONS;
 
-function SubmitButton() {
-  const { pending } = useFormStatus();
-  return (
-    <button className="btn btn-p" type="submit" disabled={pending}>
-      {pending ? "Sending…" : "Request appointment"}
-    </button>
-  );
-}
-
 /**
- * Appointment request form (7.3). Server Action end to end, works
- * without JavaScript (progressive enhancement): native validation
- * first, server re-validates and re-renders with an error summary.
- * The guardian row is always in the HTML, revealed by :has().
+ * Appointment request form (7.3). With JavaScript the request opens in
+ * WhatsApp already written — the patient presses Send there, and the
+ * site sends or stores nothing itself. Without JavaScript the form
+ * posts to the Server Action, which re-validates and redirects to the
+ * same wa.me URL. The guardian row is always in the HTML, revealed by
+ * :has().
  */
 export function BookingForm({
   defaultReason,
@@ -56,20 +50,24 @@ export function BookingForm({
     requestAppointment,
     null,
   );
-  const errors = state?.errors ?? [];
-  const fatal = state?.fatal === true;
+  const [jsErrors, setJsErrors] = useState<FieldError[]>([]);
+  const [sentUrl, setSentUrl] = useState<string | null>(null);
+  const errors = jsErrors.length > 0 ? jsErrors : (state?.errors ?? []);
   const v = state?.values ?? {};
   const errRef = useRef<HTMLDivElement>(null);
-  const startedRef = useRef<HTMLInputElement>(null);
   const dateRef = useRef<HTMLInputElement>(null);
+  const sentRef = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
     if (errors.length > 0) errRef.current?.focus();
   }, [errors.length]);
 
   useEffect(() => {
-    // Fresh timestamps/limits on mount — SSG markup must not bake them.
-    if (startedRef.current) startedRef.current.value = String(Date.now());
+    if (sentUrl) sentRef.current?.focus();
+  }, [sentUrl]);
+
+  useEffect(() => {
+    // Fresh limits on mount — SSG markup must not bake them.
     if (dateRef.current) {
       const { min, max } = dateLimits();
       dateRef.current.min = min;
@@ -77,11 +75,41 @@ export function BookingForm({
     }
   }, []);
 
+  function onSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const fd = new FormData(e.currentTarget);
+    const honeypot = fd.get("website");
+    if (typeof honeypot === "string" && honeypot.trim() !== "") return;
+
+    const values = readBookingForm(fd);
+    const errs = validateBooking(values, fd.get("consent") === "on");
+    if (errs.length > 0) {
+      setJsErrors(errs);
+      return;
+    }
+    setJsErrors([]);
+
+    const url = bookingWhatsappUrl(values);
+    // Synchronous open keeps the user gesture so no popup blocker fires.
+    // The noopener feature string makes window.open return null, so the
+    // handle is severed manually instead — null then really means blocked.
+    if (window.matchMedia("(pointer: coarse)").matches) {
+      window.location.href = url;
+    } else {
+      const w = window.open(url, "_blank");
+      if (w) w.opener = null;
+      else window.location.href = url;
+    }
+    setSentUrl(url);
+    track("whatsapp_click", { page_type: pageType(), placement: "booking_form" });
+    track("generate_lead", { form_type: "booking_whatsapp" });
+  }
+
   return (
-    <form className="bform" id="book" action={action}>
+    <form className="bform" id="book" action={action} onSubmit={onSubmit}>
       {errors.length > 0 ? (
         <div className="bform-errors" role="alert" tabIndex={-1} ref={errRef}>
-          <b>{fatal ? "We could not send your request" : "Please check the form"}</b>
+          <b>Please check the form</b>
           <ul>
             {errors.map((e) => (
               <li key={e.field}>
@@ -89,26 +117,10 @@ export function BookingForm({
               </li>
             ))}
           </ul>
-          {fatal ? (
-            <div className="btns">
-              <a className="btn btn-s" href={site.phoneTel}>
-                <Icon name="phone" size={17} /> Call {site.phoneDisplay}
-              </a>
-              <a
-                className="btn wa-btn"
-                href={whatsappLink()}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                WhatsApp
-              </a>
-            </div>
-          ) : null}
         </div>
       ) : null}
 
       <input type="hidden" name="source_page" value={sourcePage} />
-      <input type="hidden" name="form_started" ref={startedRef} defaultValue="" />
       <div className="hp" aria-hidden="true">
         <label htmlFor="b-website">Website</label>
         <input id="b-website" name="website" type="text" tabIndex={-1} autoComplete="off" />
@@ -210,8 +222,56 @@ export function BookingForm({
         </span>
       </label>
       <p className="fnote">{NO_MEDICAL_NOTE}</p>
-      <Turnstile />
-      <SubmitButton />
+      {sentUrl ? (
+        <div className="info-card bform-sent" role="status" aria-live="polite">
+          <span className="ic">
+            <Icon name="check" size={24} />
+          </span>
+          <h3 tabIndex={-1} ref={sentRef}>
+            Your message is ready in WhatsApp
+          </h3>
+          <p>
+            Press Send in WhatsApp to request your appointment. Dr. James&rsquo;s team will
+            confirm your time by WhatsApp or phone.
+          </p>
+          <div className="btns">
+            <a
+              className="btn wa-btn"
+              href={sentUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Icon name="whatsapp" size={18} /> Open WhatsApp again
+            </a>
+            <button
+              type="button"
+              className="qbtn"
+              onClick={() => {
+                setSentUrl(null);
+                document.getElementById("b-name")?.focus();
+              }}
+            >
+              Edit details
+            </button>
+          </div>
+          <p>
+            No WhatsApp?{" "}
+            <a className="link" href={site.phoneTel}>
+              Call {site.phoneDisplay}
+            </a>
+          </p>
+        </div>
+      ) : (
+        <>
+          <button className="btn btn-p" type="submit">
+            <Icon name="whatsapp" size={18} /> Send on WhatsApp
+          </button>
+          <p className="fnote">
+            WhatsApp opens with your details written for you. Press Send in WhatsApp to
+            finish.
+          </p>
+        </>
+      )}
     </form>
   );
 }
