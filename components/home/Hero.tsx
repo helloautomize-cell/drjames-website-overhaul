@@ -106,7 +106,7 @@ export function Hero() {
               Head of Internal Medicine
             </div>
           </div>
-          <span className="dock-cap" aria-hidden="true">Systems he looks after</span>
+          <span className="dock-cap" aria-hidden="true">Systems I look after</span>
           <nav className="dock" aria-label="Body systems Dr. James looks after">
             {SYSTEMS.map((s) => (
               <Link key={s.name} className="tile" href={s.href} aria-label={s.label} data-l={s.label}>

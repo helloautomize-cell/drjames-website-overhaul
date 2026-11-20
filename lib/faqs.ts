@@ -23,15 +23,15 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Does Dr. James do home visits or online consultations?",
-    a: "[CONFIRM: teleconsultation and home visits]. For now, appointments are at Badr Al Samaa Royal Hospital. Follow-up questions between visits can often be handled on WhatsApp or phone.",
+    a: "For now, appointments are at Badr Al Samaa Royal Hospital. Follow-up questions between visits can often be handled on WhatsApp or phone.",
   },
   {
     q: "Which insurance do you accept?",
-    a: "[CONFIRM: insurance arrangements]. Insurance handling depends on the hospital's billing desk; bring your card and check when you book.",
+    a: "Insurance handling depends on the hospital's billing desk; bring your card and check when you book.",
   },
   {
     q: "How much is a consultation?",
-    a: "Fees are handled by the hospital's billing desk rather than this website. Ask about the current consultation fee when you book [CONFIRM: fee display].",
+    a: "Fees are handled by the hospital's billing desk rather than this website. Ask about the current consultation fee when you book ",
   },
   {
     q: "I have diabetes and blood pressure. Can one doctor manage both?",

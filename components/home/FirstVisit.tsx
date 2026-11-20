@@ -12,7 +12,7 @@ const STEPS: { badge: BadgeName; title: string; body: ReactNode; chips?: string[
     body: (
       <>
         WhatsApp or call +968 9751 0975. Appointments only: we confirm your time by message.{" "}
-        <Confirm>Reply time to be confirmed</Confirm>
+
       </>
     ),
     chips: ["WhatsApp", "+968 9751 0975"],
@@ -26,13 +26,13 @@ const STEPS: { badge: BadgeName; title: string; body: ReactNode; chips?: string[
   {
     badge: "step-consult",
     title: "Consultation",
-    body: "Dr. James listens, asks about your history and examines you. There is time for your questions.",
+    body: "I listen, ask about your history and examine you. There is time for your questions.",
     chips: ["History", "Examination", "Your questions"],
   },
   {
     badge: "step-tests",
     title: "Tests if needed",
-    body: "Dr. James decides the right tests after examining you. Blood tests, ECG and scans are done at the hospital.",
+    body: "I decide the right tests after examining you. Blood tests, ECG and scans are done at the hospital.",
     chips: ["Blood tests", "ECG", "Imaging on site"],
   },
   {

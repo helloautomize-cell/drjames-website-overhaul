@@ -88,7 +88,7 @@ export function ConditionsMosaic() {
           </h2>
           <p>
             Blood sugar, the heart, kidneys, lungs, liver, thyroid, sleep and joints are rarely
-            separate, so Dr. James looks at them together with one plan reviewed over time.
+            separate, so I look at them together with one plan reviewed over time.
           </p>
         </div>
         <Reveal as="div" className="cond-grid" threshold={0.2}>

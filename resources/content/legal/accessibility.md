@@ -24,8 +24,6 @@ The site is new and we are still improving it. Third-party embeds such as Google
 
 ## Physical access
 
-For access at the clinic itself (parking, lifts, wheelchair access at Badr Al Samaa Royal Hospital), see the Plan your visit page [CONFIRM: access details from hospital].
-
-## Feedback
+For access at the clinic itself (parking, lifts, wheelchair access at Badr Al Samaa Royal Hospital), see the Plan your visit page ## Feedback
 
 If something on this site is hard to use, tell us and we will fix it or offer the information another way. Reach us on +968 9751 0975, WhatsApp, or omanjamesp@gmail.com. Please include the page address and what went wrong.

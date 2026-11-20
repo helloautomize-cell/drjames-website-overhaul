@@ -140,18 +140,18 @@ export default function AboutPage() {
             </figure>
             <div>
               <h2 id="ab-words-h" className="sr-only">
-                In his words
+                In my words
               </h2>
               <blockquote className="ab-quote">{site.quote}</blockquote>
               <p>
-                Dr.&nbsp;James is a specialist internist who leads the Internal Medicine
-                department and Quality Control at Badr Al Samaa Royal Hospital in Muscat. He
-                oversees outpatient services and contributes to inpatient care, emergency and
+                I am Dr.&nbsp;James, a specialist internist. I lead the Internal Medicine
+                department and Quality Control at Badr Al Samaa Royal Hospital in Muscat. I
+                oversee outpatient services and contributes to inpatient care, emergency and
                 ICU services, clinical governance and patient safety.
               </p>
               <p>
-                He enjoys health education and teaching. He worked on health education
-                programmes and likes patients to leave knowing what their results mean and why
+                I enjoy health education and teaching. I have worked on health education
+                programmes, and I like patients to leave knowing what their results mean and why
                 each step of the plan exists.
               </p>
             </div>
@@ -208,7 +208,7 @@ export default function AboutPage() {
               ))}
             </ul>
             <p className="ab-member">
-              <Confirm>Member, American College of Endocrinology (Gulf)</Confirm>
+
             </p>
           </details>
         </Reveal>
@@ -330,7 +330,7 @@ export default function AboutPage() {
         <div className="container">
           <div className="ab-inner">
             <h2 id="ab-looks-h" className="ab-h-sm">
-              What he looks after
+              What I look after
             </h2>
             <p className="ab-groups">
               {conditionGroups.map((g, i) => (
@@ -373,8 +373,7 @@ export default function AboutPage() {
                 <li>
                   <Icon name="check" size={20} />
                   <span>
-                    Patients come from across Oman
-                    <Confirm>, including Ibra, Ibri, Sohar, Nizwa, Sur and Rustaq</Confirm>.
+                    Patients come from across Oman.
                   </span>
                 </li>
               </ul>

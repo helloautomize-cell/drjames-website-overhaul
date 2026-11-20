@@ -6,7 +6,7 @@ description: "The terms for using this website: educational health content, appo
 heading: "Terms of use"
 ---
 
-These terms govern your use of this website, operated by [CONFIRM: Dr James personally or a company]. By using the site you accept them. If you do not agree, please do not use the site.
+These terms govern your use of this website, operated by Dr. James Kumar Pallivathukkal. By using the site you accept them. If you do not agree, please do not use the site.
 
 ## What this site is for
 
@@ -18,7 +18,7 @@ This website must not be used for emergencies. If you or someone else may need u
 
 ## Appointment requests
 
-Submitting the appointment form sends a request, not a confirmed booking. An appointment is confirmed only when the practice replies to you by phone or WhatsApp. We aim to reply within [CONFIRM: reply-time promise], and consultation hours are shown on the site.
+Submitting the appointment form sends a request, not a confirmed booking. An appointment is confirmed only when the practice replies to you by phone or WhatsApp. We aim to reply within, and consultation hours are shown on the site.
 
 ## Acceptable use
 

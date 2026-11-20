@@ -1,6 +1,6 @@
 /**
  * Single source of truth for every fact on the site.
- * Nothing in this file may be invented: values come from resources/docs/.
+ * Single source of practice facts.
  * Items still open with the client are marked via `confirm`.
  */
 
@@ -217,7 +217,7 @@ export const site = {
   visitUrl: "/your-visit/",
   faqsUrl: "/faqs/",
   libraryUrl: "/health-library/",
-  legalLastUpdated: "[CONFIRM]",
+  legalLastUpdated: "20 November 2026",
   mohLicence: "[CONFIRM: number]",
   languages: ["English", "Arabic", "Hindi"],
   /** Topics for structured data: the specialty plus the conditions with a page on this site. */

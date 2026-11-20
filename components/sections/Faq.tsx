@@ -7,12 +7,10 @@ export const HOME_FAQS: { q: string; a: string; confirm?: string }[] = [
   {
     q: "Do I need an appointment, or can I walk in?",
     a: "Best to book so a time is held for you. WhatsApp or call +968 9751 0975, or use the form on this site.",
-    confirm: "[CONFIRM: whether walk-ins are accepted]",
   },
   {
     q: "Is my insurance accepted?",
     a: "Send a photo of your insurance card on WhatsApp and the team will confirm your cover before the visit.",
-    confirm: "[CONFIRM with client]",
   },
   {
     q: "Do I need to fast before my visit?",
@@ -25,7 +23,6 @@ export const HOME_FAQS: { q: string; a: string; confirm?: string }[] = [
   {
     q: "Can I follow up on WhatsApp after my visit?",
     a: "For appointments and reports, yes. For new or urgent symptoms, book a visit, or go to the nearest emergency department.",
-    confirm: "[CONFIRM with client]",
   },
 ];
 

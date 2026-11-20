@@ -114,11 +114,11 @@ export function MeetDrJames() {
               don&rsquo;t yet have a name.
             </p>
             <p className="dp-bio">
-              He has practised in Oman for {site.yearsInOman} years and leads internal medicine and
+              I have practised in Oman for {site.yearsInOman} years and lead internal medicine and
               quality at {site.hospital}.
             </p>
             <p className="dp-bio">
-              He is known in particular for the management of infections, from everyday ones to the
+              I am known in particular for the management of infections, from everyday ones to the
               serious, shaped by years of leading ICU and COVID-19 care.
             </p>
             <div className="sig">
@@ -234,7 +234,6 @@ export function MeetDrJames() {
                     <b>{m.title}</b>
                     <span>
                       {m.line}
-                      {m.yr === "2025" ? <Confirm>[CONFIRM source]</Confirm> : null}
                     </span>
                   </div>
                 </li>
@@ -263,7 +262,7 @@ export function MeetDrJames() {
               <div>
                 <dt>Languages</dt>
                 <dd>
-                  English <Confirm>· Malayalam · Hindi · Arabic [CONFIRM]</Confirm>
+                  English
                 </dd>
               </div>
             </dl>

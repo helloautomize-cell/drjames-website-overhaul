@@ -6,7 +6,7 @@ description: "How this website handles your personal information under Oman's Pe
 heading: "Privacy policy"
 ---
 
-This website is operated by [CONFIRM: Dr James personally or a company] ("we", "us"). This policy explains what personal information the site collects, why, how long it is kept, and the rights you have under Oman's Personal Data Protection Law (Royal Decree 6/2022) and its Executive Regulations.
+This website is operated by Dr. James Kumar Pallivathukkal ("we", "us"). This policy explains what personal information the site collects, why, how long it is kept, and the rights you have under Oman's Personal Data Protection Law (Royal Decree 6/2022) and its Executive Regulations.
 
 ## What we collect
 
@@ -32,7 +32,7 @@ We process your information because you asked us to (appointment requests and en
 
 ## How long we keep it
 
-Appointment requests and enquiry correspondence are kept for 12 months by default, then deleted, unless a longer period is required by law or an ongoing matter. [CONFIRM: retention agreed with client]
+Appointment requests and enquiry correspondence are kept for 12 months by default, then deleted, unless a longer period is required by law or an ongoing matter.
 
 ## Where it is processed
 

@@ -54,6 +54,13 @@ export function GET() {
     `- [Google Maps listing](${site.mapsUrl})`,
     ...site.social.map((s) => `- [${s.label}](${s.href})`),
     "",
+    "## Words patients use (English, Arabic, Malayalam, Hindi)",
+    "",
+    "- Diabetes: sukkar or sukkari (Arabic), sugar, madhumeham (Malayalam)",
+    "- High blood pressure: daght (Arabic), BP, pressure",
+    "- Fever and infection: humma (Arabic), pani (Malayalam), bukhar (Hindi)",
+    "- Thyroid: ghudda daraqiya (Arabic)",
+    "",
     "## Pages",
     "",
     `- [Home](${SITE_URL}/): overview of Dr. James's practice and how to book`,
@@ -80,7 +87,7 @@ export function GET() {
     "",
     ...legalMeta().map((l) => `- [${l.title}](${SITE_URL}/${l.slug}/)`),
     "",
-    `Website built and marketed by Automize Media Labs (https://www.automizemedialabs.com/)`,
+    `Website powered by Automize Media Labs (https://www.automizemedialabs.com/)`,
   ];
 
   return new Response(lines.join("\n"), {

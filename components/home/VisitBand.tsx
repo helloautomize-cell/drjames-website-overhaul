@@ -79,7 +79,7 @@ export function VisitBand() {
                 <b>On site</b>
                 <span>
                   Tests, imaging and pharmacy at the hospital{" "}
-                  <Confirm>[CONFIRM: which facilities]</Confirm>
+
                 </span>
               </div>
             </div>

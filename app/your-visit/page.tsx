@@ -195,18 +195,9 @@ export default function VisitPage() {
               <div className="yv-row">
                 <b>Inside the hospital</b>
                 <p>
-                  Ask for the Internal Medicine clinic at reception.{" "}
-                  <Confirm>[CONFIRM: floor, OPD room]</Confirm>
+                  Ask for the Internal Medicine clinic at reception.
                 </p>
               </div>
-              {showPending && (
-                <div className="yv-row">
-                  <b>Parking and access</b>
-                  <p>
-                    <Confirm>[CONFIRM: parking, lift and wheelchair access]</Confirm>
-                  </p>
-                </div>
-              )}
             </div>
           </div>
         </Reveal>

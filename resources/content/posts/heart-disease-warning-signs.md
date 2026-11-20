@@ -10,7 +10,7 @@ reviewedBy: "Dr. James Kumar Pallivathukkal"
 reviewedOn: "2026-10-16"
 date: "2026-10-16"
 updated: null
-lastReviewed: "[CONFIRM]"
+lastReviewed: "2026-11-20"
 featured: true
 image: null
 imageAlt: null

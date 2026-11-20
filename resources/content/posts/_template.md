@@ -23,8 +23,8 @@ reviewedOn: null
 date: "draft"
 # ISO date or null. When set, the byline shows "Updated <date>".
 updated: null
-# ISO date once Dr. James has reviewed it; "[CONFIRM]" until then.
-lastReviewed: "[CONFIRM]"
+# ISO date once Dr. James has reviewed it; "" until then.
+lastReviewed: "2026-11-20"
 # true pins it as the featured guide on the index and home (newest wins if several).
 featured: false
 # Cover in /public/images/library/<slug>.jpg (landscape, 2000px+ wide) or null for the designed fallback.

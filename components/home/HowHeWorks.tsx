@@ -149,7 +149,7 @@ export function HowHeWorks() {
               <h3>{p.title}</h3>
               <p>{p.line}</p>
               <span className="pm2">
-                {p.means} <Confirm />
+                {p.means}
               </span>
             </Link>
           ))}
