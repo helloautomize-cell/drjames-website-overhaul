@@ -36,7 +36,7 @@
   --color-warn-fg: #8a5a00;
 }
 :root {
-  /* Locked palette (design/handoff/drjames-styleguide.html v1.0).
+  /* Locked palette (approved style guide v1.0).
      Legacy token names kept as aliases so existing rules retint for free. */
   --paper: #f3f1eb;
   --paper-2: #fbfaf7;
@@ -2766,7 +2766,7 @@ main dd a.nowrap {
 /* ================= v2 ================= */
 
 /* Home v2: header, hero, conditions "One system", finder, dock, sheet.
-   Ported from the approved preview (design_reference.html). Every class carries
+   Ported from the approved design preview. Every class carries
    the x- prefix so it cannot collide with the legacy stylesheet. */
 .x-hdr {
   position: fixed;
@@ -7802,7 +7802,7 @@ main > .sec:not(.x-night) {
 }
 /* ===== end Health Library ===== */
 
-/* ===== Navy coin badges (design/handoff style guide) =====
+/* ===== Navy coin badges (approved style guide) =====
    Shell = orbit ring + 3D coin turn + sheen. Glyph = inline SVG placeholder
    until badge-<name>.png lands in public/icons/badges/ (see components/Badge). */
 .bcoin {
@@ -7916,7 +7916,7 @@ main > .sec:not(.x-night) {
 /* ===== end Navy coin badges ===== */
 
 /* =====================================================================
-   v3 SIGNATURE SECTIONS — ported from design/handoff/drjames-styleguide.html
+   v3 SIGNATURE SECTIONS — ported from the approved style guide
    Names adjusted to dodge legacy collisions: hx->hxo, cc->ccx, map->vmap.
    Reveal class is .on (components/site/Reveal). Coin/sheen keyframes reuse
    the .bcoin block (badge-coin/badge-sheen/badge-spin).
