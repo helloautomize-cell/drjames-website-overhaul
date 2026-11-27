@@ -30,7 +30,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const exp = experience();
   return pageMeta(
     "About Dr. James Kumar Pallivathukkal, Internist in Muscat",
-    `Dr. James Kumar Pallivathukkal is a Specialist Internist and Head of Internal Medicine at Badr Al Samaa Royal Hospital, Muscat. MSc Diabetes (Cardiff), ${exp.inMedicine} yrs.`,
+    `${site.descriptor}. ${exp.inMedicine} years in medicine, MSc Diabetes (Cardiff); ${site.roleShort} at ${site.hospital}, Muscat.`,
     "/about-dr-james/",
     { ogType: "profile" },
   );
@@ -97,7 +97,9 @@ export default function AboutPage() {
                   Pallivathukkal
                 </h1>
               </div>
-              <p className="ab-role">{site.role}.</p>
+              <p className="ab-role">
+                {site.descriptor} · {site.roleShort}, {site.hospital}
+              </p>
               <div className="ab-cta">
                 <BookButton href={site.bookUrl} />
                 <a className="cx-btn cx-btn-o" href={site.phoneTel}>
@@ -142,7 +144,11 @@ export default function AboutPage() {
               <h2 id="ab-words-h" className="sr-only">
                 In my words
               </h2>
-              <blockquote className="ab-quote">{site.quote}</blockquote>
+              <blockquote className="ab-quote">
+                <span className="ab-qm" aria-hidden="true">&ldquo;</span>
+                {site.reflection}
+                <cite>{site.name}</cite>
+              </blockquote>
               <p>
                 I am Dr.&nbsp;James, a specialist internist. I lead the Internal Medicine
                 department and Quality Control at Badr Al Samaa Royal Hospital in Muscat. I

@@ -23,6 +23,8 @@ export function GET() {
     "",
     `> ${site.title} at ${site.hospital}, ${site.address.street}, ${site.address.city}, ${site.address.country}.`,
     `> Consultations: ${site.hours}; ${site.hoursClosed}. Appointments by phone (${site.phoneDisplay}) or WhatsApp (${site.whatsapp}).`,
+    `- Described as: ${site.descriptor}`,
+    `- Commitment (his words): ${site.commitment.line}`,
     "",
     `${site.name} provides internal medicine for adults in Muscat: diabetes and metabolic health, heart and blood pressure risk, the management of infections, kidneys, lungs, liver and gut, thyroid, sleep and energy, joints and care for older adults, looked after together by one senior physician.`,
     "",

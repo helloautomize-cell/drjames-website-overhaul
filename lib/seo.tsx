@@ -49,6 +49,12 @@ export function pageMeta(
       // segments when openGraph is set per page
       images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, type: "image/png" }],
     },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [`${SITE_URL}/opengraph-image`],
+    },
   };
 }
 
@@ -108,6 +114,8 @@ const specialties = [
   "https://schema.org/Geriatric",
 ];
 
+const physicianDescription = `${site.descriptor} in Muscat, Oman. ${site.commitment.line} ${site.title}. ${site.role}.`;
+
 /** The doctor as a person: credentials, role and profiles. */
 export const physicianNode = {
   "@type": "Person" as const,
@@ -116,7 +124,8 @@ export const physicianNode = {
   alternateName: [site.logoName, site.shortName],
   honorificPrefix: "Dr.",
   jobTitle: `Specialist Internist; ${site.roleShort} and Head of Quality Control`,
-  description: `${site.title}. ${site.role}.`,
+  slogan: site.commitment.line,
+  description: physicianDescription,
   url: `${SITE_URL}${site.profileUrl}`,
   image: `${SITE_URL}/images/doctor/d04-headshot.jpg`,
   // his own profiles and the Google Maps listing

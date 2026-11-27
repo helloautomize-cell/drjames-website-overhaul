@@ -9,6 +9,7 @@ export function SiteFooter() {
     <footer className="foot" data-header="dark">
       <div className="fcol main">
         <LogoHorizontal white />
+        <p className="fcommit">{site.commitment.line}</p>
         <p>
           {site.address.hospital},<br />
           {site.address.street}, {site.address.city}, {site.address.country}

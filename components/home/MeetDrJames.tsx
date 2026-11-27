@@ -146,6 +146,10 @@ export function MeetDrJames() {
                 <span>degrees</span>
               </div>
             </div>
+            <blockquote className="dp-quote">
+              <p><span className="dp-qm" aria-hidden="true">&ldquo;</span>{site.reflection}</p>
+              <footer>{site.name}</footer>
+            </blockquote>
           </div>
 
           <div className="chap">

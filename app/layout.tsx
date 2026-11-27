@@ -80,7 +80,7 @@ gtag("js", new Date());
         <Script id="vercel-web-analytics" strategy="afterInteractive">
           {`window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};`}
         </Script>
-        <Script src="/_vercel/insights/script.js" strategy="afterInteractive" />
+        {process.env.VERCEL ? <Script src="/_vercel/insights/script.js" strategy="afterInteractive" /> : null}
       </body>
     </html>
   );

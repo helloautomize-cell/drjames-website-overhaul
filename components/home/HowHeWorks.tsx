@@ -154,6 +154,12 @@ export function HowHeWorks() {
             </Link>
           ))}
         </Reveal>
+        <div className="hw-close">
+          <p className="hw-close-line">&ldquo;{site.commitment.signedLine}&rdquo;</p>
+          <p className="hw-close-by">
+            <b>{site.name}</b>
+          </p>
+        </div>
       </div>
     </>
   );

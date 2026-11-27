@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import { Hero } from "@/components/home/Hero";
+import { Commitment } from "@/components/home/Commitment";
 import { RightDoctor } from "@/components/home/RightDoctor";
 import { HowHeWorks } from "@/components/home/HowHeWorks";
 import { MeetDrJames } from "@/components/home/MeetDrJames";
@@ -27,16 +28,13 @@ import {
   faqPageNode,
 } from "@/lib/seo";
 const HOME_TITLE = `${site.name} | Internal Medicine, Muscat`;
+const HOME_DESCRIPTION = `Head of Internal Medicine, ${site.hospital}, Muscat. ${site.commitment.line}`;
 
 // experience years are calculated — re-render at most once a day so they
 // roll over on 1 January without a rebuild
 export const revalidate = 86400;
 
-export const metadata: Metadata = pageMeta(
-  HOME_TITLE,
-  "Dr. James Kumar Pallivathukkal, Specialist in Internal Medicine and Diabetes at Badr Al Samaa Royal Hospital, Muscat. Book by phone or WhatsApp.",
-  "/",
-);
+export const metadata: Metadata = pageMeta(HOME_TITLE, HOME_DESCRIPTION, "/");
 
 export default function Home() {
   return (
@@ -60,6 +58,7 @@ export default function Home() {
         ]}
       />
       <Hero />
+      <Commitment />
       <ConditionsMosaic />
       <RightDoctor />
       <HowHeWorks />

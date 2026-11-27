@@ -5,8 +5,8 @@
  */
 
 const graduationYear = 2002;
-// Dr. James, 17 Nov 2026: 24 years in medicine and 16 in Oman in 2026. Both
-// counts are calculated and go up by one every 1 January.
+// Dr. James, 17 Nov 2026: both counts are calculated and go up by one every
+// 1 January.
 const omanSince = 2010;
 
 /**
@@ -165,6 +165,30 @@ export const site = {
   ],
   quote:
     "Every patient deserves not only the right treatment but also the right understanding of their health. My goal is to empower patients through knowledge, prevention, and personalized care so they can live healthier and more fulfilling lives.",
+  // Dr. James, 27 Nov 2026: his own wording. Do not paraphrase.
+  commitment: {
+    eyebrow: "The commitment",
+    heading: "Excellence, in every part of your care.",
+    items: [
+      {
+        title: "Excellent medical care",
+        proof: () => `${site.yearsInMedicine} years in medicine, ${site.yearsInOman} of them in Oman.`,
+      },
+      {
+        title: "Excellent diabetes care",
+        proof: () => "MSc Diabetes, Cardiff University, UK.",
+      },
+      {
+        title: "Excellent internal medicine",
+        proof: () => `Head of Internal Medicine, ${site.hospital}, Muscat.`,
+      },
+    ],
+    line: "Committed to excellence in medical care, diabetes care and internal medicine.",
+    signedLine: "My commitment: excellent medical care, excellent diabetes care, excellent internal medicine.",
+  },
+  descriptor: "Clinically skilled diagnostician and physician",
+  reflection:
+    "Years in medicine have taught me to be slower to judge and harder to rush, and more interested in who a patient is becoming than in who they have been.",
   // REVISIT: confirm address and coordinates against the new Maps pin (Oct 2026)
   address: {
     hospital: "Badr Al Samaa Royal Hospital",

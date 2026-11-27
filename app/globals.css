@@ -4275,6 +4275,7 @@ main > section ~ section:not(#conditions):not(.x-night) {
 .hfaq summary {
   min-height: 0;
   padding: 26px 60px 26px 0;
+  background: var(--pearl);
   font: 500 24px/1.25 var(--serif);
   letter-spacing: -.005em;
   color: var(--ink);
@@ -9430,6 +9431,7 @@ main > .sec:not(.x-night) {
 }
 .dp-story {
   padding: 40px 24px 96px 64px;
+  background: var(--night);
 }
 .chap {
   padding: 56px 0;
@@ -10250,4 +10252,249 @@ main > .sec:not(.x-night) {
 .ab-groups a:focus-visible {
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+/* ---------- commitment band, reflective quote and closing line ---------- */
+#main > section.cmtt {
+  content-visibility: visible;
+  contain-intrinsic-size: none;
+}
+.cmtt {
+  --cmtt-pearl: #f3f5f1;
+  --cmtt-ink: var(--color-ink, #0f2236);
+  --cmtt-muted: var(--color-ink-2, #4a5f72);
+  --cmtt-gold: var(--color-sand, #c29a5b);
+  background: var(--cmtt-pearl);
+  color: var(--cmtt-ink);
+  padding-block: clamp(72px, 9vw, 128px);
+}
+.cmtt-head {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  max-width: 800px;
+  margin-inline: auto;
+  text-align: center;
+}
+.cmtt-eyebrow {
+  font: 600 12px/1.3 var(--sans);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cmtt-ink);
+}
+.cmtt-head h2 {
+  margin: 0;
+  font-size: clamp(34px, 4vw, 54px);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  color: var(--cmtt-ink);
+}
+.cmtt-rule {
+  width: 120px;
+  height: 1px;
+  margin-top: 6px;
+  background: var(--cmtt-gold);
+}
+.cmtt-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1120px;
+  margin: clamp(38px, 5vw, 56px) auto 0;
+  padding: 0;
+}
+.cmtt-list > li {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  column-gap: 16px;
+  align-content: start;
+  padding: 4px 34px 0;
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.55s var(--ease),
+    transform 0.55s var(--ease);
+}
+.cmtt-list > li + li {
+  border-left: 1px solid rgba(194, 154, 91, 0.32);
+}
+.cmtt-list > li:first-child {
+  padding-left: 0;
+}
+.cmtt-list > li:last-child {
+  padding-right: 0;
+}
+.cmtt-list.on > li {
+  opacity: 1;
+  transform: none;
+}
+.cmtt-list.on > li:nth-child(2) {
+  transition-delay: 0.1s;
+}
+.cmtt-list.on > li:nth-child(3) {
+  transition-delay: 0.2s;
+}
+.cmtt-mark {
+  width: 36px;
+  height: 36px;
+  margin-top: 1px;
+  border: 1px solid rgba(194, 154, 91, 0.55);
+  border-radius: 50%;
+  color: var(--cmtt-gold);
+  display: grid;
+  place-items: center;
+}
+.cmtt-copy {
+  min-width: 0;
+}
+.cmtt-title {
+  margin: 0;
+  font: 400 20px/1.3 var(--serif);
+  letter-spacing: -0.005em;
+  color: var(--cmtt-ink);
+}
+.cmtt-proof {
+  margin: 7px 0 0;
+  font: 400 14px/1.55 var(--sans);
+  color: var(--cmtt-muted);
+}
+.cmtt-sig {
+  margin: 38px 0 0;
+  font: italic 400 16px/1.5 var(--serif);
+  color: var(--cmtt-muted);
+  text-align: center;
+}
+@media (max-width: 1023px) {
+  .cmtt-list > li {
+    column-gap: 13px;
+    padding-inline: 20px;
+  }
+  .cmtt-list > li:first-child {
+    padding-left: 0;
+  }
+  .cmtt-list > li:last-child {
+    padding-right: 0;
+  }
+}
+@media (max-width: 639px) {
+  .cmtt-list {
+    grid-template-columns: 1fr;
+    margin-top: 36px;
+  }
+  .cmtt-list > li,
+  .cmtt-list > li:first-child,
+  .cmtt-list > li:last-child {
+    padding: 22px 0;
+  }
+  .cmtt-list > li:first-child {
+    padding-top: 0;
+  }
+  .cmtt-list > li:last-child {
+    padding-bottom: 0;
+  }
+  .cmtt-list > li + li {
+    border-left: 0;
+    border-top: 1px solid rgba(194, 154, 91, 0.32);
+  }
+}
+@media (prefers-reduced-motion: reduce), (scripting: none) {
+  .cmtt-list > li {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* signed close after the four working principles */
+.hw-close {
+  max-width: 560px;
+  margin: clamp(48px, 6vw, 76px) 0 clamp(72px, 8vw, 104px);
+}
+.hw-close::before {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 1px;
+  margin-bottom: 24px;
+  background: var(--color-sand, #c29a5b);
+}
+.hw-close-line {
+  margin: 0;
+  font: italic 400 clamp(24px, 2.4vw, 34px) / 1.32 var(--serif);
+  letter-spacing: -0.01em;
+  color: var(--color-ink, #0f2236);
+  text-wrap: pretty;
+}
+.hw-close-by {
+  margin: 18px 0 0;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+.hw-close-by b {
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* hero name line: Muscat is dropped only on narrow mobile widths */
+.hxo-name-line {
+  display: block;
+  min-width: 0;
+}
+@media (max-width: 480px) {
+  .hxo-place {
+    display: none;
+  }
+  .hxo h1.eyebrow::before {
+    display: none;
+  }
+}
+
+/* reflective pull quote in the dark profile chapter */
+.dp-quote {
+  max-width: 620px;
+  margin: 34px 0 0;
+}
+.dp-quote p {
+  margin: 0;
+  font: italic 400 clamp(26px, 2.45vw, 34px) / 1.32 var(--serif);
+  letter-spacing: -0.01em;
+  color: #fff;
+  text-wrap: pretty;
+}
+.dp-qm {
+  color: var(--gold-2);
+  font-size: 1.2em;
+  line-height: 0;
+  margin-right: 0.04em;
+}
+.dp-quote footer {
+  margin-top: 14px;
+  font: 600 13px/1.45 var(--sans);
+  color: var(--muted-navy);
+}
+
+/* attribution for the opening pull quote on About */
+.ab-qm {
+  color: var(--color-sand, #c29a5b);
+  font-size: 1.15em;
+  line-height: 0;
+  margin-right: 0.04em;
+}
+.ab-quote cite {
+  display: block;
+  margin-top: 14px;
+  font: 600 13px/1.5 var(--sans);
+  font-style: normal;
+  color: var(--ink-2);
+}
+
+/* commitment line in the footer brand block */
+.fcommit {
+  max-width: 36ch;
+  margin: 12px 0 18px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--on-dark-2);
 }

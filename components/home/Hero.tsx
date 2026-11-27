@@ -52,7 +52,7 @@ export function Hero() {
           </span>
           <br />
           <h1 id="hero-h" className="eyebrow">
-            {site.name} · Internal Medicine and Diabetes, Muscat
+            <span className="hxo-name-line">{site.name} · {site.descriptor}<span className="hxo-place">, Muscat</span></span>
           </h1>
           <p className="hxo-h1">
             <span className="sr-only">A physician who sees the whole picture.</span>
