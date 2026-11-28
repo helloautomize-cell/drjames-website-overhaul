@@ -6304,6 +6304,101 @@ main > .sec:not(.x-night) {
   text-transform: uppercase;
   color: var(--mist);
 }
+/* ---------- designed cover (article illustration + banner, no photo) ---------- */
+.gd-cover {
+  container-type: inline-size;
+}
+.gd-cv {
+  flex-direction: row;
+  gap: 0;
+  background: radial-gradient(120% 140% at 82% 50%, var(--night-2) 0%, var(--night) 62%);
+}
+.gd-cv-text {
+  display: none;
+}
+.gd-cv-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44cqi;
+  max-width: 132px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold-lt);
+  color: var(--gold-lt);
+  background: rgba(10, 28, 46, 0.55);
+}
+.gd-cv-art svg {
+  width: 70%;
+  height: 70%;
+}
+.gd-cv-art .ac {
+  stroke: var(--lagoon);
+}
+.gd-cv-orbit {
+  position: absolute;
+  inset: -9px;
+  border-radius: 50%;
+  border: 1px dashed var(--line-n);
+}
+@container (min-width: 560px) {
+  .gd-cv {
+    justify-content: space-between;
+    padding: 0 7cqi;
+    gap: 6cqi;
+  }
+  .gd-cv-text {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4cqi;
+    max-width: 58%;
+    text-align: left;
+  }
+  .gd-cv-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font: 600 clamp(11px, 1.15cqi, 13px)/1.2 var(--sans);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold-lt);
+  }
+  .gd-cv-eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: var(--gold-lt);
+  }
+  .gd-cv-line {
+    font: 400 clamp(22px, 3.9cqi, 44px)/1.15 var(--serif);
+    color: var(--on-navy);
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  .gd-cv-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .gd-cv-chips span {
+    font: 500 clamp(11px, 1.2cqi, 14px)/1 var(--sans);
+    color: var(--mist);
+    padding: 0.6em 1em;
+    border: 1px solid var(--line-n);
+    border-radius: 999px;
+    background: rgba(22, 40, 62, 0.6);
+  }
+  .gd-cv-art {
+    flex: none;
+    width: 27cqi;
+    max-width: 300px;
+  }
+  .gd-cv-orbit {
+    inset: -16px;
+  }
+}
 /* ---------- index masthead ---------- */
 .hl-hero {
   padding: 120px 0 40px;

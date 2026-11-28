@@ -4,7 +4,14 @@
  */
 export const CONDITION_GUIDES: Record<string, string[]> = {
   allergies: ["asthma-symptoms-triggers-relief", "still-short-of-breath-with-inhaler"],
-  anaemia: ["normal-thyroid-test-still-feel-unwell"],
+  anaemia: [
+    "anaemia-causes-symptoms-diagnosis-treatment",
+    "iron-deficiency-anaemia-causes-symptoms-treatment",
+    "vitamin-b12-deficiency-anaemia-signs-tests-treatment",
+    "iron-ferritin-tibc-tests-explained",
+    "stool-test-for-anaemia",
+    "haemoglobinopathies-thalassaemia-sickle-cell",
+  ],
   "asthma-and-breathing": [
     "asthma-symptoms-triggers-relief",
     "still-short-of-breath-with-inhaler",

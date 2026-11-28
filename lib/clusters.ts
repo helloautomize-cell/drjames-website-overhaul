@@ -1,7 +1,8 @@
 import type { PostMeta } from "./content";
+import { MAX_CLUSTER_ORDER } from "./cluster-limits";
 
 /**
- * The 10 guide-series clusters (content calendar order). Each cluster is one
+ * The guide-series clusters (content calendar order). Each cluster is one
  * pillar guide with its five support guides; the three older guides carry no
  * cluster and stay standalone.
  */
@@ -16,13 +17,19 @@ export const CLUSTERS = [
   { n: 8, name: "Asthma and breathing" },
   { n: 9, name: "Obesity and weight management" },
   { n: 10, name: "Abdominal pain and gastritis" },
+  { n: 11, name: "Anaemia" },
+  { n: 12, name: "Diabetes treatment" },
+  { n: 13, name: "Cholesterol and lipids" },
+  { n: 14, name: "Thyroid treatment and follow-up" },
+  { n: 15, name: "Kidney tests and urinary infections" },
+  { n: 16, name: "Liver tests and jaundice" },
 ] as const;
 
 export type Cluster = {
   n: number;
   name: string;
   pillar: PostMeta;
-  /** Up to five support guides in calendar order (clusterOrder 1-5). */
+  /** Support guides in calendar order (by clusterOrder). */
   supports: PostMeta[];
 };
 
@@ -46,10 +53,11 @@ export function clusterPosts(posts: PostMeta[]): Cluster[] {
     const supports = members
       .filter((p) => p.role === "support")
       .sort((a, b) => (a.clusterOrder ?? 99) - (b.clusterOrder ?? 99));
-    if (pillars.length !== 1 || supports.length < 1 || supports.length > 5) {
+    // A pillar may go live before its supports (staggered publishing).
+    if (pillars.length !== 1 || supports.length > MAX_CLUSTER_ORDER) {
       throw new Error(
         `Health Library cluster ${c.n} (${c.name}) must have exactly 1 pillar ` +
-          `and 1 to 5 support guides; found ${pillars.length} pillar(s) and ` +
+          `and at most ${MAX_CLUSTER_ORDER} support guides; found ${pillars.length} pillar(s) and ` +
           `${supports.length} support(s) [${members.map((m) => m.slug).join(", ")}].`,
       );
     }
