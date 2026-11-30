@@ -8,8 +8,8 @@ topic: whole-person
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
 reviewedOn: "2026-11-20"
-date: "2026-11-30"
-updated: "2026-11-30"
+date: "2026-10-22"
+updated: "2026-10-22"
 lastReviewed: "2026-11-20"
 featured: false
 image: null
