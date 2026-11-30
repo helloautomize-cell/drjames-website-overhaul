@@ -6313,7 +6313,8 @@ main > .sec:not(.x-night) {
   gap: 0;
   background: radial-gradient(120% 140% at 82% 50%, var(--night-2) 0%, var(--night) 62%);
 }
-.gd-cv-text {
+.gd-cv-text,
+.gd-cv-chips {
   display: none;
 }
 .gd-cv-art {
@@ -6351,7 +6352,8 @@ main > .sec:not(.x-night) {
     text-align: left;
   }
   .gd-coverfig .gd-cv-eyebrow {
-    font: 600 10px/1.2 var(--sans);
+    white-space: nowrap;
+    font: 600 9px/1.2 var(--sans);
     letter-spacing: 0.16em;
     text-transform: uppercase;
     color: var(--gold-lt);
@@ -6414,6 +6416,7 @@ main > .sec:not(.x-night) {
     text-wrap: balance;
   }
   .gd-cv-chips {
+    position: relative;
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
