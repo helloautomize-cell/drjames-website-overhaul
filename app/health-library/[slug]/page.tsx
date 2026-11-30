@@ -22,6 +22,7 @@ import {
   postDoc,
   publishedPostMeta,
   withHeadingIds,
+  unlinkUnpublished,
 } from "@/lib/content";
 import { allConditions, conditionUrl } from "@/lib/conditions";
 import {
@@ -87,7 +88,8 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const doc = await postDoc(slug);
   if (!doc || (!isPublished(doc) && IS_PROD)) notFound();
 
-  const { html, headings } = withHeadingIds(doc.html);
+  const live = new Set(publishedPostMeta().map((p) => p.slug));
+  const { html, headings } = withHeadingIds(unlinkUnpublished(doc.html, live));
   const url = guideUrl(slug);
   const absUrl = `${SITE_URL}${url}`;
   const topic = topicOf(doc);

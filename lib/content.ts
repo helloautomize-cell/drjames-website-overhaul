@@ -14,6 +14,7 @@ import path from "node:path";
 import matter from "gray-matter";
 import { z } from "zod";
 import { site } from "./site-config";
+import { MAX_CLUSTER, MAX_CLUSTER_ORDER } from "./cluster-limits";
 import { unified, type Plugin } from "unified";
 import remarkParse from "remark-parse";
 import remarkDirective from "remark-directive";
@@ -120,12 +121,18 @@ const postFrontmatter = baseFrontmatter
     /** Condition slugs; the first is the guide's main condition. */
     related: z.array(z.string()).min(1).max(6),
     localSection: z.boolean().default(true),
-    /** Guide-series cluster number (1-10); null for standalone guides. */
-    cluster: z.number().int().min(1).max(10).nullable().default(null),
+    /** Guide-series cluster number (see lib/clusters.ts); null for standalone guides. */
+    cluster: z.number().int().min(1).max(MAX_CLUSTER).nullable().default(null),
     /** Role inside the cluster: the pillar guide or one of its supports. */
     role: z.enum(["pillar", "support"]).nullable().default(null),
-    /** Position inside the cluster: 0 for the pillar, 1-5 for supports. */
-    clusterOrder: z.number().int().min(0).max(5).nullable().default(null),
+    /** Position inside the cluster: 0 for the pillar, then the supports in order. */
+    clusterOrder: z.number().int().min(0).max(MAX_CLUSTER_ORDER).nullable().default(null),
+    /** Designed cover (no photo): article illustration key from lib/cover-art.tsx. */
+    coverArt: z.string().nullable().default(null),
+    /** Designed cover banner line, taken from the approved article text. */
+    coverLine: z.string().max(80).nullable().default(null),
+    /** Designed cover: up to three short labels from the article. */
+    coverChips: z.array(z.string().max(24)).max(3).default([]),
   })
   .superRefine((v, ctx) => {
     if (v.image && !v.imageAlt) {
@@ -355,4 +362,16 @@ export function withHeadingIds(html: string): {
     return `<h2 id="${id}">${inner}</h2>`;
   });
   return { html: out, headings };
+}
+
+/**
+ * Guides go live a few at a time, so a guide can link to a sibling that is
+ * not published yet. Those links render as plain text until the target is
+ * live, so the site never shows a broken internal link.
+ */
+export function unlinkUnpublished(html: string, published: Set<string>): string {
+  return html.replace(
+    /<a href="\/health-library\/([a-z0-9-]+)\/(?:#[^"]*)?"[^>]*>([\s\S]*?)<\/a>/g,
+    (whole, slug: string, text: string) => (published.has(slug) ? whole : text),
+  );
 }
