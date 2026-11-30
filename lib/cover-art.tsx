@@ -67,12 +67,7 @@ export const coverArt: Record<string, ReactNode> = {
   // Haemoglobinopathies: a DNA strand beside a round and a sickle cell.
   "hb-genes": (
     <>
-      <path d="M30 20c16 10 16 22 0 32s-16 22 0 32 16 22 0 14" />
-      <path d="M46 20c-16 10-16 22 0 32s16 22 0 32-16 22 0 14" />
-      <path className="ac" d="M32 30h12M32 74h12M33 52h10" />
-      <ellipse cx="82" cy="44" rx="13" ry="8.5" />
-      <ellipse cx="82" cy="44" rx="5" ry="2.6" />
-      <path d="M70 84c6-12 22-14 30-6-10-2-20 2-24 12z" />
+      <path d="M28 20c16 13 16 27 0 40s-16 27 0 40" /><path d="M44 20c-16 13-16 27 0 40s16 27 0 40" /><path className="ac" d="M30 30h12M30 50h12M30 70h12M30 90h12" /><ellipse cx="82" cy="44" rx="13" ry="8.5" /><ellipse cx="82" cy="44" rx="5" ry="2.6" /><path d="M70 84c6-12 22-14 30-6-10-2-20 2-24 12z" />
     </>
   ),
   // Diabetes treatment: a glucose meter, a tablet and a pen.
@@ -138,11 +133,7 @@ export const coverArt: Record<string, ReactNode> = {
   // Lp(a): an inherited particle with its tail, beside a gene.
   "lpa-particle": (
     <>
-      <circle cx="54" cy="58" r="22" />
-      <circle cx="54" cy="58" r="12" />
-      <path className="ac" d="M74 48c8-6 10 4 16-2s10 4 14-2" />
-      <path d="M22 94c6-6 12 6 18 0s12 6 18 0" />
-      <path d="M22 102c6-6 12 6 18 0s12 6 18 0" />
+      <circle cx="54" cy="50" r="22" /><circle cx="54" cy="50" r="12" /><path className="ac" d="M74 40c8-6 10 4 16-2s10 4 14-2" /><path d="M30 92c6-8 12-8 18 0s12 8 18 0 12-8 18 0" /><path d="M30 92c6 8 12 8 18 0s12-8 18 0 12 8 18 0" />
     </>
   ),
   // ApoB: particles, each carrying one marker.
@@ -170,38 +161,25 @@ export const coverArt: Record<string, ReactNode> = {
   // Thyroid follow-up: the thyroid with a calendar.
   "thyroid-calendar": (
     <>
-      <path d="M44 34c-10-10-24-2-22 14 2 14 10 24 18 22 6-2 6-10 10-14h8c4 4 4 12 10 14 8 2 16-8 18-22 2-16-12-24-22-14" />
-      <rect x="62" y="70" width="38" height="32" rx="6" />
-      <path d="M62 80h38M72 66v8M90 66v8" />
-      <path className="ac" d="M72 90l6 6 12-12" />
+      <g transform="translate(-6 -4) scale(0.78)"><path d="M57 60c-2-14-8-26-16-28-8-2-14 8-14 22 0 14 6 26 14 26 8 0 14-10 16-20z" /><path d="M63 60c2-14 8-26 16-28 8-2 14 8 14 22 0 14-6 26-14 26-8 0-14-10-16-20z" /><path d="M56 66h8M60 14v22" /><path className="ac" d="M55 20h10M55 28h10" /></g><rect x="62" y="70" width="38" height="32" rx="6" /><path d="M62 80h38M72 66v8M90 66v8" /><path className="ac" d="M72 90l6 6 12-12" />
     </>
   ),
   // Levothyroxine: a tablet and a glass of water.
   "tablet-water": (
     <>
-      <path d="M26 32h34l-5 64H31z" />
-      <path className="ac" d="M29 54h28" />
-      <circle cx="84" cy="56" r="16" />
-      <path d="M72 66l24-20" />
-      <path className="ac" d="M76 92h20M86 82v20" />
+      <path d="M26 32h34l-5 64H31z" /><path className="ac" d="M29 54h28" /><circle cx="84" cy="50" r="16" /><path d="M72 60l24-20" /><circle cx="86" cy="90" r="10" /><path className="ac" d="M86 84v6l4 3" />
     </>
   ),
   // Overactive thyroid: three treatment paths.
   "thyroid-three": (
     <>
-      <path d="M44 26c-8-8-20-2-18 10 2 10 8 18 14 16 4-1 5-7 8-10h6c3 3 4 9 8 10 6 2 12-6 14-16 2-12-10-18-18-10" />
-      <path d="M57 56v14" />
-      <path className="ac" d="M57 70L32 96M57 70v28M57 70l25 26" />
-      <circle cx="32" cy="98" r="3" />
-      <circle cx="57" cy="100" r="3" />
-      <circle cx="82" cy="98" r="3" />
+      <g transform="translate(19 -6) scale(0.68)"><path d="M57 60c-2-14-8-26-16-28-8-2-14 8-14 22 0 14 6 26 14 26 8 0 14-10 16-20z" /><path d="M63 60c2-14 8-26 16-28 8-2 14 8 14 22 0 14-6 26-14 26-8 0-14-10-16-20z" /><path d="M56 66h8M60 14v22" /><path className="ac" d="M55 20h10M55 28h10" /></g><path d="M60 62v8" /><path className="ac" d="M60 70L34 96M60 70v28M60 70l26 26" /><circle cx="34" cy="98" r="3" /><circle cx="60" cy="100" r="3" /><circle cx="86" cy="98" r="3" />
     </>
   ),
   // Thyroiditis: an inflamed thyroid.
   "thyroid-inflamed": (
     <>
-      <path d="M46 44c-12-12-28-2-26 16 2 16 12 28 22 26 7-2 7-12 12-16h10c5 4 5 14 12 16 10 2 20-10 22-26 2-18-14-28-26-16" />
-      <path className="ac" d="M60 22v-8M40 26l-5-6M80 26l5-6M28 36l-7-3M92 36l7-3" />
+      <g transform="translate(0 8)"><path d="M57 60c-2-14-8-26-16-28-8-2-14 8-14 22 0 14 6 26 14 26 8 0 14-10 16-20z" /><path d="M63 60c2-14 8-26 16-28 8-2 14 8 14 22 0 14-6 26-14 26-8 0-14-10-16-20z" /><path d="M56 66h8M60 14v22" /><path className="ac" d="M55 20h10M55 28h10" /></g><path className="ac" d="M24 52l-8-3M96 52l8-3M28 34l-6-6M92 34l6-6M30 90l-7 4M90 90l7 4" />
     </>
   ),
   // Repeat thyroid tests: a calendar and a test tube.
@@ -217,10 +195,7 @@ export const coverArt: Record<string, ReactNode> = {
   // Kidney tests: a kidney and a sample tube.
   "kidney-tube": (
     <>
-      <path d="M46 24c18-8 36 4 36 28s-14 36-30 32c-9-2-9-12-16-16-7-4-11-11-9-20 2-12 9-20 19-24z" />
-      <path className="ac" d="M52 54c-6 0-10 4-12 8" />
-      <path d="M90 50v36a7 7 0 0 0 14 0V50M86 50h22" />
-      <path className="ac" d="M90 74h14" />
+      <g transform="translate(-10 0) scale(0.95)"><path d="M66 22c-18-4-36 10-36 34s14 40 34 40c14 0 20-10 18-18-2-8-10-10-10-18s8-10 10-18c2-10-6-18-16-20z" /></g><path className="ac" d="M64 60c8 2 10 10 8 20" /><path d="M90 50v36a7 7 0 0 0 14 0V50M86 50h22" /><path className="ac" d="M90 74h14" />
     </>
   ),
   // Low eGFR and CKD stages: a gauge pointing low.
@@ -236,36 +211,25 @@ export const coverArt: Record<string, ReactNode> = {
   // UTI: the bladder with bacteria.
   "bladder-bacteria": (
     <>
-      <path d="M38 40c8-8 36-8 44 0 8 10 6 30-6 40-6 5-8 10-9 16H53c-1-6-3-11-9-16-12-10-14-30-6-40z" />
-      <rect className="ac" x="46" y="52" width="12" height="6" rx="3" transform="rotate(-20 52 55)" />
-      <rect className="ac" x="62" y="60" width="12" height="6" rx="3" transform="rotate(25 68 63)" />
-      <rect className="ac" x="52" y="68" width="12" height="6" rx="3" transform="rotate(-5 58 71)" />
+      <path d="M60 34c-17 0-28 11-28 26 0 13 9 22 20 26l2 12h12l2-12c11-4 20-13 20-26 0-15-11-26-28-26z" /><path d="M42 40L34 24M78 40l8-16" /><rect className="ac" x="46" y="52" width="12" height="6" rx="3" transform="rotate(-20 52 55)" /><rect className="ac" x="62" y="58" width="12" height="6" rx="3" transform="rotate(25 68 61)" /><rect className="ac" x="53" y="68" width="12" height="6" rx="3" transform="rotate(-5 59 71)" />
     </>
   ),
   // Recurrent UTI: the bladder circled by returning arrows.
   "bladder-cycle": (
     <>
-      <path d="M46 46c6-6 22-6 28 0 5 7 4 20-4 26-4 3-5 7-6 11h-8c-1-4-2-8-6-11-8-6-9-19-4-26z" />
-      <path className="ac" d="M24 60a36 36 0 0 1 60-27M96 60a36 36 0 0 1-60 27" />
-      <path className="ac" d="M80 26l5 7-8 2M40 94l-5-7 8-2" />
+      <g transform="translate(15 15) scale(0.75)"><path d="M60 34c-17 0-28 11-28 26 0 13 9 22 20 26l2 12h12l2-12c11-4 20-13 20-26 0-15-11-26-28-26z" /><path d="M42 40L34 24M78 40l8-16" /></g><path className="ac" d="M22 60a38 38 0 0 1 62-30M98 60a38 38 0 0 1-62 30" /><path className="ac" d="M78 24l7 6-8 3M42 96l-7-6 8-3" />
     </>
   ),
   // Liver function tests: the liver and a report.
   "liver-report": (
     <>
-      <path d="M18 50c10-12 38-16 66-10 6 1 8 8 4 14-9 15-27 28-42 30-13 2-27-5-31-16-2-7-1-13 3-18z" />
-      <rect x="70" y="60" width="32" height="40" rx="5" />
-      <path d="M78 56h16v8H78z" />
-      <path className="ac" d="M77 74h18M77 82h12M77 90h16" />
+      <g transform="translate(-6 -6) scale(0.9)"><path d="M18 48c2-12 20-18 44-18 18 0 34 4 40 10 4 4 2 10-4 14-12 10-28 20-46 24-16 4-30-2-34-14-1-6-1-11 0-16z" /></g><rect x="70" y="60" width="32" height="40" rx="5" /><path d="M78 56h16v8H78z" /><path className="ac" d="M77 74h18M77 82h12M77 90h16" />
     </>
   ),
   // GGT: a sample tube with a raised level.
   "ggt-tube": (
     <>
-      <path d="M40 26v54a10 10 0 0 0 20 0V26M34 26h32" />
-      <path className="ac" d="M40 48h20" />
-      <path className="ac" d="M86 74V40M78 48l8-8 8 8" />
-      <path d="M72 92c6-6 20-8 30-4 3 1 3 5 1 7-5 5-13 8-20 8-6 0-11-4-11-11z" />
+      <path d="M36 22v54a10 10 0 0 0 20 0V22M30 22h32" /><path className="ac" d="M36 44h20" /><path className="ac" d="M90 64V30M82 38l8-8 8 8" /><g transform="translate(50 62) scale(0.5)"><path d="M18 48c2-12 20-18 44-18 18 0 34 4 40 10 4 4 2 10-4 14-12 10-28 20-46 24-16 4-30-2-34-14-1-6-1-11 0-16z" /></g>
     </>
   ),
   // Jaundice: an eye, with the sclera highlighted.
@@ -280,12 +244,7 @@ export const coverArt: Record<string, ReactNode> = {
   // High bilirubin: an old red cell breaking down, on to the liver.
   "bilirubin-path": (
     <>
-      <ellipse cx="30" cy="48" rx="13" ry="8.5" />
-      <ellipse cx="30" cy="48" rx="5" ry="2.6" />
-      <path d="M26 64l-3 6M34 64l4 5" />
-      <path className="ac" d="M48 48h18M60 42l6 6-6 6" />
-      <path d="M72 40c8-6 22-6 28 0 3 4 1 9-3 12-7 6-16 9-22 6-5-3-7-11-3-18z" />
-      <path className="ac" d="M86 70v14M86 84c-3 6-3 12 0 16" />
+      <ellipse cx="28" cy="52" rx="12" ry="8" /><ellipse cx="28" cy="52" rx="4.5" ry="2.4" /><path className="ac" d="M44 52h14M52 46l6 6-6 6" /><g transform="translate(52 30) scale(0.55)"><path d="M18 48c2-12 20-18 44-18 18 0 34 4 40 10 4 4 2 10-4 14-12 10-28 20-46 24-16 4-30-2-34-14-1-6-1-11 0-16z" /></g><path className="ac" d="M84 78s7 8 7 13a7 7 0 0 1-14 0c0-5 7-13 7-13z" />
     </>
   ),
   // Weight gain: a scale with an upward arrow.
@@ -393,12 +352,7 @@ export const coverArt: Record<string, ReactNode> = {
   // Ramadan: a crescent, a star and a pen.
   "crescent-pen": (
     <>
-      <path d="M64 22a32 32 0 1 0 26 52 26 26 0 1 1-26-52z" />
-      <path className="ac" d="M88 30l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" />
-      <g transform="rotate(-45 60 92)">
-        <rect x="42" y="87" width="34" height="10" rx="4" />
-        <path d="M76 92h8" />
-      </g>
+      <path d="M64 18a32 32 0 1 0 26 52 26 26 0 1 1-26-52z" /><path className="ac" d="M88 26l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" /><rect x="38" y="94" width="40" height="9" rx="4" /><rect className="ac" x="46" y="96" width="9" height="5" rx="1.5" /><path d="M78 98.5h8" />
     </>
   ),
   // GLP-1 in Oman, cost and availability: a pharmacy sign and a pen.
