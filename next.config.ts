@@ -32,6 +32,16 @@ const nextConfig: NextConfig = {
   // render-blocking request (mobile LCP). Remove this line to undo.
   experimental: { cpus: 3, inlineCss: true },
   trailingSlash: true,
+  // Pages re-render hourly (Health Library guides release on their date), so
+  // the files they read at request time must ship with the server functions.
+  outputFileTracingIncludes: {
+    "/**": [
+      "./resources/content/**/*",
+      "./resources/fonts/**/*",
+      "./app/page.tsx",
+      "./app/health-library/topic/[[]topic]/page.tsx",
+    ],
+  },
   poweredByHeader: false,
   // no dev indicator badge in dev/preview builds
   devIndicators: false,

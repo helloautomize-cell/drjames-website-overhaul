@@ -22,6 +22,9 @@ const inter = Inter({
   display: "swap",
 });
 
+/** Hourly refresh: each Health Library guide appears on its release date without a new deploy. */
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://www.drjamesp.com"),
   title: {

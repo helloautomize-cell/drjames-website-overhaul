@@ -9,7 +9,7 @@ status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
 reviewedOn: "2026-11-17"
 date: "2026-10-18"
-updated: "2026-11-17"
+updated: "2026-11-30"
 lastReviewed: "2026-11-17"
 featured: false
 image: "/images/library/still-short-of-breath-with-inhaler.webp"
@@ -79,6 +79,10 @@ If the medication is not inhaled properly, less of it may reach the airways.
 Common technique problems can include incorrect timing between pressing the inhaler and breathing in, inhaling too quickly or too slowly for the particular device, or failing to follow the device's instructions.
 
 A healthcare professional can watch your technique and show you how to use your specific inhaler correctly.
+
+:::tip
+**Video: How to use your inhaler correctly.** [Watch on Cipla's official YouTube channel](https://www.youtube.com/watch?v=fEFxM2-MwE4) (opens YouTube). Source: Cipla. Shared for general information only. Dr. James is not affiliated with Cipla, and all rights belong to the video's owner. Inhalers differ, so follow the leaflet that came with yours and ask your doctor or pharmacist to check your technique.
+:::
 
 ## You May Be Using the Wrong Type of Inhaler for the Problem
 
