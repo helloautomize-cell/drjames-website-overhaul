@@ -8,8 +8,8 @@ topic: kidney-liver-gut
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
 reviewedOn: "2026-11-20"
-date: "2026-12-14"
-updated: "2026-12-14"
+date: "2026-11-12"
+updated: "2026-11-12"
 lastReviewed: "2026-11-20"
 featured: false
 image: null

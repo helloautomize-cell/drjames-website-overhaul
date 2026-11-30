@@ -8,8 +8,8 @@ topic: diabetes-metabolism
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
 reviewedOn: "2026-11-20"
-date: "2026-12-26"
-updated: "2026-12-26"
+date: "2026-11-30"
+updated: "2026-11-30"
 lastReviewed: "2026-11-20"
 featured: false
 image: null

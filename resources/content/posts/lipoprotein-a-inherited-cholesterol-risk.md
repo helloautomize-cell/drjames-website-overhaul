@@ -8,8 +8,8 @@ topic: heart-blood-pressure
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
 reviewedOn: "2026-11-20"
-date: "2026-12-07"
-updated: "2026-12-07"
+date: "2026-11-02"
+updated: "2026-11-02"
 lastReviewed: "2026-11-20"
 featured: false
 image: null
