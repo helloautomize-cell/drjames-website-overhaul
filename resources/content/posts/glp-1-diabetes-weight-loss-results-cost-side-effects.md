@@ -7,10 +7,10 @@ standfirst: "GLP-1 medicines have become an important part of treatment for many
 topic: diabetes-metabolism
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
-reviewedOn: "2026-10-12"
+reviewedOn: "2026-11-20"
 date: "2026-10-12"
-updated: null
-lastReviewed: "2026-10-12"
+updated: "2026-11-30"
+lastReviewed: "2026-11-20"
 featured: false
 image: "/images/library/glp-1-diabetes-weight-loss-results-cost-side-effects.webp"
 imageAlt: "Doctor explaining weekly weight loss injections to a patient"
@@ -45,6 +45,16 @@ sources:
     url: "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity"
   - name: "NHS: Semaglutide"
     url: "https://www.nhs.uk/medicines/semaglutide/"
+  - name: "Aronne LJ et al. Tirzepatide vs semaglutide for obesity (SURMOUNT-5). N Engl J Med 2025"
+    url: "https://doi.org/10.1056/NEJMoa2416394"
+  - name: "Consultant360: FDA approves orforglipron (Foundayo), ATTAIN-1 data (news or conference report)"
+    url: "https://www.consultant360.com/fda-alerts/fda-approves-orforglipron-foundayo-chronic-weight-management"
+  - name: "University of Minnesota: FDA approves Wegovy 7.2 mg (STEP UP)"
+    url: "https://www.pharmacy.umn.edu/fda-approves-new-higher-dose-version-wegovyr-shots"
+  - name: "PharmaShots: Wegovy pill OASIS 4 data (news or conference report)"
+    url: "https://pharmashots.com/?p=34580"
+  - name: "Novo Nordisk: Saxenda discontinuation notice"
+    url: "https://www.novomedlink.com/obesity/products/treatments/saxenda.html"
 related: [diabetes-and-prediabetes, weight-management]
 localSection: true
 cluster: 6
@@ -89,6 +99,27 @@ Depending on the medicine, GLP-1-based treatment can:
 Not all medicines in this group are identical. Their approved uses, dosing schedules, side effects and precautions differ.
 
 Tirzepatide is an important example. It works through both the GIP and GLP-1 pathways, rather than through GLP-1 alone.
+
+## How Do the Main GLP-1 Medicines Compare?
+
+This table summarises the main GLP-1-based medicines used in Oman. Approved uses differ between countries, and your doctor will confirm what applies in Oman. Weight-loss figures are averages from each medicine's main trial, named in brackets, in people without diabetes unless stated. Individual results vary.
+
+| Active ingredient | Brand (manufacturer) | How it is taken | How often | Main approved uses (US/EU) | Average weight loss (main trial) |
+|---|---|---|---|---|---|
+| Semaglutide | [Ozempic](https://www.ozempic.com/) (Novo Nordisk) | Injection, up to 2 mg | Once a week | Type 2 diabetes; heart and kidney risk reduction in type 2 diabetes | Lower in people with diabetes (SUSTAIN programme) |
+| Semaglutide | [Wegovy](https://www.wegovy.com/) (Novo Nordisk) | Injection, 2.4 mg, or 7.2 mg (Wegovy HD) | Once a week | Weight management; lowering heart-attack and stroke risk in people with heart disease | About 15% at 2.4 mg (STEP 1); about 19% at 7.2 mg (STEP UP) |
+| Oral semaglutide | [Rybelsus](https://www.rybelsus.com/) (Novo Nordisk) | Tablet, on an empty stomach | Once a day | Type 2 diabetes | Modest (PIONEER programme) |
+| Oral semaglutide 25 mg | [Wegovy pill](https://www.wegovy.com/) (Novo Nordisk) | Tablet, on an empty stomach | Once a day | Weight management; heart risk reduction (US) | About 14% (OASIS 4) |
+| Tirzepatide | [Mounjaro](https://www.mounjaro.com/) (Eli Lilly); sold in the US as [Zepbound](https://zepbound.lilly.com/) for weight loss | Injection | Once a week | Type 2 diabetes; weight management | About 20% at the highest doses (SURMOUNT-5) |
+| Liraglutide 3 mg | [Saxenda](https://www.saxenda.com/) (Novo Nordisk) | Injection | Once a day | Weight management. **Being discontinued globally.** | About 8% (SCALE) |
+| Dulaglutide | [Trulicity](https://www.trulicity.com/) (Eli Lilly) | Injection | Once a week | Type 2 diabetes; heart risk reduction in type 2 diabetes | Modest (AWARD programme) |
+| Orforglipron | [Foundayo](https://foundayo.lilly.com/) (Eli Lilly) | Tablet, no food or water restrictions | Once a day | Weight management | About 12% (ATTAIN-1) |
+
+Supply of these medicines in Oman can vary from time to time. Your doctor or pharmacist can tell you what is currently in stock.
+
+Brand names are used for clarity, with the generic name first and links to the manufacturers' official websites. This guide is independent and not sponsored. All trademarks belong to their respective owners.
+
+For detailed comparisons, see [Ozempic vs Mounjaro](/health-library/ozempic-vs-mounjaro-semaglutide-vs-tirzepatide/), [Ozempic vs Wegovy](/health-library/ozempic-vs-wegovy-difference/) and [GLP-1 tablets vs injections](/health-library/glp-1-tablets-vs-injections/).
 
 ## How Do GLP-1 Medicines Help With Diabetes?
 
@@ -565,10 +596,17 @@ You may also find these guides helpful: [Why Is It So Hard to Lose Weight? Medic
 ## Which guides go deeper on this topic?
 
 - [How Much Weight Can You Lose on GLP-1 Medicines?](/health-library/how-much-weight-lose-glp-1-medicines/)
-
 - [GLP-1 Side Effects and How to Manage Them](/health-library/glp-1-side-effects-how-to-manage/)
-
 - [What Happens When You Stop a GLP-1 Medicine?](/health-library/what-happens-when-you-stop-glp-1/)
+- [Ozempic vs Mounjaro: Semaglutide vs Tirzepatide, Which Works Better?](/health-library/ozempic-vs-mounjaro-semaglutide-vs-tirzepatide/)
+- [Ozempic vs Wegovy: Same Medicine, Different Use?](/health-library/ozempic-vs-wegovy-difference/)
+- [GLP-1 Tablets vs Injections: Are Oral Options as Effective?](/health-library/glp-1-tablets-vs-injections/)
+- [Who Is Eligible for GLP-1 Medicines? BMI and Health Criteria](/health-library/who-is-eligible-for-glp-1-medicines/)
+- [What to Eat on a GLP-1 Medicine: Protein, Diet and Preventing Muscle Loss](/health-library/what-to-eat-on-glp-1-protein-muscle/)
+- [GLP-1 Medicines and Heart Health: Benefits Beyond Weight Loss](/health-library/glp-1-heart-health-benefits/)
+- [Using GLP-1 Medicines During Ramadan: Fasting Safely](/health-library/glp-1-ramadan-fasting/)
+- [GLP-1 Injections in Oman: Cost, Availability and How to Start](/health-library/glp-1-injections-oman-cost-availability/)
+- [Fake and Unregulated GLP-1 Pens: Risks and How to Stay Safe](/health-library/fake-glp-1-pens-risks/)
 
 GLP-1 medicines have changed what is possible in the treatment of type 2 diabetes and obesity. They can produce substantial improvements for some patients, but they are not a universal solution and they are not risk-free.
 

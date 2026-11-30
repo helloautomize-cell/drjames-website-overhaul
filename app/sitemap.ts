@@ -10,8 +10,16 @@ import {
 } from "@/lib/content";
 import { conditionGroups } from "@/lib/conditions";
 
+export const revalidate = 3600;
+
 /** lastmod fallback = the source file's real mtime, never the build timestamp. */
-const mtime = (rel: string) => fs.statSync(path.join(process.cwd(), rel)).mtime;
+const mtime = (rel: string) => {
+  try {
+    return fs.statSync(path.join(process.cwd(), rel)).mtime;
+  } catch {
+    return new Date();
+  }
+};
 
 const CORE = [
   "/",

@@ -305,9 +305,14 @@ export const postDoc = async (slug: string): Promise<PostDoc | null> => {
 };
 
 /** A guide with date "draft" or a future date is preview-only. */
+/** Today's date in Oman (YYYY-MM-DD): guides go live on their date, Muscat time. */
+export function todayInMuscat(): string {
+  return new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Muscat" });
+}
+
 export function isDraftPost(p: { date: string }): boolean {
   if (p.date === "draft") return true;
-  return p.date > new Date().toISOString().slice(0, 10);
+  return p.date > todayInMuscat();
 }
 
 /**
@@ -324,8 +329,9 @@ export function isPublished(p: {
 }
 
 /** Guides shown in listings, sitemap, RSS and static params. */
+/** Production: signed off and on or after the guide's release date. Previews show everything. */
 export const publishedPostMeta = (): PostMeta[] =>
-  IS_PROD ? postMeta().filter(isPublished) : postMeta();
+  IS_PROD ? postMeta().filter((p) => isPublished(p) && !isDraftPost(p)) : postMeta();
 
 /** Plain markdown bodies for llms-full.txt; open [CONFIRM] items are removed. */
 const plainBody = (raw: string) =>
@@ -373,5 +379,13 @@ export function unlinkUnpublished(html: string, published: Set<string>): string 
   return html.replace(
     /<a href="\/health-library\/([a-z0-9-]+)\/(?:#[^"]*)?"[^>]*>([\s\S]*?)<\/a>/g,
     (whole, slug: string, text: string) => (published.has(slug) ? whole : text),
+  );
+}
+
+/** Markdown version of unlinkUnpublished, for the plain-text AI files. */
+export function unlinkUnpublishedMd(md: string, published: Set<string>): string {
+  return md.replace(
+    /\[([^\]]+)\]\(\/health-library\/([a-z0-9-]+)\/(?:#[^)]*)?\)/g,
+    (whole, text: string, slug: string) => (published.has(slug) ? whole : text),
   );
 }

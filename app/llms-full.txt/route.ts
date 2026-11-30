@@ -4,10 +4,13 @@ import {
   conditionMeta,
   conditionBodies,
   publishedPostMeta,
+  unlinkUnpublishedMd,
   postBodies,
   type Faq,
 } from "@/lib/content";
 import { sortNewest } from "@/lib/library";
+
+export const revalidate = 3600;
 
 /**
  * llms-full.txt: the full text of the condition pages and published guides,
@@ -19,9 +22,10 @@ const faqLines = (faqs: Faq[]) =>
     .flatMap((f) => [`### ${f.q}`, "", f.a, ""]);
 
 export function GET() {
-  const cBodies = new Map(conditionBodies().map((c) => [c.slug, c.body]));
-  const pBodies = new Map(postBodies().map((p) => [p.slug, p.body]));
   const guides = sortNewest(publishedPostMeta());
+  const live = new Set(guides.map((g) => g.slug));
+  const cBodies = new Map(conditionBodies().map((c) => [c.slug, unlinkUnpublishedMd(c.body, live)]));
+  const pBodies = new Map(postBodies().map((p) => [p.slug, unlinkUnpublishedMd(p.body, live)]));
 
   const lines: string[] = [
     `# ${site.name}: full content`,

@@ -10,7 +10,7 @@ import { PATIENT_QUESTIONS } from "@/lib/condition-guides";
  * drift from real hours, pages or guides.
  */
 // experience years are calculated — re-render at most once a day
-export const revalidate = 86400;
+export const revalidate = 3600;
 
 export function GET() {
   const guides = sortNewest(publishedPostMeta());
@@ -49,7 +49,10 @@ export function GET() {
     "",
     "## Questions patients ask, and the page that answers each",
     "",
-    ...PATIENT_QUESTIONS.map((x) => `- ${x.q} ${SITE_URL}${x.path}`),
+    ...PATIENT_QUESTIONS.filter((x) => {
+      const m = /^\/health-library\/([a-z0-9-]+)\/$/.exec(x.path);
+      return !m || guides.some((g) => g.slug === m[1]);
+    }).map((x) => `- ${x.q} ${SITE_URL}${x.path}`),
     "",
     "## Profiles",
     "",

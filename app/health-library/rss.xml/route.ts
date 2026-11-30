@@ -3,6 +3,8 @@ import { guideAbsUrl, sortNewest, topicOf } from "@/lib/library";
 import { site } from "@/lib/site-config";
 import { SITE_URL } from "@/lib/seo";
 
+export const revalidate = 3600;
+
 const esc = (s: string) =>
   s
     .replace(/&/g, "&amp;")

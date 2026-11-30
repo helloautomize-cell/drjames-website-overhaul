@@ -14,6 +14,7 @@ import {
   IS_PROD,
   publishedPostMeta,
   withHeadingIds,
+  unlinkUnpublished,
 } from "@/lib/content";
 import { CONDITION_ALT_NAMES, CONDITION_GUIDES } from "@/lib/condition-guides";
 import { allConditions, conditionCoin, conditionPhoto } from "@/lib/conditions";
@@ -57,7 +58,8 @@ export default async function ConditionPage({
   if (!doc) notFound();
 
   const cond = allConditions.find((c) => c.slug === slug);
-  const { html, headings } = withHeadingIds(doc.html);
+  const liveGuides = new Set(publishedPostMeta().map((p) => p.slug));
+  const { html, headings } = withHeadingIds(unlinkUnpublished(doc.html, liveGuides));
   const url = `/conditions/${slug}/`;
   const crumbs = [
     { label: "Home", href: "/" },

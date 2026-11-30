@@ -1,7 +1,7 @@
 ---
 kind: condition
 title: "Asthma and breathing problems in Muscat"
-updated: "2026-10-16"
+updated: "2026-11-30"
 status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
 reviewedOn: "2026-10-23"
@@ -51,6 +51,10 @@ Preventer inhalers help many people control asthma when used as prescribed. Depe
 ## After your visit
 
 You leave with a written plan: what the problem is, how to use your inhalers correctly, which triggers to reduce, and what to do during a flare. Inhaler technique is checked at follow-up, because small mistakes are common and change the dose that reaches your lungs.
+
+:::tip
+**Video: How to use your inhaler correctly.** [Watch on Cipla's official YouTube channel](https://www.youtube.com/watch?v=fEFxM2-MwE4) (opens YouTube). Source: Cipla. Shared for general information only. Dr. James is not affiliated with Cipla, and all rights belong to the video's owner. Inhalers differ, so follow the leaflet that came with yours and ask your doctor or pharmacist to check your technique.
+:::
 
 ## When to get help straight away
 
