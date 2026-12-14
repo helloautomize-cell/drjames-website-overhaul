@@ -380,6 +380,29 @@ export const coverArt: Record<string, ReactNode> = {
       <path className="ac" d="M84 38v14M84 58v1" />
     </>
   ),
+  // Resistant hypertension: a BP cuff with a tube leading to a gauge.
+  "bp-cuff": (
+    <>
+      <rect x="24" y="28" width="42" height="62" rx="10" />
+      <path className="ac" d="M33 48h24M33 66h17" />
+      <path d="M66 48c12 0 19 8 19 18" />
+      <circle cx="88" cy="82" r="16" />
+      <path className="ac" d="M88 82l8-7" />
+    </>
+  ),
+  // Coordinated whole-person care: one central plan linked to several organs.
+  "care-network": (
+    <>
+      <circle cx="60" cy="58" r="14" />
+      <path className="ac" d="M53 58h14M60 51v14" />
+      <circle cx="28" cy="30" r="9" />
+      <circle cx="92" cy="30" r="9" />
+      <circle cx="28" cy="88" r="9" />
+      <circle cx="92" cy="88" r="9" />
+      <path d="M38 37l11 11M82 37L71 48M38 81l11-11M82 81L71 70" />
+      <path className="ac" d="M28 27v6M25 30h6M92 27v6M89 30h6M28 85v6M25 88h6M92 85v6M89 88h6" />
+    </>
+  ),
 };
 
 export function CoverArt({ name, size = 120 }: { name: string; size?: number }) {
