@@ -108,6 +108,7 @@ export function MeetDrJames() {
               MD Internal Medicine · MSc Diabetes (Cardiff) · Head of Internal Medicine{" "}
               <span className="dr-role-hq">&amp; Head of Quality Control</span>
             </p>
+            <p className="dr-licence">{site.licence.short}</p>
             <p className="dp-bio">
               A specialist internist for adults whose health has more than one moving part: diabetes
               alongside blood pressure, kidneys, heart or lungs, many medicines, or symptoms that

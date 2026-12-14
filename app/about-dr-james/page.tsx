@@ -192,6 +192,21 @@ export default function AboutPage() {
                   </span>
                 </li>
               ))}
+              <li
+                className="ab-lrow ab-licence-row"
+                style={{ "--i": site.training.length } as React.CSSProperties}
+              >
+                <span className="ab-licence-label">MOH licence</span>
+                <span className="ab-ltx">
+                  <b>No. {site.licence.number}</b>
+                  <span className="ab-inst-m">
+                    {site.licence.authority} · {site.licence.specialty}
+                  </span>
+                </span>
+                <span className="ab-inst">
+                  {site.licence.authority} · {site.licence.specialty}
+                </span>
+              </li>
             </ul>
             <figure className="ab-cert ab-photo">
               <Image

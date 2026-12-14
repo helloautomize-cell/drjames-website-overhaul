@@ -134,6 +134,11 @@ export const physicianNode = {
   workLocation: { "@id": `${SITE_URL}/#hospital` },
   knowsLanguage: site.languages,
   knowsAbout: site.knowsAbout,
+  identifier: {
+    "@type": "PropertyValue" as const,
+    propertyID: "MOH Oman licence",
+    value: site.licence.number,
+  },
   alumniOf: [
     {
       "@type": "CollegeOrUniversity",
@@ -160,6 +165,20 @@ export const physicianNode = {
       "@type": "EducationalOccupationalCredential",
       credentialCategory: "degree",
       name: "DBA Business Administration, Coventry University, 2024",
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      credentialCategory: "license",
+      name: `Licence to practise: ${site.licence.specialty}`,
+      identifier: site.licence.number,
+      recognizedBy: {
+        "@type": "GovernmentOrganization",
+        name: site.licence.authority,
+        department: {
+          "@type": "GovernmentOrganization",
+          name: site.licence.issuer,
+        },
+      },
     },
   ],
   memberOf: site.committees.map((c) => ({

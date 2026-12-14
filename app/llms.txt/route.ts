@@ -37,6 +37,7 @@ export function GET() {
     `- Practises at: ${site.hospital}, ${site.address.street}, ${site.address.city}, ${site.address.country}`,
     `- Qualifications: ${site.training.map((t) => `${t.abbr} ${t.subject} (${t.inst})`).join("; ")}`,
     `- Experience: ${site.yearsInMedicine} years in medicine (since ${site.sinceYear}), ${site.yearsInOman} of them in Oman`,
+    `- Licence: ${site.licence.full}`,
     `- Hospital committees: ${site.committees.join(", ")}`,
     `- Consultation hours: ${site.hours}; ${site.hoursClosed}. By appointment`,
     `- Appointments: phone ${site.phoneDisplay}, WhatsApp ${site.whatsapp}, or ${SITE_URL}/contact/`,

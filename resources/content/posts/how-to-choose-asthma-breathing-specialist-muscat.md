@@ -62,7 +62,7 @@ Not every breathing problem is asthma. COPD, respiratory infections, allergies, 
 
 When choosing a respiratory doctor, look at their medical qualifications, specialist training, and professional licensing.
 
-In Oman, healthcare professionals working in government and private healthcare institutions are subject to professional registration and licensing requirements through the Ministry of Health. Patients can also ask healthcare providers about a doctor's scope of practice and professional license.
+In Oman, healthcare professionals working in government and private healthcare institutions are subject to professional registration and licensing requirements through the Ministry of Health. Patients can also ask healthcare providers about a doctor's scope of practice and professional licence.
 
 For ongoing asthma or breathing problems, look for a doctor whose training and clinical work are relevant to respiratory conditions.
 

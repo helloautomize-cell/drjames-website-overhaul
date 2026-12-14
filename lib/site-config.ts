@@ -8,6 +8,14 @@ const graduationYear = 2002;
 // Dr. James, 17 Nov 2026: both counts are calculated and go up by one every
 // 1 January.
 const omanSince = 2010;
+// Dr. James, 14 Dec 2026: sent his MOH Oman licence card. Issued by the
+// Directorate General of Private Health Establishments, specialty Internal Medicine.
+const licenceFacts = {
+  number: "7728",
+  authority: "Ministry of Health, Oman",
+  issuer: "Directorate General of Private Health Establishments",
+  specialty: "Internal Medicine",
+} as const;
 
 /**
  * Years in medicine and in Oman, computed from the two source years so every
@@ -242,7 +250,14 @@ export const site = {
   faqsUrl: "/faqs/",
   libraryUrl: "/health-library/",
   legalLastUpdated: "20 November 2026",
-  mohLicence: "[CONFIRM: number]",
+  licence: {
+    ...licenceFacts,
+    short: `MOH Oman licence no. ${licenceFacts.number}`,
+    full: `Licensed by the Ministry of Health, Oman (Directorate General of Private Health Establishments), licence no. ${licenceFacts.number}`,
+  },
+  get mohLicence() {
+    return site.licence.number;
+  },
   languages: ["English", "Arabic", "Hindi"],
   /** Topics for structured data: the specialty plus the conditions with a page on this site. */
   knowsAbout: [

@@ -111,6 +111,7 @@ export default async function ContactPage({
                 />
                 <b>{site.name}</b>
                 <p>{site.title}</p>
+                <p className="contact-licence">{site.licence.short}</p>
               </div>
               <div className="info-card">
                 <span className="ic">

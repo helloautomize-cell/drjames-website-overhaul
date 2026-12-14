@@ -10,6 +10,7 @@ export function SiteFooter() {
       <div className="fcol main">
         <LogoHorizontal white />
         <p className="fcommit">{site.commitment.line}</p>
+        <p className="flicence">{site.licence.short}</p>
         <p>
           {site.address.hospital},<br />
           {site.address.street}, {site.address.city}, {site.address.country}

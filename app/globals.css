@@ -5187,6 +5187,11 @@ main > .sec:not(.x-night) {
 .revbox .who small {
   font-size: 14px;
 }
+.revbox .who b small {
+  display: inline;
+  font: 400 14px/1.5 var(--sans);
+  color: var(--ink-2);
+}
 /* ===== end PART B ===== */
 
 /* ===== About Dr. James rebuild ===== */
@@ -5391,6 +5396,12 @@ main > .sec:not(.x-night) {
   font-optical-sizing: auto;
   color: var(--gold-lt);
   white-space: nowrap;
+}
+.ab-licence-label {
+  font: 600 12px/1.35 var(--sans);
+  font-variant-caps: small-caps;
+  letter-spacing: 0.12em;
+  color: var(--gold-lt);
 }
 .ab-ltx {
   display: grid;
@@ -5666,8 +5677,11 @@ main > .sec:not(.x-night) {
     row-gap: 2px;
     min-height: 64px;
   }
-  .ab-abbr {
+  .ab-abbr,
+  .ab-licence-label {
     grid-area: a;
+  }
+  .ab-abbr {
     font-size: 24px;
   }
   .ab-lrow.feat .ab-abbr {
@@ -9607,6 +9621,13 @@ main > .sec:not(.x-night) {
   letter-spacing: 0.02em;
   margin: 0 0 18px;
 }
+.dr-licence {
+  margin: -8px 0 18px;
+  font: 600 12px/1.4 var(--sans);
+  font-variant-caps: small-caps;
+  letter-spacing: 0.14em;
+  color: var(--muted-navy);
+}
 .dp-bio {
   color: var(--muted-navy);
   font-size: 17px;
@@ -10254,6 +10275,11 @@ main > .sec:not(.x-night) {
   border-radius: 50%;
   object-fit: cover;
 }
+.contact-doc .contact-licence {
+  margin-top: -4px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
 /* ===== Phase 2: about page photography ===== */
 
 /* full-bleed lobby photo behind the hero copy, fading into the paper */
@@ -10628,6 +10654,13 @@ main > .sec:not(.x-night) {
 .fcommit {
   max-width: 36ch;
   margin: 12px 0 18px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--on-dark-2);
+}
+.flicence {
+  max-width: 36ch;
+  margin: -10px 0 18px;
   font-size: 13.5px;
   line-height: 1.55;
   color: var(--on-dark-2);

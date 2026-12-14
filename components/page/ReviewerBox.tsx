@@ -19,18 +19,18 @@ export function ReviewerBox({ lastReviewed }: { lastReviewed: string | null }) {
       />
       <div className="who">
         <b>
-          Medically reviewed by <Link href={site.profileUrl}>{site.name}</Link>
+          Medically reviewed by <Link href={site.profileUrl}>{site.name}</Link>, MD (Internal Medicine)
+          <small>
+            {" · "}
+            {site.licence.short}
+            {reviewed ? (
+              <>
+                {" · "}Last reviewed <span className="num">{reviewed}</span>
+              </>
+            ) : null}
+          </small>
         </b>
         <small>
-          {site.title}, {site.hospital}
-        </small>
-        <small>
-          {reviewed ? (
-            <>
-              Last reviewed <span className="num">{reviewed}</span>
-              {" · "}
-            </>
-          ) : null}
           <Link className="link" href="/editorial-policy/">
             Editorial and medical review policy
           </Link>
