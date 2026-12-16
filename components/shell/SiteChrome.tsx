@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import dynamic from "next/dynamic";
 import { Header } from "@/components/site/Header";
 import { Dock } from "@/components/site/Dock";
+import { DesktopQuickActions } from "@/components/site/DesktopQuickActions";
 import { FinderProvider } from "@/components/site/SymptomFinder";
 import { SiteFooter } from "@/components/sections/SiteFooter";
 import type { ReadNext } from "@/lib/read-next";
@@ -33,6 +34,7 @@ export function SiteChrome({
         <SiteFooter />
       </div>
       <Dock />
+      <DesktopQuickActions />
       <Analytics />
     </FinderProvider>
   );
