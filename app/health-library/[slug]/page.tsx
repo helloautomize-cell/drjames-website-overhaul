@@ -16,6 +16,8 @@ import { ConditionRow } from "@/components/page/ConditionRow";
 import { ReviewerBox } from "@/components/page/ReviewerBox";
 import { FaqBlock } from "@/components/page/FaqBlock";
 import { Icon } from "@/lib/icons";
+import { BookPill } from "@/components/site/BookPill";
+import { whatsappLink } from "@/lib/whatsapp";
 import {
   IS_PROD,
   isPublished,
@@ -288,6 +290,13 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                 </p>
               </section>
             )}
+
+            <div className="gd-cta" style={{ display: "flex", flexWrap: "wrap", gap: 12, margin: "28px 0" }}>
+              <BookPill />
+              <a className="btn btn-gh" href={whatsappLink(doc.title)} target="_blank" rel="noopener">
+                Message on WhatsApp
+              </a>
+            </div>
 
             {isPublished(doc) ? <ReviewerBox lastReviewed={doc.reviewedOn} /> : null}
 

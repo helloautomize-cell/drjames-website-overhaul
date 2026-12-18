@@ -10694,3 +10694,11 @@ main > .sec:not(.x-night) {
 }
 
 @media print{.dqa{display:none!important}}
+
+/* Arrow launch standard (Dec 2026) */
+@keyframes dj-launch{0%{transform:translateX(0)}45%{transform:translateX(20px)}45.1%{transform:translateX(-20px)}100%{transform:translateX(0)}}
+body .x-book .x-arr{overflow:hidden}
+body .x-book:hover .x-arr{transform:rotate(-45deg) scale(1.08)}
+body .x-book:hover .x-arr svg{animation:dj-launch .6s cubic-bezier(.65,0,.35,1)}
+body .x-book:hover{box-shadow:0 0 0 5px rgba(29,107,114,.14),0 16px 30px -12px rgba(29,107,114,.85)}
+@media (prefers-reduced-motion:reduce){body .x-book:hover .x-arr svg{animation:none}}
