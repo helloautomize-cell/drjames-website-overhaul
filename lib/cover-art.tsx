@@ -403,6 +403,52 @@ export const coverArt: Record<string, ReactNode> = {
       <path className="ac" d="M28 27v6M25 30h6M92 27v6M89 30h6M28 85v6M25 88h6M92 85v6M89 88h6" />
     </>
   ),
+  // Fasting glucose: a stopwatch beside a blood drop.
+  "fasting-glucose": (
+    <>
+      <circle cx="44" cy="62" r="24" />
+      <path d="M36 32h16M44 32v6" />
+      <path className="ac" d="M44 48v14l9 6" />
+      <path d="M92 44s11 12 11 20a11 11 0 0 1-22 0c0-8 11-20 11-20z" />
+      <path className="ac" d="M86 66h12" />
+    </>
+  ),
+  // Diabetes, blood pressure and cholesterol: three bars against one target line.
+  "three-targets": (
+    <>
+      <rect x="24" y="50" width="18" height="40" rx="4" />
+      <rect x="51" y="36" width="18" height="54" rx="4" />
+      <rect x="78" y="58" width="18" height="32" rx="4" />
+      <path className="ac" d="M18 46h84" strokeDasharray="3 4" />
+      <path d="M18 98h84" />
+    </>
+  ),
+  // Diabetic kidney disease: a kidney with a blood drop.
+  "kidney-drop": (
+    <>
+      <g transform="translate(-8 0) scale(0.95)"><path d="M66 22c-18-4-36 10-36 34s14 40 34 40c14 0 20-10 18-18-2-8-10-10-10-18s8-10 10-18c2-10-6-18-16-20z" /></g>
+      <path className="ac" d="M64 60c8 2 10 10 8 20" />
+      <path d="M94 40s10 11 10 18a10 10 0 0 1-20 0c0-7 10-18 10-18z" />
+    </>
+  ),
+  // Cough and breathlessness: two lungs and airway with cough lines.
+  "lungs-cough": (
+    <>
+      <path d="M60 18v28M60 46l-9 9M60 46l9 9" />
+      <path d="M52 36c-10 4-24 24-24 46 0 8 6 10 12 8 8-2 12-8 12-16V36z" />
+      <path d="M68 36c10 4 24 24 24 46 0 8-6 10-12 8-8-2-12-8-12-16V36z" />
+      <path className="ac" d="M98 28a14 14 0 0 1 8 12M104 18a26 26 0 0 1 12 22" />
+    </>
+  ),
+  // Older adult with joint pain: a walking cane beside a painful joint.
+  "elder-cane": (
+    <>
+      <path d="M44 98V42a13 13 0 0 1 26 0" />
+      <circle cx="90" cy="68" r="13" />
+      <path d="M90 36v12M90 88v14" />
+      <path className="ac" d="M72 56l-6-5M108 56l6-5M74 80l-6 4M106 80l6 4" />
+    </>
+  ),
 };
 
 export function CoverArt({ name, size = 120 }: { name: string; size?: number }) {
