@@ -123,11 +123,15 @@ Kidney disease in diabetes is silent until late, but today we have medicines tha
 
 ## When should you see a doctor?
 
-Book a review if you have diabetes and abnormal kidney tests, or have not had urine albumin checked in a year. Bring recent kidney tests and your medicines.
+Book a review if you have diabetes and abnormal kidney tests, or have not had urine albumin checked in a year.
 
 :::emergency
 Go to the nearest emergency department for sharply reduced urine output, swelling of the legs or face with breathlessness, or confusion, vomiting or very high potassium.
 :::
+
+## Consult Dr. James Kumar Pallivathukkal
+
+For diabetes with kidney problems, [book a kidney and diabetes review with Dr. James Kumar Pallivathukkal, Specialist Internist and Head of Internal Medicine](/contact/#book), at Badr Al Samaa Royal Hospital, Al Ghubrah Street, Muscat. Bring recent kidney tests and medicines.
 
 ## What should you read next?
 

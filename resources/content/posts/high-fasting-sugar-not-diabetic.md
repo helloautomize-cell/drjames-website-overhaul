@@ -113,7 +113,9 @@ Book a consultation for any fasting sugar of 5.6 mmol/L or above, or HbA1c of 5.
 - Blurred vision or slow-healing wounds
 - Unexplained weight loss
 
-If you need a repeat fasting test, fast for 8 to 10 hours beforehand.
+## Consult Dr. James Kumar Pallivathukkal
+
+If your sugar is borderline, [book an early assessment with Dr. James Kumar Pallivathukkal, Specialist Internist and Head of Internal Medicine](/contact/#book), at Badr Al Samaa Royal Hospital, Al Ghubrah Street, Muscat. Fast for 8 to 10 hours if you need a repeat fasting test.
 
 ## What should you read next?
 
