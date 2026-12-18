@@ -29,6 +29,7 @@ const CORE = [
   "/faqs/",
   "/conditions/",
   "/health-library/",
+  "/explained/",
 ];
 
 /** lastmod for a guide: its updated date, else its publish date. */

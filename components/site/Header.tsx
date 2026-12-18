@@ -22,6 +22,7 @@ const NAV = [
   { label: "Your Visit", href: site.visitUrl, tag: "02" },
   { label: "About Dr. James", href: site.profileUrl, tag: "03" },
   { label: "Health Library", href: site.libraryUrl, tag: "04" },
+  { label: "Explained", href: "/explained/", tag: "05" },
 ];
 
 function WaGlyph({ size = 19 }: { size?: number }) {
@@ -311,7 +312,7 @@ export function Header({ readNext }: { readNext: Record<string, ReadNext> }) {
                   </button>
                 </Dialog.Close>
                 <nav aria-label="Menu">
-                  {[{ label: "Areas of Expertise", href: site.conditionsUrl, tag: "01" }, ...NAV, { label: "Contact", href: site.contactUrl, tag: "05" }].map((n, i) => (
+                  {[{ label: "Areas of Expertise", href: site.conditionsUrl, tag: "01" }, ...NAV, { label: "Contact", href: site.contactUrl, tag: "06" }].map((n, i) => (
                     <Link key={n.href} href={n.href} onClick={() => setSheet(false)} style={{ animationDelay: `${120 + i * 50}ms` }}>
                       {n.label}
                       <small>{n.tag}</small>

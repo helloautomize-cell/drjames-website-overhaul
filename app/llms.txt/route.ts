@@ -75,6 +75,7 @@ export function GET() {
     `- [Plan your visit](${SITE_URL}/your-visit/): what to bring, directions, first-visit steps`,
     `- [FAQs](${SITE_URL}/faqs/): practical questions about appointments`,
     `- [Health Library](${SITE_URL}/health-library/): plain-language health guides medically reviewed by Dr. James`,
+    `- [Explained](${SITE_URL}/explained/): Dr. James's short films and explainers, his 2026 published research, talks and patient voices`,
     `- [Contact & booking](${SITE_URL}/contact/): appointment request form`,
     "",
     "## Conditions treated",
