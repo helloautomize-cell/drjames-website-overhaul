@@ -1637,3 +1637,36 @@ dialog.mx-lb::backdrop {
     right: 14px;
   }
 }
+
+/* hero phone: sound button */
+.mx-ctrl button.mx-sound.off {
+  width: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 14px 0 12px;
+  border-radius: 99px;
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--night);
+  font: 600 13px/1 var(--sans);
+  animation: mx-pulse 2.4s var(--ease) infinite;
+}
+.mx-ctrl button.mx-sound.off:hover {
+  background: #fff;
+  border-color: #fff;
+}
+@keyframes mx-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(194, 154, 91, 0.55);
+  }
+  60% {
+    box-shadow: 0 0 0 10px rgba(194, 154, 91, 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx-ctrl button.mx-sound.off {
+    animation: none;
+  }
+}
