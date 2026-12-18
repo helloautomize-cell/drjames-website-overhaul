@@ -6,6 +6,7 @@ import { RightDoctor } from "@/components/home/RightDoctor";
 import { HowHeWorks } from "@/components/home/HowHeWorks";
 import { MeetDrJames } from "@/components/home/MeetDrJames";
 import { VisitBand } from "@/components/home/VisitBand";
+import { ExplainedSection } from "@/components/home/ExplainedSection";
 
 const ConditionsMosaic = dynamic(() =>
   import("@/components/home/ConditionsMosaic").then((m) => m.ConditionsMosaic),
@@ -62,6 +63,7 @@ export default function Home() {
       <ConditionsMosaic />
       <RightDoctor />
       <HowHeWorks />
+      <ExplainedSection />
       <FirstVisit />
       <MeetDrJames />
       <LibraryHighlights />

@@ -7,6 +7,9 @@ import { Toc, BookCard } from "@/components/page/Aside";
 import { ReviewerBox } from "@/components/page/ReviewerBox";
 import { FaqBlock } from "@/components/page/FaqBlock";
 import { RelatedConditions } from "@/components/page/RelatedConditions";
+import { ConditionExplains } from "@/components/media/ConditionExplains";
+import { ReelCard } from "@/components/media/ReelCard";
+import { filmsForCondition } from "@/lib/media";
 import {
   conditionDoc,
   conditionMeta,
@@ -72,6 +75,7 @@ export default async function ConditionPage({
   const reviewed = isPublished(doc);
   const draft = !reviewed && !IS_PROD;
   const posts = publishedPostMeta();
+  const film = filmsForCondition(slug)[0];
   const guideSlugs = [
     ...(doc.relatedPost ? [doc.relatedPost] : []),
     ...(CONDITION_GUIDES[slug] ?? []),
@@ -117,6 +121,7 @@ export default async function ConditionPage({
         <div className="pg-grid">
           <div className="main">
             <ArticleBody html={html} />
+            <ConditionExplains slug={slug} heading={doc.heading} />
             <FaqBlock faqs={doc.faqs} />
             {reviewed ? <ReviewerBox lastReviewed={doc.reviewedOn} /> : null}
             <RelatedConditions slugs={doc.related} />
@@ -135,6 +140,11 @@ export default async function ConditionPage({
           </div>
           <aside className="pg-aside">
             <BookCard />
+            {film ? (
+              <div className="mx-side-film">
+                <ReelCard film={film} chip="Dr. James explains" />
+              </div>
+            ) : null}
             <Toc items={toc} />
           </aside>
         </div>

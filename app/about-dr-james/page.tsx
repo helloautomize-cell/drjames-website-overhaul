@@ -8,12 +8,16 @@ import { Confirm } from "@/components/Confirm";
 import { Reveal } from "@/components/site/Reveal";
 import { TimelineFill } from "@/components/sections/TimelineFill";
 import { Icon } from "@/lib/icons";
+import { CopyButton } from "@/components/site/CopyButton";
+import { PaperCover, scholarlyArticleNode } from "@/components/media/Research";
+import { PAPER } from "@/lib/media";
 import { site, experience } from "@/lib/site-config";
 import { whatsappLink } from "@/lib/whatsapp";
 import { conditionGroups } from "@/lib/conditions";
 import {
   pageMeta,
   JsonLd,
+  SITE_URL,
   breadcrumbNode,
   profilePageNode,
   physicianNode,
@@ -69,6 +73,7 @@ export default function AboutPage() {
         graph={[
           websiteNode,
           physicianNode,
+          scholarlyArticleNode(SITE_URL),
           hospitalNode,
           practiceNode,
           profilePageNode("/about-dr-james/", "About Dr. James Kumar Pallivathukkal"),
@@ -342,6 +347,27 @@ export default function AboutPage() {
                   loading="lazy"
                 />
               </figure>
+            </div>
+          </div>
+        </div>
+      </Reveal>
+
+      <Reveal as="section" className="ab-sec ab-sec-t ab-fade" aria-labelledby="ab-research-h" threshold={0.15}>
+        <div className="container">
+          <div className="ab-inner mx-abpaper">
+            <PaperCover />
+            <div>
+              <h2 id="ab-research-h">Published research</h2>
+              <p className="ab-sub">{PAPER.lead}</p>
+              <div className="btns" style={{ marginTop: 22 }}>
+                <a className="mx-pill p" href={PAPER.url} target="_blank" rel="noopener noreferrer">
+                  Read the paper <span aria-hidden="true">↗</span>
+                </a>
+                <Link className="mx-pill" href="/explained/#research">
+                  The findings, explained
+                </Link>
+                <CopyButton value={PAPER.citation} label="Copy citation" />
+              </div>
             </div>
           </div>
         </div>
