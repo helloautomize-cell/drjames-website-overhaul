@@ -138,9 +138,7 @@ export default function ExplainedPage() {
           <Breadcrumbs items={crumbs} />
           <div className="mx-hgrid">
             <div>
-              <span className="eyebrow" style={{ marginTop: 28 }}>
-                Explained by Dr. James
-              </span>
+              <span className="eyebrow">Explained by Dr. James</span>
               <h1 id="mx-h1">
                 Medicine, made <em className="acc">clear</em>, one question at a time.
               </h1>
@@ -374,12 +372,7 @@ export default function ExplainedPage() {
       </section>
 
       {/* follow */}
-      <section
-        className="mx-sec mx-night"
-        style={{ paddingBlock: 80 }}
-        aria-labelledby="mx-follow-h"
-        data-header="dark"
-      >
+      <section className="mx-sec mx-fsec" aria-labelledby="mx-follow-h">
         <div className="container">
           <div className="mx-head">
             <div>

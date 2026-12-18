@@ -110,7 +110,7 @@
 .mx-hero {
   position: relative;
   overflow: hidden;
-  padding-top: clamp(130px, 14vw, 168px);
+  padding-top: 32px;
 }
 .mx-hero::after {
   content: "";
@@ -688,6 +688,10 @@ details.mx-tx p {
 
 /* ---------- lightbox ---------- */
 dialog.mx-lb {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  height: fit-content;
   border: 0;
   padding: 0;
   border-radius: 24px;
@@ -714,8 +718,11 @@ dialog.mx-lb::backdrop {
   object-fit: contain;
   background: var(--paper-2);
 }
+.mx-lbs .mx-tag {
+  align-self: flex-start;
+}
 .mx-lbs {
-  padding: 40px 36px 32px;
+  padding: 40px 84px 32px 36px;
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -763,8 +770,30 @@ dialog.mx-lb::backdrop {
 }
 .mx-x {
   position: absolute;
-  top: 14px;
-  right: 14px;
+  top: 16px;
+  right: 16px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--night);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 10px 24px -10px rgba(10, 28, 46, 0.6);
+  transition:
+    transform 0.25s var(--ease),
+    background 0.25s var(--ease);
+  z-index: 2;
+}
+.mx-x:hover {
+  background: var(--petrol);
+  transform: rotate(90deg);
+}
+.mx-x:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
 }
 
 /* ---------- horizontal tracks ---------- */
@@ -1328,6 +1357,10 @@ dialog.mx-lb::backdrop {
   opacity: 0;
   transform: translateY(24px);
 }
+.on > .mx-rv {
+  opacity: 1;
+  transform: none;
+}
 
 /* ---------- responsive ---------- */
 @media (max-width: 1080px) {
@@ -1518,5 +1551,89 @@ dialog.mx-lb::backdrop {
   }
   .mx-ex .mx-arrows {
     display: none;
+  }
+}
+
+/* ---------- header: room for the fifth link ---------- */
+.x-hdr.x-scrolled .x-bar {
+  max-width: 1240px;
+}
+@media (min-width: 1024px) and (max-width: 1919px) {
+  .x-bar {
+    gap: 14px;
+  }
+  .x-logo .x-wm .x-full {
+    display: none;
+  }
+  .x-logo .x-wm .x-short {
+    display: block;
+  }
+  .x-find {
+    width: 46px;
+    padding: 0;
+    justify-content: center;
+  }
+  .x-find span,
+  .x-find kbd {
+    display: none;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1240px) {
+  .x-nav .x-nl {
+    padding-inline: 8px;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1139px) {
+  .x-nav {
+    gap: 0;
+  }
+  .x-nav .x-nl {
+    padding-inline: 6px;
+    font-size: 14px;
+  }
+  .x-tools .x-wa {
+    display: none;
+  }
+}
+
+/* ---------- closing Instagram band (light, flows into the footer) ---------- */
+.mx-fsec {
+  background: linear-gradient(180deg, var(--paper) 0%, var(--paper-2) 100%);
+  border-top: 1px solid var(--line);
+  padding-block: 88px 104px;
+}
+.mx-fsec .mx-follow a {
+  border-radius: 18px;
+  background: #fff;
+  padding: 6px;
+  box-shadow: var(--shadow-card);
+  transition:
+    transform 0.35s var(--ease),
+    box-shadow 0.35s var(--ease);
+}
+.mx-fsec .mx-follow a:hover {
+  transform: translateY(-4px) rotate(-0.6deg);
+  box-shadow: var(--shadow-hover);
+}
+.mx-fsec .mx-follow img {
+  border-radius: 13px;
+}
+.mx-fsec .mx-follow li:nth-child(even) {
+  transform: translateY(18px);
+}
+@media (max-width: 960px) {
+  .mx-fsec .mx-follow li:nth-child(even) {
+    transform: none;
+  }
+}
+
+.mx-hero .mx-hgrid {
+  margin-top: 8px;
+}
+@media (max-width: 760px) {
+  .mx-x {
+    position: fixed;
+    top: 14px;
+    right: 14px;
   }
 }
