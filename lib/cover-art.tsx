@@ -449,6 +449,55 @@ export const coverArt: Record<string, ReactNode> = {
       <path className="ac" d="M72 56l-6-5M108 56l6-5M74 80l-6 4M106 80l6 4" />
     </>
   ),
+  // Mixed hyperlipidemia: a blood drop beside fat droplets.
+  "mixed-lipids": (
+    <>
+      <path d="M46 20s24 26 24 44a24 24 0 0 1-48 0c0-18 24-44 24-44z" />
+      <path className="ac" d="M34 68a12 12 0 0 0 12 12" />
+      <circle cx="92" cy="40" r="9" />
+      <circle className="ac" cx="90" cy="78" r="13" />
+      <path d="M86 78h8" />
+    </>
+  ),
+  // Diabetes complication checks: an eye with a completed-check badge.
+  "complication-checks": (
+    <>
+      <path d="M10 50c12-18 28-28 48-28s36 10 48 28c-12 18-28 28-48 28S22 68 10 50z" />
+      <circle cx="58" cy="50" r="12" />
+      <circle className="ac" cx="58" cy="50" r="4" />
+      <circle cx="88" cy="90" r="14" />
+      <path className="ac" d="M81 90l5 5 9-10" />
+    </>
+  ),
+  // Health check after 50: a clipboard with ticks and a pulse line.
+  "health-clipboard": (
+    <>
+      <rect x="26" y="26" width="52" height="72" rx="8" />
+      <rect x="42" y="16" width="20" height="14" rx="4" />
+      <path className="ac" d="M36 52l5 5 8-9M36 76l5 5 8-9" />
+      <path d="M56 54h14M56 78h14" />
+      <path className="ac" d="M84 52h6l4-9 6 18 4-9h8" />
+    </>
+  ),
+  // Sleep apnoea: a crescent moon above a breathing trace with a pause.
+  "sleep-wave": (
+    <>
+      <path d="M62 20a34 34 0 1 0 26 54A28 28 0 0 1 62 20z" />
+      <path className="ac" d="M86 20h12L86 34h12" />
+      <path d="M10 100h22l5-10 7 18 7-14 5 6h12" />
+      <path className="ac" d="M80 100h30" strokeDasharray="3 4" />
+    </>
+  ),
+  // Acidity and bloating: a stomach with rising bubbles.
+  "stomach-acid": (
+    <>
+      <path d="M50 18v16c0 8-4 12-12 18-10 8-14 20-8 32 6 12 22 16 36 10 14-6 20-18 16-30-4-10-14-14-22-18-6-3-8-7-8-12V18" />
+      <path d="M62 18v12" />
+      <circle className="ac" cx="56" cy="74" r="4" />
+      <circle className="ac" cx="70" cy="64" r="3" />
+      <circle className="ac" cx="66" cy="84" r="3" />
+    </>
+  ),
 };
 
 export function CoverArt({ name, size = 120 }: { name: string; size?: number }) {
