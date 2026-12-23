@@ -3,11 +3,12 @@ import Image from "next/image";
 import { Breadcrumbs } from "@/components/shell/Breadcrumbs";
 import { LibrarySearch } from "@/components/page/LibrarySearch";
 import { LibraryTabs } from "@/components/page/LibraryTabs";
-import { ClCard, ClusterSection } from "@/components/page/ClusterGuides";
+import { ClCard, ClusterSection, LatestUpdate } from "@/components/page/ClusterGuides";
 import { BookButton } from "@/components/BookButton";
 import { isPublished, publishedPostMeta } from "@/lib/content";
 import { clusterPosts } from "@/lib/clusters";
 import {
+  featuredPost,
   fmtDate,
   guideUrl,
   mainCondition,
@@ -46,7 +47,11 @@ const crumbs = [{ label: "Home", href: "/" }, { label: "Health Library" }];
 export default function LibraryPage() {
   const posts = publishedPostMeta();
   const clusters = clusterPosts(posts);
-  const older = sortNewest(posts.filter((p) => p.cluster == null));
+  // The newest featured guide leads the page as the latest update.
+  const latest = posts.some((p) => p.featured) ? featuredPost(posts) : undefined;
+  const older = sortNewest(
+    posts.filter((p) => p.cluster == null && p.slug !== latest?.slug),
+  );
   // Flat, display-ready card data for the client-side search. Keeping the
   // real card markup out of the client bundle; the fields mirror ClCard.
   const searchItems: SearchGuide[] = posts.map((p) => {
@@ -114,6 +119,8 @@ export default function LibraryPage() {
       {posts.length > 0 && <LibraryTabs posts={posts} active="all" />}
 
       <div id="hl-clusters">
+        {latest && <LatestUpdate post={latest} />}
+
         {clusters.map((c) => (
           <ClusterSection key={c.n} cluster={c} />
         ))}

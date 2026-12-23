@@ -172,6 +172,28 @@ const ALERT_SVG =
   'stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
   '<path d="M12 3l9 16H3L12 3z"/><path d="M12 10v4M12 17h.01"/></svg>';
 
+/** The emergency callout icon as a node remark-rehype keeps (hName/hChildren). */
+const ALERT_ICON = {
+  type: "alertIcon",
+  data: {
+    hName: "svg",
+    hProperties: {
+      className: ["gd-em-ic"],
+      viewBox: "0 0 24 24",
+      fill: "none",
+      stroke: "currentColor",
+      strokeWidth: "1.75",
+      strokeLinecap: "round",
+      strokeLinejoin: "round",
+      ariaHidden: "true",
+    },
+    hChildren: [
+      { type: "element", tagName: "path", properties: { d: "M12 3l9 16H3L12 3z" }, children: [] },
+      { type: "element", tagName: "path", properties: { d: "M12 10v4M12 17h.01" }, children: [] },
+    ],
+  },
+} as MdNode;
+
 const DIRECTIVES: Record<
   string,
   { tag: string; className: string; props?: Record<string, string>; prepend?: string }
@@ -208,8 +230,10 @@ function directiveBlocks(file: string): Plugin {
         hName: conf.tag,
         hProperties: { className: [conf.className], ...conf.props },
       };
-      if (conf.prepend) {
-        node.children?.unshift({ type: "html", value: conf.prepend } as MdNode);
+      if (conf.prepend === ALERT_SVG) {
+        // Raw HTML nodes are dropped by remark-rehype, so the icon is
+        // inserted as a hast element instead (see ALERT_ICON).
+        node.children?.unshift(ALERT_ICON);
       }
     }
     node.children?.forEach(walk);

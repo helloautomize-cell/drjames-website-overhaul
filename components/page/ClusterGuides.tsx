@@ -34,6 +34,43 @@ export function ClCard({ post }: { post: PostMeta }) {
 }
 
 /**
+ * "Latest update" spotlight at the top of the library: the featured guide
+ * (front matter featured: true, newest wins) as a wide feature card.
+ */
+export function LatestUpdate({ post }: { post: PostMeta }) {
+  const topic = topicOf(post);
+  return (
+    <section className="container cl-sec" aria-labelledby="hl-latest-h">
+      <div className="cl-head">
+        <h2 id="hl-latest-h">Latest update</h2>
+      </div>
+      <div className="cl-pillar">
+        <Link
+          className="cl-pillar-img"
+          href={guideUrl(post.slug)}
+          tabIndex={-1}
+          aria-hidden="true"
+        >
+          <GuideCover post={post} sizes="(max-width: 1099px) 94vw, 560px" />
+        </Link>
+        <div className="cl-pillar-txt">
+          <span className="hl-topic">{topic.label}</span>
+          <h3>
+            <Link href={guideUrl(post.slug)}>{post.heading}</Link>
+          </h3>
+          <p>{post.standfirst}</p>
+          <span className="cl-meta">{metaLine(post)}</span>
+          <Link className="cx-btn cx-btn-p" href={guideUrl(post.slug)}>
+            Read the update
+            <Icon name="arrow" size={18} />
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/**
  * One cluster section: the pillar as a wide feature card with its five
  * support guides in a single row below.
  */
