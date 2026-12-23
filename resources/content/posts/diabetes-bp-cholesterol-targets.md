@@ -122,7 +122,7 @@ Book a review if any target is not met or you see different doctors for each con
 Go to the nearest emergency department for chest pain or pressure, sudden weakness, numbness or slurred speech, or blood pressure above 180/120 with symptoms.
 :::
 
-## Consult Dr. James Kumar Pallivathukkal
+## Consult Dr. James Kumar Pallivathukkal at Badr Al Samaa Royal Hospital
 
 To align targets for diabetes, BP and cholesterol, [book a combined review with Dr. James Kumar Pallivathukkal, Specialist Internist and Head of Internal Medicine](/contact/#book), at Badr Al Samaa Royal Hospital, Al Ghubrah Street, Muscat. Bring all reports and medicines.
 

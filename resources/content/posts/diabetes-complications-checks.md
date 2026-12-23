@@ -130,7 +130,7 @@ Book a review if you have not had an eye, kidney and foot check in the last year
 Go to the nearest emergency department for chest pain, sudden weakness or a cold, painful foot.
 :::
 
-## Consult Dr. James Kumar Pallivathukkal
+## Consult Dr. James Kumar Pallivathukkal at Badr Al Samaa Royal Hospital
 
 For a full diabetes complication review, [book an annual diabetes check with Dr. James Kumar Pallivathukkal, Specialist Internist and Head of Internal Medicine](/contact/#book), at Badr Al Samaa Royal Hospital, Al Ghubrah Street, Muscat. Tests and imaging are available on site.
 

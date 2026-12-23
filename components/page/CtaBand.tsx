@@ -9,7 +9,7 @@ export function CtaBand() {
       <h3>
         Ready to talk to an <em className="acc">internist</em>?
       </h3>
-      <p>Book a consultation with Dr. James at {site.hospital}.</p>
+      <p>Book a consultation with {site.name} at {site.hospital}.</p>
       <div className="btns">
         <BookButton onDark />
         <a className="btn ghost-dark" href={site.phoneTel}>

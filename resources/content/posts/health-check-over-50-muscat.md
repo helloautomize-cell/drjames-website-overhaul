@@ -123,7 +123,7 @@ Do not wait for a routine check if you have:
 Go to the nearest emergency department for chest pain at rest, sudden weakness or slurred speech.
 :::
 
-## Consult Dr. James Kumar Pallivathukkal
+## Consult Dr. James Kumar Pallivathukkal at Badr Al Samaa Royal Hospital
 
 To plan a check-up around your own risks, [book a preventive consultation](/contact/#book) with Dr. James Kumar Pallivathukkal, Specialist Internist and Head of Internal Medicine, at Badr Al Samaa Royal Hospital in Al Ghubrah, Muscat. Tests, imaging and pharmacy are on site.
 

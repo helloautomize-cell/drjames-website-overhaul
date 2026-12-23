@@ -129,7 +129,7 @@ Book a review if you have diabetes and abnormal kidney tests, or have not had ur
 Go to the nearest emergency department for sharply reduced urine output, swelling of the legs or face with breathlessness, or confusion, vomiting or very high potassium.
 :::
 
-## Consult Dr. James Kumar Pallivathukkal
+## Consult Dr. James Kumar Pallivathukkal at Badr Al Samaa Royal Hospital
 
 For diabetes with kidney problems, [book a kidney and diabetes review with Dr. James Kumar Pallivathukkal, Specialist Internist and Head of Internal Medicine](/contact/#book), at Badr Al Samaa Royal Hospital, Al Ghubrah Street, Muscat. Bring recent kidney tests and medicines.
 

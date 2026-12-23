@@ -130,7 +130,7 @@ Book a consultation for a cough lasting over three weeks.
 Go to the nearest emergency department for coughing blood, breathlessness at rest or lips turning blue, chest pain, high fever or confusion. Unexplained weight loss with night sweats also needs urgent assessment.
 :::
 
-## Consult Dr. James Kumar Pallivathukkal
+## Consult Dr. James Kumar Pallivathukkal at Badr Al Samaa Royal Hospital
 
 For a persistent cough or breathlessness, [book a chest assessment with Dr. James Kumar Pallivathukkal, Specialist Internist and Head of Internal Medicine](/contact/#book), at Badr Al Samaa Royal Hospital, Al Ghubrah Street, Muscat. Imaging and tests are available on site.
 

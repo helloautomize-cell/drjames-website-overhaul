@@ -135,7 +135,7 @@ Book a consultation for acidity or bloating lasting over four weeks.
 Go to the nearest emergency department for vomiting blood or black stools, or severe abdominal pain. Difficulty swallowing or unexplained weight loss also needs prompt medical assessment.
 :::
 
-## Consult Dr. James Kumar Pallivathukkal
+## Consult Dr. James Kumar Pallivathukkal at Badr Al Samaa Royal Hospital
 
 For frequent acidity or bloating, [book a digestive assessment with Dr. James Kumar Pallivathukkal, Specialist Internist and Head of Internal Medicine](/contact/#book), at Badr Al Samaa Royal Hospital, Al Ghubrah Street, Muscat. Note which foods and times worsen symptoms.
 

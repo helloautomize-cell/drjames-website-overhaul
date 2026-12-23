@@ -125,7 +125,7 @@ Book a consultation for triglycerides above 2.3 mmol/L or LDL above target.
 Go to the nearest emergency department for severe upper abdominal pain spreading to the back, or for chest pain or breathlessness. Triglycerides above 10 mmol/L need urgent medical treatment.
 :::
 
-## Consult Dr. James Kumar Pallivathukkal
+## Consult Dr. James Kumar Pallivathukkal at Badr Al Samaa Royal Hospital
 
 For high triglycerides and cholesterol, [book a consultation with Dr. James Kumar Pallivathukkal, Specialist Internist and Head of Internal Medicine](/contact/#book), at Badr Al Samaa Royal Hospital, Al Ghubrah Street, Muscat. Fast for 8 to 10 hours if a repeat lipid test is planned.
 

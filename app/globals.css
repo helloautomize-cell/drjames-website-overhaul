@@ -5069,6 +5069,7 @@ main > .sec:not(.x-night) {
   font-family: var(--serif);
   font-weight: 400;
   font-size: clamp(28px, 3vw, 38px);
+  text-wrap: balance;
 }
 .prose h2:not(:first-of-type)::before {
   content: "";
@@ -9952,6 +9953,7 @@ main > .sec:not(.x-night) {
   display: block;
   font: 400 26px var(--serif);
   color: #fff;
+  text-wrap: balance;
 }
 .dp-cta span {
   font-size: 13.5px;

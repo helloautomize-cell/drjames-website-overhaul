@@ -273,7 +273,7 @@ export function MeetDrJames() {
             </dl>
             <div className="dp-cta">
               <div>
-                <b>Consult Dr. James</b>
+                <b>Consult {site.name}</b>
                 <span>
                   {site.hoursShort} · {site.hospital}
                 </span>

@@ -127,7 +127,7 @@ Book a consultation if a family member snores loudly with pauses, gasps or choke
 Go to the nearest emergency department for breathlessness or chest pain at night, or blue lips during sleep. Falling asleep while driving is a sign to stop driving and seek medical care urgently.
 :::
 
-## Consult Dr. James Kumar Pallivathukkal
+## Consult Dr. James Kumar Pallivathukkal at Badr Al Samaa Royal Hospital
 
 If a family member snores and stops breathing at night, [book a sleep assessment with Dr. James Kumar Pallivathukkal, Specialist Internist and Head of Internal Medicine](/contact/#book), at Badr Al Samaa Royal Hospital, Al Ghubrah Street, Muscat. Bring a phone video of the snoring if possible.
 

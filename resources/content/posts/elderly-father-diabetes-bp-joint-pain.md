@@ -117,7 +117,7 @@ Book a review if your father:
 Go to the nearest emergency department for chest pain, sudden weakness, confusion, or a hot swollen joint with fever.
 :::
 
-## Consult Dr. James Kumar Pallivathukkal
+## Consult Dr. James Kumar Pallivathukkal at Badr Al Samaa Royal Hospital
 
 If you are caring for a parent with several conditions, [book a family consultation](/contact/#book) with Dr. James Kumar Pallivathukkal, Specialist Internist and Head of Internal Medicine, at Badr Al Samaa Royal Hospital, Al Ghubrah Street, Muscat. Bring his medicines and any sugar or BP records.
 
