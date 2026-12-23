@@ -22,6 +22,17 @@ export const coverArt: Record<string, ReactNode> = {
       <path className="ac" d="M104 34v26M98 54l6 6 6-6" />
     </>
   ),
+  // ADA 2027 guidelines update: a guideline page with ticks and a heart
+  // (care that protects the heart and kidneys from the start).
+  "guideline-2027": (
+    <>
+      <rect x="18" y="16" width="52" height="76" rx="6" />
+      <path d="M28 32h32M28 44h32M28 56h20" />
+      <path className="ac" d="M28 72l4 4 8-8" />
+      <path className="ac" d="M93 62c-5-7-17-4-17 5 0 9 17 19 17 19s17-10 17-19c0-9-12-12-17-5z" />
+      <path d="M18 100h84" />
+    </>
+  ),
   // Iron deficiency: a blood drop with an iron capsule.
   "iron-drop": (
     <>

@@ -174,6 +174,7 @@ Go to the nearest emergency department if you have chest pain or pressure, pain 
 
 ## Related guides
 
+- [New 2027 Diabetes Guidelines: What They Mean for Your Treatment](/health-library/ada-2027-diabetes-guidelines-what-changed/)
 - [Ozempic vs Mounjaro: Semaglutide vs Tirzepatide, Which Works Better?](/health-library/ozempic-vs-mounjaro-semaglutide-vs-tirzepatide/)
 - [Who Is Eligible for GLP-1 Medicines? BMI and Health Criteria](/health-library/who-is-eligible-for-glp-1-medicines/)
 - [Cholesterol and Lipids Explained: LDL, HDL, Triglycerides and More](/health-library/cholesterol-lipids-explained-ldl-hdl-triglycerides/)

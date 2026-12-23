@@ -135,6 +135,7 @@ For diabetes with kidney problems, [book a kidney and diabetes review with Dr. J
 
 ## What should you read next?
 
+- [New 2027 Diabetes Guidelines: What They Mean for Your Treatment](/health-library/ada-2027-diabetes-guidelines-what-changed/)
 - [Low eGFR: What It Means and the Stages of Kidney Disease](/health-library/low-egfr-meaning-ckd-stages/)
 - [Kidney Function Tests Explained: eGFR, Creatinine and Urine Tests](/health-library/kidney-function-tests-egfr-creatinine-urine/)
 - [Diabetes, High BP and Cholesterol: Targets to Aim For](/health-library/diabetes-bp-cholesterol-targets/)

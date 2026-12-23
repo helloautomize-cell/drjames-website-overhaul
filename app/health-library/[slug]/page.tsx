@@ -135,6 +135,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             datePublished: doc.date,
             dateModified: doc.updated,
             lastReviewed: doc.reviewedOn ?? doc.lastReviewed,
+            citations: doc.sources,
             ...(main
               ? {
                   about: medicalConditionNode(

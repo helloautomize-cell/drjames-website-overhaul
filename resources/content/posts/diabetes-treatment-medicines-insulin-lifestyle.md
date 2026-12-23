@@ -9,7 +9,7 @@ status: published
 reviewedBy: "Dr. James Kumar Pallivathukkal"
 reviewedOn: "2026-11-20"
 date: "2026-10-28"
-updated: "2026-10-28"
+updated: "2026-12-23"
 lastReviewed: "2026-11-20"
 featured: false
 image: null
@@ -17,7 +17,7 @@ imageAlt: null
 imageCaption: null
 imageCredit: null
 imageFocus: "50% 40%"
-quickAnswer: "Type 2 diabetes is treated with a combination of lifestyle changes and, for most people, medicines. Metformin is often first, but SGLT2 inhibitors and GLP-1-based medicines are now chosen early for heart disease, kidney disease, fatty liver or excess weight. Insulin is used when other treatment is not enough. Blood pressure, cholesterol and regular checks of eyes, kidneys and feet are part of treatment too."
+quickAnswer: "Type 2 diabetes is treated with a combination of lifestyle changes and, for most people, medicines. Under the ADA 2027 Standards, SGLT2 inhibitors and GLP-1-based medicines are now considered first for many people, and metformin remains a safe, low-cost option. Insulin is used when other treatment is not enough. Blood pressure, cholesterol and regular checks of eyes, kidneys and feet are part of treatment too."
 keyTakeaways:
   - "Good diabetes care protects the heart, kidneys, eyes and nerves, not just blood sugar."
   - "Food, activity, sleep and weight remain the foundation of treatment at every stage."
@@ -37,7 +37,7 @@ questionsToAsk:
   - "Is remission possible for me?"
 faqs:
   - q: "What is the first treatment for type 2 diabetes?"
-    a: "Lifestyle changes are the starting point for everyone: food, physical activity, sleep and weight. Most people also start a medicine. Metformin is still the most common first medicine. However, for people with heart disease, heart failure, kidney disease or significant excess weight, an SGLT2 inhibitor or GLP-1-based medicine may be started early, sometimes alongside metformin."
+    a: "Lifestyle changes are the starting point for everyone: food, physical activity, sleep and weight. Most people also start a medicine. Under the ADA 2027 Standards, SGLT2 inhibitors and GLP-1-based medicines are considered first for many adults, especially with heart disease, heart failure, kidney disease or significant excess weight. Metformin remains a safe, low-cost option, generally considered after them or earlier when they are unsuitable."
   - q: "Can type 2 diabetes be cured?"
     a: "There is no permanent cure, but some people achieve remission, meaning normal blood sugar without diabetes medicines. This is most likely with substantial weight loss in the first few years after diagnosis. Remission needs ongoing monitoring because diabetes can return, particularly if weight is regained."
   - q: "What is a good HbA1c for someone with diabetes?"
@@ -157,6 +157,8 @@ Here is a plain-language overview of the main groups. The choice for you depends
 
 Metformin reduces the amount of glucose the liver releases and helps the body respond better to insulin. It has been used for decades, is inexpensive, does not cause hypoglycaemia on its own and does not cause weight gain.
 
+Under the ADA Standards of Care 2027, metformin is generally considered after SGLT2 inhibitors and GLP-1-based medicines for many adults, and earlier when those are not tolerated, not suitable or too costly. Our update on [the 2027 diabetes guidelines](/health-library/ada-2027-diabetes-guidelines-what-changed/) explains what changed. If metformin is working for you, do not stop it without speaking to your doctor.
+
 Side effects are mainly stomach upset and diarrhoea, which can often be reduced by starting slowly, taking it with food or using a slow-release form. Long-term use can lower vitamin B12, so B12 should be checked if you develop numbness or anaemia. See our guide to [vitamin B12 deficiency](/health-library/vitamin-b12-deficiency-anaemia-signs-tests-treatment/).
 
 ### SGLT2 inhibitors
@@ -189,7 +191,7 @@ Insulin is the most powerful glucose-lowering treatment. It is essential in type
 
 ## How do doctors choose which medicine to use?
 
-Older guidelines followed a fixed ladder: metformin, then a second tablet, then insulin. Modern guidelines are more personal. The questions I ask are:
+Older guidelines followed a fixed ladder: metformin, then a second tablet, then insulin. Modern guidelines are more personal, and the [ADA 2027 Standards](/health-library/ada-2027-diabetes-guidelines-what-changed/) now put heart and kidney protection first for many people. The questions I ask are:
 
 - **Do you have heart disease, heart failure or kidney disease?** If so, an SGLT2 inhibitor or GLP-1-based medicine with proven benefit is usually included early.
 - **Is weight a major issue?** GLP-1-based medicines may be prioritised.
@@ -280,6 +282,7 @@ Fact: Remission is a real and worthwhile goal, but diabetes can return, especial
 
 ## Which guides go deeper on this topic?
 
+- [New 2027 Diabetes Guidelines: What They Mean for Your Treatment](/health-library/ada-2027-diabetes-guidelines-what-changed/)
 - [Insulin for Diabetes: Who Needs It and How It Works](/health-library/insulin-for-diabetes-who-needs-it/)
 - [Role of Weight-Loss Medication in Type 2 Diabetes](/health-library/weight-loss-medication-type-2-diabetes/)
 - [Starting Insulin: Types, Timing and Injection Technique](/health-library/starting-insulin-types-timing-injection-technique/)

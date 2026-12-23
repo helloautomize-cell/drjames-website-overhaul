@@ -142,6 +142,7 @@ Go to the nearest emergency department if sugar readings remain above 16.7 mmol/
 
 ## What should you read next?
 
+- [New 2027 Diabetes Guidelines: What They Mean for Your Treatment](/health-library/ada-2027-diabetes-guidelines-what-changed/)
 - [Diabetes Treatment: Medicines, Insulin and Lifestyle](/health-library/diabetes-treatment-medicines-insulin-lifestyle/)
 - [Insulin for Diabetes: Who Needs It and When](/health-library/insulin-for-diabetes-who-needs-it/)
 - [Fake GLP-1 Pens: The Risks of Unregulated Injections](/health-library/fake-glp-1-pens-risks/)

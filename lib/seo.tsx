@@ -313,6 +313,8 @@ export const blogPostingNode = (opts: {
   dateModified?: string | null;
   lastReviewed?: string | null;
   about?: Record<string, unknown>;
+  /** The guide's named sources, emitted as schema.org citation. */
+  citations?: { name: string; url: string }[];
 }) => ({
   "@type": "BlogPosting" as const,
   "@id": `${SITE_URL}${opts.url}#post`,
@@ -341,6 +343,15 @@ export const blogPostingNode = (opts: {
   },
   isPartOf: { "@id": `${SITE_URL}/#website` },
   ...(opts.about ? { about: opts.about } : {}),
+  ...(opts.citations?.length
+    ? {
+        citation: opts.citations.map((c) => ({
+          "@type": "CreativeWork" as const,
+          name: c.name,
+          url: c.url,
+        })),
+      }
+    : {}),
 });
 
 /** Renders one @graph per page. Never emits AggregateRating or Review. */
