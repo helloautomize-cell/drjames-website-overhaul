@@ -238,8 +238,9 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               <section className="gd-block gd-local" aria-labelledby="gd-local-h">
                 <h2 id="gd-local-h">{topic.label} in Muscat: when to see an internist</h2>
                 <p>
-                  Dr. James sees adults with {main.title.toLowerCase()} at {site.hospital}, Al
-                  Ghubrah, by appointment.
+                  Dr. James Kumar Pallivathukkal, Specialist Internist and Head of
+                  Internal Medicine, sees adults with {main.title.toLowerCase()} at{" "}
+                  {site.hospital}, Al Ghubrah, by appointment.
                 </p>
                 <div className="cx-rows">
                   <ConditionRow condition={main} />
