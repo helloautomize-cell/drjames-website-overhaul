@@ -509,6 +509,57 @@ export const coverArt: Record<string, ReactNode> = {
       <circle className="ac" cx="66" cy="84" r="3" />
     </>
   ),
+  // Night asthma: a crescent moon above lungs with wheeze lines.
+  "night-wheeze": (
+    <>
+      <path d="M44 14a24 24 0 1 0 22 34A20 20 0 0 1 44 14z" />
+      <path d="M60 60v14c-8 0-14 6-14 16 0 8 6 12 14 8" />
+      <path d="M68 60v14c8 0 14 6 14 16 0 8-6 12-14 8" />
+      <path d="M60 74h8" />
+      <path className="ac" d="M92 70q6 4 0 8t0 8M100 66q6 6 0 12t0 12" />
+    </>
+  ),
+  // Medicines review: a weekly pill organiser with one cell ticked.
+  "pill-organiser": (
+    <>
+      <rect x="12" y="38" width="96" height="48" rx="8" />
+      <path d="M44 38v48M76 38v48" />
+      <circle cx="28" cy="62" r="6" />
+      <path d="M58 56h4M60 54v4" />
+      <path className="ac" d="M84 62l5 5 11-12" />
+      <path d="M32 24h56" />
+      <path className="ac" d="M44 100h32" />
+    </>
+  ),
+  // Fluctuating sugar: a wave swinging between high and low bands with a drop.
+  "glucose-swings": (
+    <>
+      <path d="M12 30h96M12 90h96" strokeDasharray="4 5" />
+      <path d="M14 62c10-40 20-40 28 0s18 40 28 0 18-30 26-6" />
+      <path className="ac" d="M96 46s9 10 9 17a9 9 0 0 1-18 0c0-7 9-17 9-17z" />
+    </>
+  ),
+  // Family heart disease: a heart above a small family tree.
+  "family-heart": (
+    <>
+      <path d="M60 52C34 34 36 12 50 12c6 0 10 4 10 8 0-4 4-8 10-8 14 0 16 22-10 40z" />
+      <path d="M60 52v14M60 66H34M60 66h26" />
+      <circle cx="34" cy="80" r="8" />
+      <circle cx="86" cy="80" r="8" />
+      <path className="ac" d="M34 88v12M86 88v12M60 66v34" />
+      <circle className="ac" cx="60" cy="106" r="5" />
+    </>
+  ),
+  // Sudden BP spike: a gauge dial with a spiking pulse line.
+  "bp-spike": (
+    <>
+      <path d="M20 78a40 40 0 0 1 80 0" />
+      <path d="M28 78h6M86 78h6M60 38v6M36 50l4 4M84 50l-4 4" />
+      <path className="ac" d="M60 78L82 52" />
+      <circle cx="60" cy="78" r="4" />
+      <path className="ac" d="M12 100h24l6-12 8 22 8-16 6 6h44" />
+    </>
+  ),
 };
 
 export function CoverArt({ name, size = 120 }: { name: string; size?: number }) {
