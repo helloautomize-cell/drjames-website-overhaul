@@ -12,7 +12,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/thank-you/"],
+        disallow: ["/thank-you/", "/*?_rsc="],
       },
       {
         // Search engines, AI assistants and link-preview crawlers are welcome
@@ -51,7 +51,7 @@ export default function robots(): MetadataRoute.Robots {
           "Twitterbot",
         ],
         allow: "/",
-        disallow: ["/thank-you/"],
+        disallow: ["/thank-you/", "/*?_rsc="],
       },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,
