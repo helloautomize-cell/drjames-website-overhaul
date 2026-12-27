@@ -1670,3 +1670,15 @@ dialog.mx-lb::backdrop {
     animation: none;
   }
 }
+
+/* ---------- Health Library index: tighter masthead ----------
+   Matches the other index pages (conditions, your visit), which start their
+   masthead 32px below the header instead of 120px. */
+.hl-hero {
+  padding: 32px 0 40px;
+}
+@media (max-width: 899px) {
+  .hl-hero {
+    padding: 24px 0 32px;
+  }
+}

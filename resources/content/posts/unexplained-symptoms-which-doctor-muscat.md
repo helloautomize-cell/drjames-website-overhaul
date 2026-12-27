@@ -69,7 +69,7 @@ Seeing an organ specialist first is reasonable only when the symptom clearly poi
 
 A good history from the patient is the most important part of finding the cause. In many busy clinics, the time given to each patient has become short, and patients often feel they were not heard. A meaningful, scientific conversation, with the right questions and honest answers, helps the doctor to diagnose the illness better.
 
-This is something an internet search or an AI tool cannot replace, because it depends on listening, examining the patient and asking the next question at the right moment.
+This is something an internet search cannot replace, because it depends on listening, examining the patient and asking the next question at the right moment.
 
 ## What are the common hidden causes of long-lasting symptoms?
 
