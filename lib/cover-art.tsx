@@ -560,6 +560,95 @@ export const coverArt: Record<string, ReactNode> = {
       <path className="ac" d="M12 100h24l6-12 8 22 8-16 6 6h44" />
     </>
   ),
+  // Diabetes without more medicines: a plate with cutlery and a glucose drop.
+  "lifestyle-plate": (
+    <>
+      <circle cx="60" cy="50" r="26" />
+      <circle cx="60" cy="50" r="14" />
+      <path d="M20 22v26M15 22v10a5 5 0 0 0 10 0V22M20 48v38" />
+      <path d="M100 22c-7 6-7 22 0 30v34" />
+      <path className="ac" d="M60 92s8 9 8 15a8 8 0 0 1-16 0c0-6 8-15 8-15z" />
+    </>
+  ),
+  // Cholesterol despite diet: an apple holding a lipid drop.
+  "diet-lipid": (
+    <>
+      <path d="M60 36c-10-8-32-4-32 18 0 22 14 40 32 32 18 8 32-10 32-32 0-22-22-26-32-18z" />
+      <path d="M60 36c0-8 4-14 10-18" />
+      <path className="ac" d="M66 20c8-2 16 2 18 10-8 2-16-2-18-10z" />
+      <path className="ac" d="M60 54s11 13 11 22a11 11 0 0 1-22 0c0-9 11-22 11-22z" />
+    </>
+  ),
+  // Elderly BP medicines: a standing figure with a falling pressure arrow.
+  "standing-bp": (
+    <>
+      <circle cx="40" cy="22" r="9" />
+      <path d="M40 31v32M40 63L28 98M40 63l12 35M26 46h28" />
+      <path className="ac" d="M86 20v46M76 56l10 12 10-12" />
+      <path d="M70 92h32" />
+    </>
+  ),
+  // Pneumonia: two lungs with a thermometer between them.
+  "chest-fever": (
+    <>
+      <path d="M40 28v14c0 10-12 14-16 26-4 10 2 20 12 20 8 0 8-6 8-12V46" />
+      <path d="M80 28v14c0 10 12 14 16 26 4 10-2 20-12 20-8 0-8-6-8-12V46" />
+      <path className="ac" d="M56 20a4 4 0 0 1 8 0v38a9 9 0 1 1-8 0z" />
+    </>
+  ),
+  // Low haemoglobin and tiredness: a low battery with a blood drop.
+  "tired-battery": (
+    <>
+      <rect x="12" y="44" width="72" height="40" rx="8" />
+      <path d="M84 56h8v16h-8" />
+      <path className="ac" d="M22 56v16h12V56z" />
+      <path d="M102 20s10 12 10 20a10 10 0 0 1-20 0c0-8 10-20 10-20z" />
+    </>
+  ),
+  // High sugar without sweets: a bowl of rice with steam.
+  "rice-bowl": (
+    <>
+      <path d="M14 64h92c0 22-18 38-46 38S14 86 14 64z" />
+      <path d="M32 64c4-14 16-22 28-22s24 8 28 22" />
+      <path d="M42 102h36" />
+      <path className="ac" d="M44 32c-4-4 4-8 0-14M60 32c-4-4 4-8 0-14M76 32c-4-4 4-8 0-14" />
+    </>
+  ),
+  // Cholesterol medicine: a shield protecting a tablet.
+  "statin-shield": (
+    <>
+      <path d="M60 10l38 12v28c0 26-16 42-38 52-22-10-38-26-38-52V22z" />
+      <path className="ac" d="M44 66l22-22a9 9 0 0 1 13 13L57 79a9 9 0 0 1-13-13z" />
+      <path className="ac" d="M55 55l13 13" />
+    </>
+  ),
+  // Unexplained symptoms: a magnifier over a cross.
+  "symptom-search": (
+    <>
+      <circle cx="52" cy="50" r="30" />
+      <path d="M74 72l26 30" />
+      <path className="ac" d="M52 34v32M36 50h32" />
+    </>
+  ),
+  // Joint pain: femur and tibia with pain marks at the joint.
+  "joint-bones": (
+    <>
+      <path d="M46 10v34c0 8 6 12 14 12s14-4 14-12V10" />
+      <path d="M48 106V76c0-8 4-12 12-12s12 4 12 12v30" />
+      <path className="ac" d="M88 46l12-8M92 60h14M88 74l12 8" />
+    </>
+  ),
+  // Bowel and gut bacteria: a winding gut tube with bacteria dots.
+  "gut-tract": (
+    <>
+      <path d="M22 24h74a10 10 0 0 1 0 22H34a10 10 0 0 0 0 22h62a10 10 0 0 1 0 22H22" />
+      <circle className="ac" cx="40" cy="35" r="3" />
+      <circle className="ac" cx="62" cy="35" r="3" />
+      <circle className="ac" cx="80" cy="57" r="3" />
+      <circle className="ac" cx="52" cy="79" r="3" />
+      <circle className="ac" cx="74" cy="79" r="3" />
+    </>
+  ),
 };
 
 export function CoverArt({ name, size = 120 }: { name: string; size?: number }) {
