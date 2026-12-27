@@ -1682,3 +1682,14 @@ dialog.mx-lb::backdrop {
     padding: 24px 0 32px;
   }
 }
+
+/* ---------- Guide pages: tighter top spacing ----------
+   Same 32px start as the other page mastheads (was 120px). */
+.gd-head {
+  padding-top: 32px;
+}
+@media (max-width: 899px) {
+  .gd-head {
+    padding-top: 24px;
+  }
+}
