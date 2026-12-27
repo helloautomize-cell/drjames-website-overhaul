@@ -79,7 +79,7 @@ Pneumonia typically causes fever, cough with phlegm, breathlessness and chest pa
 
 ## How is pneumonia diagnosed?
 
-Diagnosis is based on examination (crackles in the chest), oxygen saturation, blood tests (white cell count, CRP) and a chest X-ray. Severity is assessed with the CURB-65 score, which looks at confusion, urea, breathing rate, blood pressure and age 65 or older. A score of 0 to 1 usually allows home treatment. If you also have weeks of breathlessness, see our cluster lead on [cough with breathlessness lasting weeks](/health-library/cough-and-breathlessness-for-weeks/).
+Diagnosis is based on examination (crackles in the chest), oxygen saturation, blood tests (white cell count, CRP) and a chest X-ray. Severity is assessed with the CURB-65 score, which looks at confusion, urea, breathing rate, blood pressure and age 65 or older. A score of 0 to 1 usually allows home treatment. If you also have weeks of breathlessness, see our guide on [cough with breathlessness lasting weeks](/health-library/cough-and-breathlessness-for-weeks/).
 
 ## Is a chest X-ray safe? What about radiation?
 

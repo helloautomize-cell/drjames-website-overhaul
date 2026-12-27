@@ -87,7 +87,7 @@ Initial tests include a full blood count, iron studies, thyroid function, coelia
 
 ## How are these symptoms treated?
 
-Treatment depends on the cause. IBS improves with diet changes (including a low-FODMAP approach), fibre adjustment, stress management and sometimes medicines. Food intolerances improve with avoidance. Medicine-related symptoms improve with dose changes or alternatives; for example, extended-release metformin causes fewer gut symptoms. Infections are treated as needed. For diabetes with kidney or bowel symptoms, see our cluster lead on [diabetes and kidney problems](/health-library/diabetes-and-kidney-problems/).
+Treatment depends on the cause. IBS improves with diet changes (including a low-FODMAP approach), fibre adjustment, stress management and sometimes medicines. Food intolerances improve with avoidance. Medicine-related symptoms improve with dose changes or alternatives; for example, extended-release metformin causes fewer gut symptoms. Infections are treated as needed. For diabetes with kidney or bowel symptoms, see our guide on [diabetes and kidney problems](/health-library/diabetes-and-kidney-problems/).
 
 ## Which habits affect bowel health in Oman?
 
