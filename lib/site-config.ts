@@ -173,7 +173,7 @@ export const site = {
   ],
   quote:
     "Every patient deserves not only the right treatment but also the right understanding of their health. My goal is to empower patients through knowledge, prevention, and personalized care so they can live healthier and more fulfilling lives.",
-  // Dr. James, 27 Nov 2026: his own wording. Do not paraphrase.
+  // Dr. James, 26 Dec 2026: his own wording for `line` and `signedLine`. Do not paraphrase.
   commitment: {
     eyebrow: "The commitment",
     heading: "Excellence, in every part of your care.",
@@ -191,8 +191,8 @@ export const site = {
         proof: () => `Head of Internal Medicine, ${site.hospital}, Muscat.`,
       },
     ],
-    line: "Committed to excellence in medical care, diabetes care and internal medicine.",
-    signedLine: "My commitment: excellent medical care, excellent diabetes care, excellent internal medicine.",
+    line: "Committed to delivering excellence in patient care, diabetes management and internal medicine in a holistic manner.",
+    signedLine: "Committed to delivering excellence in patient care, diabetes management and internal medicine in a holistic manner.",
   },
   descriptor: "Clinically skilled diagnostician and physician",
   reflection:
