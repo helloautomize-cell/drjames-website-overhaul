@@ -1,3 +1,4 @@
+import { InlineCta } from "@/components/site/InlineCta";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/shell/Breadcrumbs";
@@ -247,6 +248,12 @@ export default function ExplainedPage() {
       </section>
 
       <ExplainerGallery items={items} topics={TOPICS} />
+      <div className="container">
+        <InlineCta
+          title="Still have a question these videos didn't answer?"
+          text="Every body is different. Dr. James can go through your own results and options in a consultation."
+        />
+      </div>
 
       {!inSeason ? ramadanBand : null}
 

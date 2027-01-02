@@ -1,3 +1,4 @@
+import { InlineCta } from "@/components/site/InlineCta";
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import { Hero } from "@/components/home/Hero";
@@ -65,6 +66,12 @@ export default function Home() {
       <HowHeWorks />
       <ExplainedSection />
       <FirstVisit />
+      <div className="container">
+        <InlineCta
+          title="Ready for that first visit?"
+          text="A first consultation covers your history, a proper examination and the tests that actually matter. Book a time, or send a quick message first."
+        />
+      </div>
       <MeetDrJames />
       <LibraryHighlights />
       <VisitBand />

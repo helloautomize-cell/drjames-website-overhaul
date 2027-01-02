@@ -10704,3 +10704,13 @@ body .x-book:hover .x-arr{transform:rotate(-45deg) scale(1.08)}
 body .x-book:hover .x-arr svg{animation:dj-launch .6s cubic-bezier(.65,0,.35,1)}
 body .x-book:hover{box-shadow:0 0 0 5px rgba(29,107,114,.14),0 16px 30px -12px rgba(29,107,114,.85)}
 @media (prefers-reduced-motion:reduce){body .x-book:hover .x-arr svg{animation:none}}
+
+/* Mid-guide booking prompt */
+.gd-midcta{margin:36px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 28px;padding:24px 26px;border-radius:20px;background:linear-gradient(135deg,color-mix(in oklab,var(--petrol) 10%,#fff),#fff 70%);border:1px solid color-mix(in oklab,var(--petrol) 22%,transparent);border-left:4px solid var(--petrol)}
+.gd-midcta>div:first-child{flex:1 1 300px}
+.gd-midcta b{display:block;font-size:1.15rem;color:var(--ink)}
+.gd-midcta p{margin:6px 0 0;color:color-mix(in oklab,var(--ink) 72%,transparent);line-height:1.55}
+.gd-midcta-act{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media (max-width:600px){.gd-midcta-act{width:100%}.gd-midcta-act>*{flex:1 1 100%;justify-content:center}}
+.gd-midcta .btn-gh,.gd-cta .btn-gh{color:var(--petrol);border-color:color-mix(in oklab,var(--petrol) 45%,transparent);background:#fff}
+.gd-midcta .btn-gh:hover,.gd-cta .btn-gh:hover{background:color-mix(in oklab,var(--petrol) 8%,#fff)}

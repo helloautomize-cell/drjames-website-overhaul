@@ -1,3 +1,4 @@
+import { InlineCta } from "@/components/site/InlineCta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -121,6 +122,11 @@ export default async function ConditionPage({
         <div className="pg-grid">
           <div className="main">
             <ArticleBody html={html} />
+            <InlineCta
+              title={`Talk to Dr. James about ${doc.heading.toLowerCase()}`}
+              text={`Dr. James sees adults for ${doc.heading.toLowerCase()} at the hospital in Al Ghubrah. Bring any reports you already have.`}
+              topic={doc.heading}
+            />
             <ConditionExplains slug={slug} heading={doc.heading} />
             <FaqBlock faqs={doc.faqs} />
             {reviewed ? <ReviewerBox lastReviewed={doc.reviewedOn} /> : null}

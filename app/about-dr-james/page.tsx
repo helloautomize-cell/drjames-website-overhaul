@@ -1,3 +1,4 @@
+import { InlineCta } from "@/components/site/InlineCta";
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import Image from "next/image";
@@ -282,6 +283,12 @@ export default function AboutPage() {
         </div>
       </Reveal>
 
+      <div className="container">
+        <InlineCta
+          title="Want to be seen by Dr. James?"
+          text="He consults adults with diabetes, thyroid, heart-risk, infections and other medical problems at the hospital in Al Ghubrah."
+        />
+      </div>
       <Reveal as="section" className="ab-sec ab-sec-t ab-fade" aria-labelledby="ab-infect-h" threshold={0.15}>
         <div className="container">
           <div className="ab-inner">

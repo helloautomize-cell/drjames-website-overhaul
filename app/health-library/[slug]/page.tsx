@@ -232,7 +232,31 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               </ol>
             </details>
 
-            <div className="prose guide" id="gd-body" dangerouslySetInnerHTML={{ __html: html }} />
+            {(() => {
+              const [before, after] = splitForCta(html);
+              if (!after) return <div className="prose guide" id="gd-body" dangerouslySetInnerHTML={{ __html: html }} />;
+              return (
+                <div id="gd-body">
+                  <div className="prose guide" dangerouslySetInnerHTML={{ __html: before }} />
+                  <aside className="gd-midcta" aria-label="Book a consultation">
+                    <div>
+                      <b>Want this looked at properly?</b>
+                      <p>
+                        Dr. James sees adults{main ? ` with ${main.title.toLowerCase()}` : ""} at {site.hospital}, Al
+                        Ghubrah. Bring your reports and questions, and leave with a clear plan.
+                      </p>
+                    </div>
+                    <div className="gd-midcta-act">
+                      <BookPill />
+                      <a className="btn btn-gh" href={whatsappLink(doc.title)} target="_blank" rel="noopener">
+                        Ask on WhatsApp
+                      </a>
+                    </div>
+                  </aside>
+                  <div className="prose guide" dangerouslySetInnerHTML={{ __html: after }} />
+                </div>
+              );
+            })()}
 
             {doc.localSection && main && (
               <section className="gd-block gd-local" aria-labelledby="gd-local-h">
@@ -342,4 +366,21 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
       </article>
     </main>
   );
+}
+
+/** Split guide HTML so a booking prompt can sit mid-article: right after the
+ *  "when to see a doctor / warning signs" section if the guide has one,
+ *  otherwise after the middle section. Short guides are left alone. */
+function splitForCta(html: string): [string, string] {
+  const idx: number[] = [];
+  const re = /<h2[\s>]/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(html))) idx.push(m.index);
+  if (idx.length < 4) return [html, ""];
+  const heads = idx.map((i) => html.slice(i, html.indexOf("</h2>", i)).replace(/<[^>]+>/g, "").toLowerCase());
+  const hit = heads.findIndex((h) => /when (to|should)|see a doctor|red flag|warning sign|urgent|emergency/.test(h));
+  let cut = hit >= 0 && hit + 1 < idx.length ? hit + 1 : Math.ceil(idx.length / 2);
+  if (cut < 2) cut = 2;
+  if (cut >= idx.length) return [html, ""];
+  return [html.slice(0, idx[cut]), html.slice(idx[cut])];
 }
